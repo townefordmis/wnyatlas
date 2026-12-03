@@ -140,6 +140,7 @@ export const countyExpansion2026: AtlasSite[] = [
   },
   {
     id: "lackawanna-incinerator",
+    updateNote: "Verified the 1927 and circa-1950 buildings, intermittent hospital-waste history and on-site ash transfer in the original 2014 investigation; retained the wider remedy record.",
     name: "Lackawanna Incinerator Site",
     municipality: "Lackawanna",
     county: "Erie",
@@ -148,9 +149,11 @@ export const countyExpansion2026: AtlasSite[] = [
     evidenceStatus: "well-documented",
     coordinates: [-78.820820499, 42.81916839],
     story: makeStory({
-      lastReviewed: "August 17, 2026",
+      lastReviewed: "December 3, 2026",
       background: [
         "The City of Lackawanna operated municipal incinerators at 2960 South Park Avenue from 1927 through 1980. The approximately 7.6-acre regulated site includes the former Department of Public Works incinerator grounds and an adjoining section of the north branch of Smokes Creek.",
+        "The October 2014 investigation, section 1.3.3.1 (PDF pages 26–27), dates the southern building to 1927 and its replacement to 1950. Citing the 2005 investigation, it reports primarily municipal trash with intermittent medical waste from Our Lady of Victory Hospital. The earlier 1.57-acre on-site area is a different scope from the later remedy area.",
+        "The same investigation records northern-incinerator ash placed in the southern building's first floor after 1950. Its loading ramp combined soil and foundry slag, later widened with street sweepings and discarded refractory brick. Those records establish an on-site route and mixed materials, not off-site distribution to homes.",
         "Incineration reduced the volume of the city's refuse but did not make its contaminants disappear. Ash and fill remained on the property, and investigation later identified elevated metals—principally lead and arsenic—in soil and ash deposits.",
         "The incinerator story is geographically and legally separate from Bethlehem Steel. Its environmental footprint follows city waste handling, ash placement, the creek embankment, and nearby parcels rather than the former steelmaking complex.",
       ],

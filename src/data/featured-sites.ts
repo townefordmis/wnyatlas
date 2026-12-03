@@ -1,4 +1,5 @@
 import { burningYearsSources } from "@/data/burning-years";
+import { decemberSources } from "@/data/december-2026-sources";
 import { buffaloAreaDRevised, niagaraElectrochemical1896, niagaraPlantCatalog, niagaraPlantCourt, neccoReview2024 } from "@/data/industrial-history-sources";
 import { buffaloAreaD, buffaloAreaDRI, warDepartment, mustardCourt, armyImpregnite, solventWartimeCourt, impregniteMonograph, usgsImpregnite } from "@/data/wartime-history-sources";
 import type { AtlasSite } from "@/types/site";
@@ -69,11 +70,12 @@ const featuredSiteRecords: AtlasSite[] = [
     municipality: "Niagara Falls",
     county: "Niagara",
     category: "radiological",
-    summary: "Follow-up sampling at Catholic Academy / Prince of Peace after elevated parking-area screening readings. DOE reports identify the church parking lot as historical Anomaly #59, but its exact overlap with today's sampling and play areas, material source and current laboratory findings remain unresolved.",
+    summary: "Preliminary November 19 findings identified slightly elevated radioactive material beneath parking areas; interior screening was below levels of concern. Agencies did not require immediate action. Final soil analysis, radon results and the material's origin remained unresolved at publication.",
     evidenceStatus: "research-in-progress",
-    updateNote: "Added the original DOE Anomaly #59 records, their unsampled-soil limitation, outdoor play-area questions and a comparison with Donovan's completed slag removal.",
+    updateNote: "Added November 19 preliminary agency findings, pavement shielding, interior screening and pending soil/radon results; preserved historical Anomaly #59 research.",
     coordinates: [-78.963702022547, 43.086544001981],
     sources: [
+      decemberSources.academy,
       { title: "November 11, 2026 on-site reporting and EPA coordinator interview", publisher: "Buffalo Toronto Public Media / Michael Mroziak", url: "https://www.btpm.org/local/2026-11-11/epa-begins-follow-up-radiological-testing-on-grounds-of-niagara-falls-church-and-school" },
       { title: "August 1985 mobile gamma scanning report (ORNL/RASA-85/1) — October 1984 survey; Table 4, printed page 12 / PDF page 17", publisher: "Oak Ridge National Laboratory for the U.S. Department of Energy", url: "https://lmpublicsearch.lm.doe.gov/LMSites/2708-NY.17-9_NFSS.pdf" },
       { title: "November 1986 radiological measurements report (ORNL/TM-10076) — Table 5, page 23; Table 11, page 30; Table 14, page 38; regional interpretation, pages 5–6", publisher: "Oak Ridge National Laboratory for the U.S. Department of Energy", url: "https://lmpublicsearch.lm.doe.gov/LMSites/2726-NY.17-10_NFSS.pdf" },
@@ -83,9 +85,9 @@ const featuredSiteRecords: AtlasSite[] = [
       { title: "School contact information — 1055 North Military Road", publisher: "Catholic Academy of Niagara Falls", url: "https://www.catholicacademyofniagarafalls.com/about-us/contact-us/" },
       { title: "Regional assessment record", publisher: "WNYAtlas", url: "/sites/niagara-erie-radiological-assessment" },
     ],
-    newsEvents: [{ date: "November 11, 2026", headline: "EPA samples school parking areas after elevated screening readings", summary: "BTPM observed soil sampling and reported surveys at the school, church and rectory. EPA's coordinator reported no immediate threat to students based on screening; laboratory results were expected to take months.", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-11-11/epa-begins-follow-up-radiological-testing-on-grounds-of-niagara-falls-church-and-school", reach: "Local" }],
+    newsEvents: [{ date: "November 19, 2026", headline: "Preliminary soil findings and interior screening released", summary: "BTPM reported a NECRA letter describing slightly elevated radioactive material beneath parking areas and interior screening below concern levels. Final soil analysis and radon results remained pending.", publisher: decemberSources.academy.publisher, url: decemberSources.academy.url, reach: "Local" }, { date: "November 11, 2026", headline: "EPA samples school parking areas after elevated screening readings", summary: "BTPM observed soil sampling and reported surveys at the school, church and rectory. EPA's coordinator reported no immediate threat to students based on screening; laboratory results were expected to take months.", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-11-11/epa-begins-follow-up-radiological-testing-on-grounds-of-niagara-falls-church-and-school", reach: "Local" }],
     story: {
-      lastReviewed: "November 16, 2026",
+      lastReviewed: "December 3, 2026",
       background: [
         "The Catholic Academy / Prince of Peace campus assessment is part of NECRA. Current screening readings require follow-up; they do not identify a contaminant, its source or an exposure dose.",
         "There is an original federal record for the church parking lot. ORNL's August 1985 mobile gamma scanning report describes an October 3–16, 1984 survey and names Prince of Peace Church, with the rectory listed at 908 North Military Road, in Table 4. It classifies the anomaly as Ra-226 and the property as a parking lot. The report's publication year must not be mistaken for the survey date.",
@@ -97,16 +99,16 @@ const featuredSiteRecords: AtlasSite[] = [
         { period: "November 1986 report", event: "ORNL's Table 5 lists Anomaly #59 gamma exposure rates; Table 11 marks the location not sampled for soil analysis. Table 14 describes a church parking lot and classifies it as not NFSS-related." },
         { period: "September 2026", event: "EPA's coordinator told BTPM that exterior screening found slightly elevated readings in parking areas away from building foundations, beneath pavement." },
         { period: "November 11, 2026", event: "EPA collected soil beneath parking lots and began scoping surveys in the school, church and rectory." },
-        { period: "Results unresolved — November 16, 2026 review", event: "The November 11 report anticipated several days of fieldwork and months for analytical results. No subsequent validated campus laboratory results were verified for this review." },
+        { period: "November 19, 2026 — preliminary findings", event: "BTPM reported the NECRA letter following November 11 EPA/DEC fieldwork. Preliminary soil data identified slightly elevated radioactive material beneath parking areas. Final soil analysis and radon testing remained pending at publication." },
       ],
       documentedImpacts: [
         "At historical Anomaly #59, ORNL Table 5 reports 43 µR/h at one meter, 77 µR/h at the surface and a scan range of 29–77 µR/h. These are historical gamma exposure-rate measurements, not soil concentrations, present readings or a child's cumulative dose.",
         "Table 11 marks the church location with footnote f, meaning not sampled. The report therefore supplies no property-specific soil radionuclide concentration for #59. Its Ra-226 anomaly classification must not be presented as a laboratory-confirmed 2026 soil result.",
-        "Elevated 2026 parking-area screening readings and follow-up sampling are documented in the November 11 on-site reporting. The material causing those readings, its source, exposure implications and any removal requirement remain unresolved in the reviewed record.",
+        "November 11 reporting documents parking-area screening and sampling. The November 19 preliminary soil finding is an additional evidence stage; material source and final laboratory interpretation remain unresolved.",
       ],
-      cleanupAndControls: ["EPA's coordinator said screening indicated no immediate threat to students. This is a dated assessment, not a final laboratory finding or cleanup determination."],
+      cleanupAndControls: ["The November 19 NECRA letter, as reported by BTPM, says pavement provides shielding and EPA, DEC and DOH did not consider immediate intervention necessary. This is a preliminary, location-specific assessment rather than proof of completed remediation or an industrial source."],
       presentDay: [
-        "Sampling results and the cause of the current readings remain unresolved. The historical anomaly does not establish continuous conditions since 1984, a completed cleanup, or the extent of current affected material.",
+        "November 19 reporting places interior screening below levels of concern. Radioactive material in subsurface soil is not itself a demonstrated human exposure. Final soil and radon records remain to be obtained; the historical anomaly does not establish continuous conditions since 1984.",
         "Donovan Head Start is a useful comparison with a different evidence status: EPA identified uranium-238-bearing slag beneath its playground and parking lot, and its completed-removals summary records removal and restoration in 2023. EPA found no radiological contamination inside Donovan's building. Those findings and cleanup outcomes cannot be transferred to Catholic Academy, and the comparison does not establish a shared waste source.",
         "Whether all children's outdoor play spaces were surveyed is an open coverage question. The reviewed accounts describe parking-area screening and interior follow-up, but do not provide a complete georeferenced survey of playgrounds, lawns and other outdoor activity areas. This gap establishes neither that those spaces were omitted nor that they are contaminated.",
       ],
@@ -156,7 +158,7 @@ const featuredSiteRecords: AtlasSite[] = [
   },
   {
     id: "witmer-road-drive-in",
-    updateNote: "Clarified the 2020 survey, DEC's reported August 2026 receipt of elevated-reading information, and the October reevaluation; added the original report and correspondence to the records queue.",
+    updateNote: "Added DEC's November 20 confirmation that supplemental assessment had begun, weather dependent. A specific 2027 schedule remains unverified.",
     name: "Witmer Road Drive-In",
     municipality: "Town of Niagara",
     county: "Niagara",
@@ -165,6 +167,7 @@ const featuredSiteRecords: AtlasSite[] = [
     evidenceStatus: "research-in-progress",
     coordinates: [-79.011562382, 43.129560013],
     newsEvents: [
+      { date: "November 20, 2026", headline: "DEC confirms supplemental assessment begun", summary: "The agency bulletin says assessment at the former drive-in has begun and will continue weather dependent, including adjacent off-site areas. It does not give a verified 2027 sampling schedule.", publisher: decemberSources.necra.publisher, url: decemberSources.necra.url, reach: "Local" },
       {
         date: "October 22, 2026",
         headline: "DEC announces on- and off-site assessment after EPA radiological referral",
@@ -215,7 +218,7 @@ const featuredSiteRecords: AtlasSite[] = [
       }
     ],
     story: {
-      lastReviewed: "November 6, 2026",
+      lastReviewed: "December 3, 2026",
       background: [
         "The 1989 assessment describes a 1.72-acre investigated parcel beside Gill Creek. The theater also occupied adjoining land; this record does not define the full theater footprint or a contamination boundary.",
         "This is a different property from the Witmer Road Disposal Site at James Avenue, DEC 932027. Similar names do not establish shared waste sources."
@@ -261,7 +264,7 @@ const featuredSiteRecords: AtlasSite[] = [
         "The June 12, 2020 survey measured up to 24 µR/hour against an 8 µR/hour background. Vegetated areas were excluded; locations exceeding 21,000 counts per minute were surveyed only at their boundaries. These are historical measurements, not isotope identification or present-day exposure estimates."
       ],
       cleanupAndControls: [
-        "The fall plan includes fencing, community air monitoring, soil and groundwater sampling, Gill Creek sampling, flow measurements and waste characterization.",
+        "DEC's November 20 bulletin confirms supplemental assessment begun, weather dependent, with adjacent off-site evaluation. The fall plan includes fencing, community air monitoring, soil and groundwater sampling, Gill Creek sampling, flow measurements and waste characterization. The specific anticipated 2027 schedule remains to be verified.",
         "The 2020 plan recommends waste removal and radiation screening during soil disposal, with possible vapor investigation. Recommendations do not establish completed remediation."
       ],
       presentDay: [
@@ -279,16 +282,18 @@ const featuredSiteRecords: AtlasSite[] = [
   },
   {
     id: "black-creek-village-fill-investigation",
-    updateNote: "Added the November 13 announcement expanding investigation to nearby properties and the buried former Black Creek corridor.",
+    updateNote: "Added late-November fieldwork, groundwater wells, contaminant-specific indoor testing and the relocation dispute; separated family-reported exceedances from agency exposure conclusions.",
     name: "Black Creek Village / 99th Street Fill Investigation",
     municipality: "Niagara Falls",
     county: "Niagara",
     category: "cleanup",
-    summary: "Residential fill investigation near 99th Street, expanded in November 2026 to nearby properties and the buried former Black Creek corridor. The neighborhood marker is approximate.",
+    summary: "Expanded soil, groundwater and indoor-air investigation near 99th Street. Late-November reporting documents fieldwork and a renewed relocation dispute; family-reported exceedances and the state's exposure assessment are distinct. The neighborhood marker is approximate.",
     evidenceStatus: "research-in-progress",
     coordinates: [-78.948012, 43.08603],
-    newsEvents: [{ date: "November 13, 2026", headline: "DEC expands investigation to nearby properties and former Black Creek", summary: "DEC and DOH announced an initial investigation following 2026 sampling and historical-record review. The announcement establishes planned investigation, not completed fieldwork or a Love Canal source connection.", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html", reach: "Local" }],
+    newsEvents: [{ date: "November 30, 2026", headline: "Expanded testing begins amid renewed relocation dispute", summary: "State contractors began soil and groundwater fieldwork. The family reported a denied relocation request and consultant results; DEC maintained that an active exposure pathway requiring evacuation had not been established.", publisher: decemberSources.blackCreek.publisher, url: decemberSources.blackCreek.url, reach: "Local" }, { date: "November 13, 2026", headline: "DEC expands investigation to nearby properties and former Black Creek", summary: "DEC and DOH announced an initial investigation following 2026 sampling and historical-record review. The announcement establishes planned investigation, not completed fieldwork or a Love Canal source connection.", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html", reach: "Local" }],
     sources: [
+      decemberSources.blackCreek,
+      decemberSources.blackCreekTesting,
       { title: "November 13, 2026 investigation expansion and DEC statement", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html" },
       {
         title: "July 31, 2026 reporting and DEC response on the 99th Street investigation",
@@ -307,7 +312,7 @@ const featuredSiteRecords: AtlasSite[] = [
       }
     ],
     story: {
-      lastReviewed: "November 15, 2026",
+      lastReviewed: "December 3, 2026",
       background: [
         "This record separates an earlier chemical-fill removal from a renewed residential investigation. Proximity to Love Canal does not establish the source of newly encountered material."
       ],
@@ -330,12 +335,15 @@ const featuredSiteRecords: AtlasSite[] = [
         }
       ],
       documentedImpacts: [
+        "In November 30 BTPM reporting, Jocelyn McKiernan described more than 31 results above state regulatory values involving 22 analytes from the family's consultants. This is a family-reported interpretation; original tables and comparison criteria remain to be checked.",
         "DEC’s response in the July 31 report identified graphite rods and other debris. Its surface radiological scan found no readings above background. That scan does not resolve chemical composition or subsurface conditions."
       ],
       cleanupAndControls: [
+        "WKBW reports a first monitoring well and soil boring, further wells and borings, groundwater sampling and contaminant-specific indoor-air tests. DEC anticipated laboratory results 14–30 days after sampling completion and possible remediation after winter, subject to findings. Nearby-property investigations were also planned; these schedules are not completed cleanup.",
         "Historical pesticide-fill removal does not establish that every neighboring parcel was investigated or remediated."
       ],
       presentDay: [
+        "BTPM reported November 30 that the family's latest relocation request was denied. DEC said the available information had not established an active exposure pathway requiring evacuation; the family and its attorney disputed that assessment. The chemical-fill investigation is separate from NECRA radiological screening.",
         "November 13 reporting describes chemicals in soil, including exceedances of residential cleanup standards, and traces in sump liquid. The announced investigation will assess the extent of legacy contamination; a source connection to the Love Canal landfill has not been established.",
         "A surface screening result does not answer every environmental question about the fill."
       ],
@@ -1227,16 +1235,17 @@ const featuredSiteRecords: AtlasSite[] = [
   },
   {
     id: "niagara-erie-radiological-assessment",
-    updateNote: "Updated EPA referrals to 41 as of November 6 and added the announced residential-removal milestone and school follow-up.",
+    updateNote: "Added the November 20 DEC bulletin: 42 regional referrals, cleanup begun at two homes and supplemental assessment begun at Witmer Road. Retained earlier dated snapshots.",
     name: "Niagara–Erie Residential Radiological Assessment",
     municipality: "Town of Niagara",
     county: "Niagara",
     category: "radiological",
     summary:
-      "Ongoing regional assessment using aerial, roadway and property-level surveys. EPA reported 41 referrals as of November 6, 2026 and announced cleanup at two homes for the week of November 9. Screening or referral alone does not confirm contamination.",
+      "Ongoing regional assessment using aerial, roadway and property-level surveys. DEC's November 20, 2026 update reported 42 regional referrals and cleanup begun at two Town of Niagara homes. Screening or referral alone does not confirm contamination.",
     evidenceStatus: "research-in-progress",
     coordinates: [-79.035, 43.125],
     newsEvents: [
+      { date: "November 20, 2026", headline: "DEC confirms residential cleanup and Witmer assessment underway", summary: "The bulletin reports 42 regional EPA referrals and work begun at two Town of Niagara homes, plus weather-dependent Witmer Road assessment. Begun work is distinct from completed removal.", publisher: decemberSources.necra.publisher, url: decemberSources.necra.url, reach: "Regional" },
       { date: "November 6, 2026", headline: "EPA announces residential radioactive-soil removal", summary: "EPA reported 41 referrals and scheduled cleanup at two homes for the week of November 9. The announcement describes excavation, screening and off-site disposal; it does not verify completed removals.", publisher: "U.S. Environmental Protection Agency", url: "https://response.epa.gov/site/site_profile.aspx?site_id=17492", reach: "Regional" },
       {
         date: "July 2026",
@@ -1256,6 +1265,7 @@ const featuredSiteRecords: AtlasSite[] = [
       },
     ],
     sources: [
+      decemberSources.necra,
       { title: "November 6, 2026 — 41 referrals and planned residential removals", publisher: "U.S. Environmental Protection Agency", url: "https://response.epa.gov/site/site_profile.aspx?site_id=17492" },
       { title: "October 23, 2026 agency snapshot — earlier screening and referral figures", publisher: "New York State Department of Environmental Conservation", url: "https://content.govdelivery.com/accounts/NYSDEC/bulletins/42f64bd" },
       { title: "Catholic Academy follow-up assessment", publisher: "WNYAtlas", url: "/sites/catholic-academy-niagara-falls-radiological-assessment" },

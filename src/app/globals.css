@@ -7483,3 +7483,19 @@ footer {
   .site-header { grid-template-columns: auto minmax(0, 1fr) auto; gap: 1rem; }
   .main-nav { min-width: 0; flex-wrap: wrap; justify-content: center; row-gap: .4rem; padding: .75rem 0; }
 }
+/* Source-led inventories: readable columns on desktop, horizontal scroll on mobile. */
+.research-table-scroll { overflow-x: auto; margin: 1.5rem 0; }
+.research-table-scroll table { width: 100%; border-collapse: collapse; text-align: left; font-size: 1rem; }
+.research-table-scroll caption { text-align: left; font-weight: 700; padding-bottom: 1rem; }
+.research-table-scroll th, .research-table-scroll td { padding: 1rem; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+.research-table-scroll th p { font-weight: 400; }
+.research-table-scroll td p:first-child { margin-top: 0; }
+.waste-inventory-table { min-width: 680px; }
+.waste-inventory-table th:first-child { width: 25%; }
+.waste-inventory-table td:nth-child(2) { width: 16%; }
+.research-table-scroll a { overflow-wrap: anywhere; text-underline-offset: 3px; }
+.soil-project-findings { padding: 3rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 100px; }
+.soil-project-findings h2 { font: 500 clamp(1.9rem, 4vw, 3rem)/1.18 Georgia, serif; }
+.soil-project-findings p { max-width: 860px; line-height: 1.8; }
+.research-definitions dt { font-weight: 700; margin-top: 1.25rem; }
+.research-definitions dd { margin: .5rem 0 1rem; line-height: 1.7; }

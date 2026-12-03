@@ -17,6 +17,7 @@
     "rank:site-history": "node scripts/rank-site-history.mjs"
   },
   "dependencies": {
+    "@next/third-parties": "16.2.11",
     "maplibre-gl": "^6.0.0",
     "next": "^16.0.0",
     "postgres": "^3.4.7",

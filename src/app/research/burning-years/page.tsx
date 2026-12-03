@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
+import { BurningYearsInventory } from "@/components/burning-years-inventory";
 import { ResearchSectionNav } from "@/components/research-section-nav";
 import { burningYearsPlaces, burningYearsSources as sources } from "@/data/burning-years";
 import { buffaloAreaDRevised } from "@/data/industrial-history-sources";
@@ -23,14 +24,15 @@ export default function BurningYearsPage() {
   return <main>
     <SiteHeader />
     <header className={styles.hero}>
-      <p className="eyebrow">Historical investigation · Reviewed October 19, 2026</p>
+      <p className="eyebrow">Historical investigation · Expanded December 3, 2026</p>
       <h1>The Burning Years</h1>
       <p className={styles.subtitle}>How Western New York burned its waste and buried the ash</p>
       <p>Municipal furnaces, chemical-waste incinerators and burning dumps reduced waste volume while creating emissions and residues. Their histories continue through disposal grounds, cleanup records and questions about what reached surrounding communities.</p>
       <a className={styles.jump} href="#waste-trails">Follow the waste trails ↓</a>
     </header>
-    <ResearchSectionNav items={[{ href: "#regional-record", label: "The regional record" }, { href: "#waste-trails", label: "Waste and ash trails" }, { href: "#health", label: "Exposure and health" }, { href: "#places", label: "Explore the places" }, { href: "#open-record", label: "Unanswered questions" }]} />
+    <ResearchSectionNav items={[{ href: "#municipal-inventory", label: "Municipal inventory" }, { href: "#ash-inventory", label: "Ash destinations" }, { href: "#park-incinerators", label: "Park incinerators" }, { href: "#regional-record", label: "Regional record" }, { href: "#waste-trails", label: "Waste trails" }, { href: "#health", label: "Exposure and health" }, { href: "#open-record", label: "Open questions" }]} />
     <div className={styles.content}>
+      <BurningYearsInventory />
       <section id="regional-record" className={styles.section}>
         <p className="eyebrow">The 1960s survey</p>
         <h2>Pollution controls were already falling short.</h2>

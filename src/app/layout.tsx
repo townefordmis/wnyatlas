@@ -4,6 +4,7 @@ import "./globals.css";
 
 import { SiteContactFooter } from "@/components/site-contact-footer";
 import { BackToTop } from "@/components/back-to-top";
+import { SiteAnalytics } from "@/components/site-analytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.wnyatlas.com"),
@@ -60,6 +61,12 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  // Measurement IDs are public. Keep the site's default in source so deployment
+  // works without a host-specific setting; an environment value can override it.
+  const measurementId = process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID ?? "G-2MQS4VS1PP";
+  const analyticsEnabled = process.env.NODE_ENV === "production"
+    && (!process.env.VERCEL_ENV || process.env.VERCEL_ENV === "production")
+    && /^G-[A-Z0-9]+$/.test(measurementId);
   return (
     <html lang="en">
       <body>
@@ -69,6 +76,7 @@ export default function RootLayout({
         <div id="main-content">{children}</div>
         <BackToTop />
         <SiteContactFooter />
+        {analyticsEnabled && <SiteAnalytics measurementId={measurementId} />}
       </body>
     </html>
   );

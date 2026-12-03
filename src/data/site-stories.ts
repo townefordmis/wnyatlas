@@ -1733,7 +1733,7 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "niagara-erie-radiological-assessment": {
-    lastReviewed: "November 24, 2026",
+    lastReviewed: "December 3, 2026",
     background: [
       "The Niagara and Erie County Radiological Assessment is a regional investigation of properties where historic industrial slag or other fill may contain elevated naturally occurring radioactive material. It is an assessment program, not a finding that every contacted or screened property is contaminated.",
       "The current work has three linked phases: EPA aerial surveys in late 2023 and summer 2024, vehicle-based roadway surveys beginning in 2025, and ground surveys that began in fall 2025. DEC says the aerial phase identified no areas of immediate concern; the later phases use closer-range instruments and records to decide where property-level investigation is warranted.",
@@ -1784,6 +1784,10 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
         event: "Congressman Tim Kennedy requested written answers from EPA and USACE about material origins, sampling and laboratory analysis, testing timelines, risk assessments, resident protections, relocation assistance, and property values. The request does not establish the source of the material.",
       },
       {
+        period: "November 20, 2026 — agency progress update",
+        event: "DEC reported 42 regional EPA referrals, excavation and disposal begun at two Town of Niagara homes, and supplemental assessment begun at Witmer Road, weather dependent. These are dated milestones, not completed cleanup certifications or confirmed contamination at every referred parcel.",
+      },
+      {
         period: "November 2026 — residential cleanup announced",
         event: "EPA's November 6 update reported 41 referrals and scheduled excavation, screening and off-site disposal at two residential properties for the week of November 9. This establishes an announced start, not verified completion. Material origins remain under investigation.",
       },
@@ -1807,8 +1811,8 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
       "Results and cleanup decisions must be communicated separately for each property rather than generalized across neighborhoods.",
     ],
     presentDay: [
-      "EPA reported 41 referrals as of November 6, 2026, up from 37 in the October 23 update. Cleanup at two homes was scheduled for the week of November 9; a subsequent field report is needed to verify work performed.",
-      "The October 23, 2026 DEC snapshot reports more than 1,100 signed access agreements, more than 1,080 properties screened, approximately 900 notifications requiring no additional radiological investigation and more than 150 results under review. These overlapping stages retain their October date; only the referral figure has been superseded by EPA's November 6 update. The four properties recommended for voluntary temporary relocation remain an August 31 snapshot. None of these counts identifies a material source or should be added into a contamination total.",
+      "DEC's November 20, 2026 bulletin reports 42 regional EPA referrals and cleanup begun at two Town of Niagara homes. Earlier snapshots reported 37 referrals October 23 and 41 November 6. Work begun does not establish completed removal or restoration.",
+      "DEC's November 20 update gives more than 1,170 signed access agreements, 1,138 screenings and 980 notifications requiring no further radiological investigation. These stages overlap and are not added together as contamination counts. The four properties recommended for voluntary temporary relocation remain a separate August 31 snapshot.",
       "EPA identifies the assessment as NY8180000160, a Removal Only Site that is not on the National Priorities List. This program record does not classify every screened property as contaminated.",
       "The regional assessment is ongoing. Agencies are moving from broad screening toward property-specific surveys, soil sampling, laboratory identification, exposure review, and response decisions. Some households have been offered voluntary temporary relocation while that work proceeds.",
       "No public finding reviewed by WNYAtlas establishes that the residential investigation has contaminated drinking-water supplies. That is cautious reassurance, not proof that every water pathway is impossible: the answer depends on the radionuclides present, fill composition, soil chemistry, groundwater conditions, runoff, and actual exposure points.",

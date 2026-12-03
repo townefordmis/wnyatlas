@@ -33,7 +33,7 @@ export const siteConnectionGroups: SiteConnectionGroup[] = [
     name: "School follow-up within the regional radiological assessment",
     summary: "The school assessment follows NECRA screening. Inclusion does not establish contamination or a particular industrial source.",
     members: [
-      { siteId: "catholic-academy-niagara-falls-radiological-assessment", role: "Sampling and laboratory follow-up", connection: "September screening led to November 11 sampling; analytical results remain pending in the reviewed reporting." },
+      { siteId: "catholic-academy-niagara-falls-radiological-assessment", role: "Preliminary findings and laboratory follow-up", connection: "November 19 reporting describes preliminary radioactive material beneath parking areas and interior screening below concern levels; final soil and radon results remained pending." },
       { siteId: "niagara-erie-radiological-assessment", role: "Regional investigation", connection: "The broader record tracks screening, referrals and residential-removal announcements as separately dated stages." },
     ],
   },

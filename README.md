@@ -20,6 +20,9 @@ The project asks a simple question:
 
 ## Current foundation
 
+The [December 3, 2026 source review](research/december-2026-update-review.md) records the
+latest investigation updates, waste-infrastructure inventory and unresolved publication checks.
+
 For research planning, start with the [ranked follow-up priorities](research/follow-up-priorities.md). It consolidates site notes, candidate lists, school reviews, historical leads, and deferred topics from highest expected research value to work that should wait for stronger evidence. Run `npm run rank:research-followups` to refresh the register after editing its priority configuration or the underlying records.
 
 - Next.js App Router
@@ -49,6 +52,9 @@ cp .env.example .env.local
 
 Open [http://localhost:3000](http://localhost:3000). The first map uses
 OpenStreetMap raster tiles and the typed starter records; no database is required.
+
+For production referral and traffic reporting, follow [analytics setup](research/analytics-setup.md).
+The production GA4 stream is configured in source; `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` can override it before building.
 
 ## Useful checks
 

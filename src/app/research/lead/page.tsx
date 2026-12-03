@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
+import { EastSideSoilFindings } from "@/components/east-side-soil-findings";
 import { LeadReadingNav } from "@/components/lead-reading-nav";
 import { LeadHistoryMap } from "@/components/lead-history-map";
 import { historicalLeadRecords, leadPlaceRecords } from "@/data/lead-investigation";
@@ -73,6 +74,7 @@ export default function LeadResearchPage() {
     </header>
     <LeadReadingNav />
     <div className={styles.content}>
+      <EastSideSoilFindings />
       {leadChapters.map(chapter => <section id={chapter.id} key={chapter.id} className={`${styles.section} ${styles.chapter}`}>
         <p className="eyebrow">{chapter.eyebrow}</p><h2>{chapter.title}</h2>
         {(chapter.id === "paint-industry" ? [{ text: "Historical maps place white-lead and paint firms in the Elk Street district. Later investigators identified lead oxide and lead carbonate in buried paint-like waste and attributed it most likely to those industries. The findings document a local pigment legacy; they do not identify the source of paint in an individual home.", sources: [s.elk] }] : chapter.id === "other-paint" ? [{ text: "Pratt & Lambert operated separate paint/resin and lacquer plants along Scajaquada Creek. Manufacturing and waste records are documented, but lead-specific Buffalo products and pigment processes remain unverified. Its two properties need their own evidence.", sources: [s.pratt, s.creek] }] : chapter.paragraphs).map((paragraph, index) => <div className={styles.prose} key={index}>{"heading" in paragraph && paragraph.heading && <h3>{paragraph.heading}</h3>}<p>{paragraph.text}</p><Sources sources={paragraph.sources} /></div>)}
