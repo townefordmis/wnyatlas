@@ -813,7 +813,11 @@ export const documentedCampusHistory: Record<
       "State records list a November 2006 Certificate of Completion for the Former Buffalo Service Station cleanup. Connected Fourth Street, off-site, and voluntary-cleanup records include site-management or periodic-review documentation.",
     sourceUrl:
       "https://extapps.dec.ny.gov/data/DecDocs/C915194/Work%20Plan.BCP.C915194.2005-03-25.IRMWP%20Final%203%2025%2005.pdf",
-    additionalSources: [{ label: "DEC Former Buffalo Service Station document collection — C915194", url: "https://extapps.dec.ny.gov/data/DecDocs/C915194/" }],
+    additionalSources: [
+      { label: "DEC Former Buffalo Service Station document collection — C915194", url: "https://extapps.dec.ny.gov/data/DecDocs/C915194/" },
+      { label: "July 2012 review — three adjoining HealthNow office parcels", url: "https://extapps.dec.ny.gov/data/DecDocs/C915203/Report.BCP.C915203.2012-07-01.PRR.pdf#page=6" },
+      { label: "Fourth Street 915167 — 2001 decision and school sampling", url: "https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915167.2006-09-14.R_Site_Mgmt_Plan-4th%20St.pdf#page=49" },
+    ],
     sourceLabel: "DEC Interim Remedial Measure Work Plan — C915194",
   },
   "65 & 111 GREAT ARROW AVE": {

@@ -2290,15 +2290,13 @@ const featuredSiteRecords: AtlasSite[] = [
     evidenceStatus: "well-documented",
     coordinates: [-78.88303247319787, 42.885725283841616],
     sources: [
+      { title: "Former Buffalo Service Center — C915194 document repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915194/" },
+      { title: "July 2012 review — C915194, C915195 and C915203; parcel histories and excavation totals", publisher: "NYSDEC / Benchmark", url: "https://extapps.dec.ny.gov/data/DecDocs/C915203/Report.BCP.C915203.2012-07-01.PRR.pdf" },
+      { title: "Fourth Street 915167 — separate school-adjoining site, 2001 decision in 2006 management plan", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915167.2006-09-14.R_Site_Mgmt_Plan-4th%20St.pdf#page=44" },
       {
         title: "Region 9 Environmental Cleanup Success Stories",
         publisher: "New York State Department of Environmental Conservation",
         url: "https://dec.ny.gov/environmental-protection/site-cleanup/regional-remediation-project-information/region-9/der-success-stories",
-      },
-      {
-        title: "Former Buffalo Service Station DEC Documents",
-        publisher: "New York State Department of Environmental Conservation",
-        url: "https://extapps.dec.ny.gov/data/DecDocs/C915194/",
       },
     ],
   },

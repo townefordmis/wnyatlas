@@ -2829,9 +2829,9 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "west-genesee-former-mgp": {
-    lastReviewed: "July 29, 2026",
+    lastReviewed: "December 14, 2026",
     background: [
-      "A manufactured-gas plant operated on this approximately 1.65-acre West Genesee Street property from 1848 to 1948. Coal-gas production left wastes containing volatile organic compounds, PAHs, and cyanide in soil and groundwater.",
+      "The former Buffalo Gas Light works operated from about 1848 to 1948 on the later Buffalo Service Center and BURA West parcels, C915194 and C915195. The July 2012 review describes those parcels as approximately 4.9 and 1.7 acres. The office redevelopment also included the separate 4 New Seventh Street parcel, C915203, with its own petroleum-use history.",
       "After a long investigation, contaminated material was excavated and disposed of off site. New York issued a Certificate of Completion in 2006, and the property was redeveloped for the HealthNow/Blue Cross Blue Shield headquarters.",
     ],
     timeline: [

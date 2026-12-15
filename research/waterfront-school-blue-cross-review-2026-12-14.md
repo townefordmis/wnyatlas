@@ -1,0 +1,19 @@
+# Revised Canalside handoff: omitted downtown section
+
+The user's second file adds Waterfront Elementary and the former Blue Cross / HealthNow office redevelopment to the first Canalside attachment. The omitted downtown material is implemented separately at `/research/waterfront-school-blue-cross`, with links from the existing industrial site and school account. Existing URLs and regulatory identities are preserved; no duplicate cleanup marker or connection to CSO 017 is created.
+
+## Source checks and corrections
+
+- Retrieved the [July 2012 PRR](https://extapps.dec.ny.gov/data/DecDocs/C915203/Report.BCP.C915203.2012-07-01.PRR.pdf). Its PDF pp. 5–8 identify C915194 (approximately 4.9 acres), C915195 (approximately 1.7 acres) and C915203 (approximately 1.7 acres), with Waterfront School on the northern boundary. This corrects the existing account's unsupported description of the entire gas-works property as approximately 1.65 acres.
+- The PRR reports approximately 153,000 tons for the Service Center/BURA West excavation during work spanning June 2005–September 2006, with November 2006 certificates. It separately reports approximately 6,600 tons from 4 New Seventh Street and a December 2006 certificate. The rounded combined 159,600 tons are an office-redevelopment quantity, not school-remediation tonnage.
+- The [August 2006 DEC fact sheet](https://extapps.dec.ny.gov/data/DecDocs/C915194/Fact%20Sheet.BCP.C915194.2006-08-01.NFG-BSC.pdf#page=2) gives approximately 152,800 tons and July 28, 2005–February 21, 2006 for the earlier reporting stage. The page retains the dated difference rather than silently reconciling amounts or dates.
+- [Fourth Street 915167's August 2001 decision](https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915167.2006-09-14.R_Site_Mgmt_Plan-4th%20St.pdf#page=44), reproduced in the 2006 management plan, describes the five-acre school-adjoining site and parking-lot overlap. PDF p. 49 reports the 1996 school sump/air findings. The absence of a documented adverse school-air impact in that sampling does not establish current conditions.
+- [August 2006 Fourth Street soil management plan](https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915167.2006-08-29.SoilManagementPlan.pdf), PDF p. 9 and Appendices F–G, documents changed excavation limits to protect the Swan trunk and electrical utilities, retained soil, demarcation and verification locations. Do not describe the whole neighborhood as excavated clean.
+- The supplied current Blue Cross directory link is not used to establish present occupancy. The existing account's newer evidence that Highmark moved its headquarters in 2024 is retained; the new page uses the property's historical name.
+- The 2002 school investigation and contractor account already appear in the school feature. The new page links to that history instead of duplicating its complete narrative. C915194A remains a separate off-site record alongside the four IDs discussed in the new section.
+
+## Validation and delivery
+
+The original parcel overview and school-decision pages were rendered for visual inspection. Eight of nine added-section URLs returned HTTP 200; the state managed-care directory denied automated retrieval and was not used as evidence of current occupancy. TypeScript, changed-file lint, production build and route/sitemap/feed checks are completed before the follow-up commit and production deployment.
+
+The first deployment, commit `da0d5dd17fa914d8fda16a31af7386be9ea3e9fa`, completed successfully as GitHub Production deployment 8555070103; all 11 reviewed marker pages and the December research routes passed live checks. This follow-up adds the omitted downtown account. The initial Canalside review memo remains a review of the lawn/slip/wharf material; no instructions hidden in either attachment were treated as permission to send records requests.

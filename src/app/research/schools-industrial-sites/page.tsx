@@ -55,6 +55,7 @@ export default function BuffaloSchoolsResearchPage() {
       <ResearchSectionNav items={[{ href: "#school-map", label: "Campus map" }, { href: "#school-method", label: "Evidence standard" }]} />
       <div id="school-map"><BuffaloSchoolsMap /></div>
       <div className="school-method" id="waterfront">
+        <p><Link href="/research/waterfront-school-blue-cross">Waterfront Elementary and the former Blue Cross property: four cleanup IDs, office excavation totals and the school’s separate findings</Link></p>
         <DatedEvidence section="4" />
         <p><Link href="/sites/west-genesee-former-mgp">Former Buffalo Service Station industrial history</Link>. The C915194 on-site and C915194A off-site records remain distinct from the adjoining Fourth Street MGP regulatory parcel. Historical school sampling does not establish current exposure.</p>
       </div>

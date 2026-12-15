@@ -9,6 +9,7 @@ const BASE_URL = "https://www.wnyatlas.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const publicPages: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/research/waterfront-school-blue-cross`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/research/ub-reactor`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/research/aro-corporation`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.65 },
     { url: `${BASE_URL}/research/waste-infrastructure`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
