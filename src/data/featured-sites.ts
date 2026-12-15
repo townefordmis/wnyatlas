@@ -24,6 +24,113 @@ import { cayugaCreekDisposalSites, gibsonReviewSource, dibaccoPhaseIISource, dib
 
 const featuredSiteRecords: AtlasSite[] = [
   {
+    id: "bisonite-paint-tonawanda",
+    name: "Bisonite Paint — Military Road",
+    municipality: "Town of Tonawanda",
+    county: "Erie",
+    category: "cleanup",
+    summary: "Former paint lagoon and trench at 2266–2268 Military Road. DEC certified a restricted-use cleanup in November 2026; soil and drums went to Niagara Falls Landfill, excavation water entered Tonawanda's sewer system, and remaining contamination requires controls and monitoring.",
+    evidenceStatus: "well-documented",
+    updateNote: "Added the November certification, documented waste destinations, continuing controls and unresolved neighboring-property monitoring questions.",
+    coordinates: [-78.883127518339819, 42.998894626580842],
+    sources: [
+      { title: "Bisonite Paint C915010 — DEC project document repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915010/" },
+      { title: "November 2026 cleanup certification fact sheet", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/der/factsheet/c915010coc.pdf" },
+      { title: "Final Engineering Report — cover dated May 5, 2025; repository filename dated 2026; disposal table PDF p. 35", publisher: "Marsh Engineering / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915010/Report.BCP.C915010.2026-05-05.Final%20Engineering%20Report.pdf#page=35" },
+      { title: "Certificate and November 16, 2026 transmittal — restricted use and first review deadline", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915010/Certificate%20of%20Completion.BCP.C915010.2026-11-13.Certificate%20of%20Completion.pdf" },
+      { title: "December 2023 decision — site history, groundwater and selected remedy", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915010/Decision%20Document.BCP.C915010.2023-12-19.Final%20DD.pdf" },
+      { title: "November 2023 investigation — current parcels and former off-site landspreading area", publisher: "Marsh Engineering / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915010/Report.BCP.C915010.2023-11-30.Final%20RI-AAR.pdf#page=10" },
+    ],
+    newsEvents: [
+      { date: "November 2026", headline: "DEC certifies a cleanup with continuing restrictions", summary: "The 0.800-acre property receives a restricted-use certificate. Cover maintenance, groundwater monitoring and vapor evaluation continue; certification does not mean all contamination was removed.", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/der/factsheet/c915010coc.pdf", reach: "Local" },
+    ],
+    story: {
+      lastReviewed: "December 14, 2026",
+      background: [
+        "Bisonite manufactured water- and oil-based paints from 1947 to 1991. The present Brownfield Cleanup Program site, C915010, covers 0.800 acres at 2266–2268 Military Road. It includes a former settling lagoon and the trench associated with paint wastewater, rather than the entire historical paint operation.",
+        "The 2023 investigation distinguishes a former tank farm and landspreading area to the south, remediated in 1996 under a separate voluntary-cleanup program. Before 1978, paint-production wastes were disposed through the lagoon and landspreading. Lagoon use stopped in 1978; subsequent backfilling did not establish that the wastes had first been removed.",
+      ],
+      timeline: [
+        { period: "1947–1991", event: "Paint manufacturing generated solvent, pigment and wastewater disposal concerns across the historical property." },
+        { period: "1978", event: "DEC required landspreading to stop; use of the settling lagoon also ceased." },
+        { period: "1996", event: "The southern tank-farm and landspreading property was remediated separately from the current brownfield site." },
+        { period: "December 2023", event: "DEC selected source excavation, a maintained cover, groundwater monitoring, vapor evaluation and land/groundwater restrictions." },
+        { period: "July–October 2024", event: "The engineering report records removal of boundary soil, lagoon/trench material and buried drums, plus a permitted August sewer discharge." },
+        { period: "November 2026", event: "DEC certified the restricted-use cleanup; its November 16 transmittal sets the first periodic review and controls certification for March 2028." },
+      ],
+      documentedImpacts: [
+        "DEC documented VOCs, SVOCs, metals and PCBs. Its December 2023 decision describes groundwater flow from southeast to northwest and states that off-site migration of the investigated groundwater contamination and free product had not been observed. That dated finding does not establish present conditions at every neighboring property.",
+        "The engineering report records 89 large drums or drum remnants plus smaller containers during excavation. Table 4-4 lists 2,300.79 tons of lagoon soil, 183.03 tons of trench soil, 171.88 tons of boundary soil and 26.35 tons of drums/contents and metal waste sent to Allied Waste Niagara Falls Landfill, 5600 Niagara Falls Boulevard. Lagoon plus trench totals 2,483.82 tons. The fact sheet's approximately 27 tons of debris differs from the table's 26.35 tons.",
+        "The report's water-removal account describes accumulated excavation rainwater/runoff, sampling and a Town of Tonawanda industrial sewer permit. Table 4-4 records 6,300 gallons discharged to that sewer system on August 24, 2024; the narrative says no pretreatment was required. Concrete/asphalt went to Swift River Associates in Tonawanda; its quantity is unreported. These destinations do not establish a Bird Island delivery or river concentration.",
+      ],
+      cleanupAndControls: [
+        "The certificate allows commercial/industrial use under a Track 4 restricted-use remedy. The restored building/asphalt cover and clean-stone cover, environmental easement, groundwater-use restriction, monitoring and soil-vapor evaluation remain part of site management.",
+        "The certificate names Tonawanda Storage Properties LLC as owner and it and ACM Northfield CR#3, LLC as holders. Its November 16, 2026 transmittal requires implementation of the approved site management plan and a first periodic review in March 2028.",
+      ],
+      presentDay: [
+        "Cleanup requirements were certified, while remaining contamination continues under controls. The engineering report anticipates four on-site wells and off-site MW-5; later validated groundwater and vapor records are needed to assess conditions after remediation.",
+      ],
+      researchNotes: [
+        "Map marker: official DEC C915010 representative site point, retrieved December 14, 2026. It identifies the current cleanup property, not the whole former factory, a sample location or a contamination boundary.",
+        "Reconcile landfill manifests and the debris-weight difference, recover the final approved management plan and later well/vapor results, and verify the sewer discharge's downstream treatment identity before extending the waste pathway.",
+        "Source dating: the final engineering report's repository filename is dated May 5, 2026, while its cover says May 5, 2025. The fact sheet spells one applicant AMC; the certificate identifies ACM Northfield CR#3, LLC.",
+      ],
+    },
+  },
+  {
+    id: "3800-highland-avenue-sanitizer-removal",
+    name: "3800 Highland Avenue — Hand Sanitizer Removal",
+    municipality: "Niagara Falls",
+    county: "Niagara",
+    category: "cleanup",
+    summary: "EPA announced removal of more than 300 tons of expired hand sanitizer, plus contaminated soil and debris, from an 11-acre warehouse property in January 2026. Later reporting traces 326 pallets from Pennsylvania and a property-owner guilty plea; final receiving facilities and groundwater outcomes remain unresolved.",
+    evidenceStatus: "well-documented",
+    updateNote: "Added EPA's removal history, the Pennsylvania shipment and later enforcement reporting, with disposal and groundwater gaps kept explicit.",
+    coordinates: [-79.044654443415, 43.123430243285],
+    sources: [
+      { title: "January 21, 2026 removal completion announcement", publisher: "U.S. Environmental Protection Agency", url: "https://www.epa.gov/newsreleases/epa-wraps-work-protect-people-hazardous-conditions-3800-highland-ave-niagara-falls-ny" },
+      { title: "3800 Highland Avenue — EPA response profile, site 17087", publisher: "U.S. Environmental Protection Agency", url: "https://response.epa.gov/site/site_profile.aspx?site_id=17087" },
+      { title: "October 26, 2026 — business plea and 326-pallet shipment history", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-10-26/niagara-falls-business-pleads-guilty-to-illegally-storing-dumping-expired-hand-sanitizer" },
+      { title: "September 2026 — separate tenant executive false-statement plea", publisher: "U.S. Department of Justice", url: "https://www.justice.gov/usao-wdny/pr/lockport-man-pleads-guilty-lying-about-hazardous-waste-dumped-niagara-falls" },
+      { title: "Address-point geocode — 3800 Highland Avenue, checked December 14, 2026", publisher: "Esri World Geocoding Service", url: "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3800%20Highland%20Avenue%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson" },
+    ],
+    newsEvents: [
+      { date: "January 21, 2026", headline: "EPA announces removal of the sanitizer stockpile", summary: "EPA reports more than 300 tons of sanitizer removed, with soil/debris also removed, but does not identify the final recycling/disposal facility in its announcement.", publisher: "U.S. Environmental Protection Agency", url: "https://www.epa.gov/newsreleases/epa-wraps-work-protect-people-hazardous-conditions-3800-highland-ave-niagara-falls-ny", reach: "Regional" },
+      { date: "October 26, 2026", headline: "Reporting identifies the property owner's hazardous-waste plea", summary: "BTPM reports JEMF Buffalo Industrial LLC pleaded guilty to unpermitted hazardous-waste storage. Sentencing was scheduled for March 15, 2027; no sentence is asserted here.", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-10-26/niagara-falls-business-pleads-guilty-to-illegally-storing-dumping-expired-hand-sanitizer", reach: "Regional" },
+    ],
+    story: {
+      lastReviewed: "December 14, 2026",
+      background: [
+        "EPA's response concerns an 11-acre warehouse property at 3800 Highland Avenue, parcel 130.14-2-4. Older interconnected buildings, structural concerns and an inoperable fire-suppression system complicated a stockpile of ignitable expired sanitizer near a residential neighborhood.",
+        "October 2026 BTPM reporting, attributing federal prosecutors, identifies JEMF Buffalo Industrial LLC as the property owner and Regional Logistics Group LLC as a tenant. It traces 326 pallets from a Pennsylvania commercial property during January 13–May 18, 2022. The owner and tenant's roles are distinct from the identity of the final cleanup-waste receiver.",
+      ],
+      timeline: [
+        { period: "January–May 2022", event: "According to later prosecution reporting, 326 pallets of sanitizer were shipped from Pennsylvania to the Highland Avenue property." },
+        { period: "January 2023", event: "EPA's profile recounts a fire-department inspection estimating 96,000 gallons stored in three locations. That estimate is not the final removal tonnage." },
+        { period: "December 2023", event: "A joint federal/state investigation confirmed expired sanitizer, attempted burial and ignitable hazardous-waste characteristics." },
+        { period: "Late August–September 2025", event: "State officials referred the site to EPA after unsuccessful efforts to obtain cleanup. The press release says late August; the response profile dates the referral September 5 and an EPA inspection September 10." },
+        { period: "January 21, 2026", event: "EPA announced the sanitizer removal had finished, with contaminated soil/debris also removed and material sent for approved recycling/disposal." },
+        { period: "September 2026", event: "DOJ announced a Regional Logistics executive's false-statement plea concerning the material's arrival and dumping. This was a separate offense from the company's later reported storage plea." },
+        { period: "October 26, 2026", event: "BTPM reported JEMF's guilty plea to unpermitted hazardous-waste storage, with sentencing scheduled for March 15, 2027." },
+      ],
+      documentedImpacts: [
+        "EPA documented ignitable waste, unsafe storage and attempted burial. Its January announcement reports more than 300 tons of sanitizer removed, along with contaminated soil/debris, without giving an exact combined mass or naming the receiving facility.",
+        "The older estimated gallons, incoming pallet count and final removed tons describe different measurements and stages; they should not be added or converted without waste-characterization records. The reviewed removal announcement does not provide a post-removal groundwater result or establish a sanitizer-caused groundwater plume.",
+      ],
+      cleanupAndControls: [
+        "EPA's completed removal addressed the sanitizer stockpile and associated material. That announcement is not a certificate of unrestricted cleanup of every historical use of the property.",
+        "The warehouse removal must be matched to its actual parcel before attaching historical Chisholm-Ryder landfill, nearby brownfield or radiological records to it. A shared address alone cannot establish identical sampling footprints or contaminant sources.",
+      ],
+      presentDay: [
+        "The removal is documented and the later corporate plea is attributed to reporting. Final recycling/disposal destinations, the current deed record and validated groundwater/confirmation data remain follow-up priorities. No future sentencing outcome is assumed.",
+      ],
+      researchNotes: [
+        "Map marker: Esri PointAddress match for 3800 Highland Avenue, score 100, retrieved December 14, 2026. It is a public address point, not the stockpile location, a surveyed parcel outline or a groundwater boundary.",
+        "Obtain the EPA action memorandum, pollution reports, completion report, manifests, receiver certifications and validated soil/groundwater data. Verify current ownership against the deed and keep corporate, tenant and individual enforcement cases separate.",
+      ],
+    },
+  },
+  {
     id: "williamsville-water-mills",
     name: "Williamsville Water Mills / Ellicott Creek Mill District",
     municipality: "Williamsville / Town of Amherst",
@@ -2431,8 +2538,9 @@ const featuredSiteRecords: AtlasSite[] = [
     county: "Niagara",
     category: "radiological",
     summary:
-      "Federal site within the former Lake Ontario Ordnance Works where a 10-acre engineered structure still holds radioactive residues, contaminated soil, and demolition debris. Complete removal and out-of-state disposal were selected, but removal is not complete.",
+      "Federal radioactive-waste site in Lewiston. By August 2026, USACE reported 101 of 102 Phase I areas excavated and over 26,000 cubic yards shipped. A 2025 statement traces shipments through Buffalo by rail to Texas; the containment cell and remaining EU-04 work are unfinished.",
     evidenceStatus: "well-documented",
+    updateNote: "Added dated Phase I progress, the documented Buffalo-to-Texas shipment chain and the remaining EU-04 excavation; cumulative shipments are not assigned wholesale to one receiver.",
     coordinates: [-79.018, 43.228],
     atomicLegacy: {
       era: "Manhattan Project",
@@ -2462,6 +2570,9 @@ const featuredSiteRecords: AtlasSite[] = [
         publisher: "U.S. Army Corps of Engineers",
         url: "https://www.lrd.usace.army.mil/Missions/Projects/Article/3612360/niagara-falls-storage-site/",
       },
+      { title: "July 23, 2025 Corps statement — truck/rail shipment chain to Andrews, Texas", publisher: "U.S. Army Corps of Engineers, reproduced by Niagara Frontier Publications", url: "https://www.wnypapers.com/news/article/current/2025/07/23/163678/army-corps-provides-update-on-nfss" },
+      { title: "September 25, 2026 — Phase I progress and EU-04 pause, quoting the Corps", publisher: "Niagara Frontier Publications / Terry Duffy", url: "https://www.wnypapers.com/news/article/featured/2026/09/25/167111/army-corps-moving-ahead-on-nfss-cleanup" },
+      { title: "August 11, 2025 — project manager on Texas disposal switch", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2025-08-11/removal-of-contaminated-lewiston-soil-still-underway-even-after-recent-injunction" },
       {
         title: "Remedial Investigation Report, Niagara Falls Storage Site",
         publisher: "U.S. Army Corps of Engineers",

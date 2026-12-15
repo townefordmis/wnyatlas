@@ -3044,7 +3044,7 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "niagara-falls-storage-site": {
-    lastReviewed: "August 12, 2026",
+    lastReviewed: "December 14, 2026",
     background: [
       "The 191-acre Niagara Falls Storage Site occupies part of the former Lake Ontario Ordnance Works, a federal explosives complex built during World War II to manufacture trinitrotoluene (TNT). The site's original freshwater-treatment plant supplied that production complex. LOOW produced TNT for about nine months in 1943 before it was decommissioned; in 1944, the Manhattan Engineer District began using this part of the property to receive and store radioactive residues and other wastes from the wartime atomic program.",
       "The first documented radioactive shipments were L-50 and R-10 residues from the Linde uranium-processing operation in Tonawanda. Later receipts included L-30 and F-32 residues and K-65 residues created by processing exceptionally high-grade Belgian Congo pitchblende. Federal records also describe Middlesex Sampling Plant sandblast material, contaminated soil and sediment recovered from nearby ditches and properties, and contaminated rubble and debris generated during investigation and cleanup.",
@@ -3094,9 +3094,17 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
           "USACE signed the decision to remove the entire containment structure and dispose of its contents out of state.",
       },
       {
-        period: "2021–July 2026",
+        period: "2021–2026",
         event:
           "Detailed design advanced while USACE continued security, maintenance, environmental surveillance, and planning for the remaining operable units.",
+      },
+      {
+        period: "July 2025",
+        event: "A July 23 Corps statement says shipments began the week of July 14: lined and tarped intermodal containers traveled by truck to a Buffalo rail-transfer station, then by rail to Waste Control Specialists in Andrews, Texas. It schedules completed containment-structure design for 2027, with subsequent work dependent on funding.",
+      },
+      {
+        period: "August–September 2026",
+        event: "USACE reports 101 of 102 Phase I Balance of Plant areas excavated and restored by August, with over 1,600 truckloads and 26,000 cubic yards shipped. EU-04 is deferred to a future contract after additional contamination was encountered; the main containment structure remains a separate removal project.",
       },
     ],
     documentedImpacts: [
@@ -3113,9 +3121,12 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
     presentDay: [
       "NFSS remains an active federal remediation site and radioactive material is still stored in the Interim Waste Containment Structure. USACE reports that the structure is performing as designed and remains protective, but the selected remedy is complete removal and out-of-state disposal—not permanent retention—and that removal has not been reported as complete.",
+      "The August 2026 Phase I totals concern Balance of Plant excavation outside the containment structure. The remaining EU-04 excavation encountered a deeper and wider CVOC footprint, according to September reporting quoting USACE. The Corps describes demarcation and clean backfill during the pause, with remaining work moved to a future contract.",
+      "The July 2025 Corps statement documents a truck-to-Buffalo, rail-to-Texas disposal chain and says the local route avoids the Lewiston-Porter school district and Tuscarora Nation. It does not name the Buffalo transfer yard or rail carrier. The reviewed records do not establish that every truckload in the later cumulative total went to that Texas facility.",
     ],
     researchNotes: [
-      "Track final design, construction awards, transportation planning, excavation quantities, and disposal destinations.",
+      "Obtain waste profiles, manifests, bills of lading, receiver acceptance records and date-by-date destination totals. Confirm the Buffalo transfer station and carriers before mapping a detailed route; the proposed Michigan destination is not proof of a completed NFSS delivery.",
+      "Keep 2025 shipment statements, August 2026 cumulative Phase I totals, remaining EU-04 work and future containment-cell removal separate. Earlier quantities and future design dates are not additional completed removals.",
       "Keep the federal site boundary and its three operable units distinct from surrounding vicinity properties.",
       "Continue reconciling historical shipment records with the final excavation inventory; early estimates, pre-containment pile volumes, and present structure contents describe different stages and should not be added together.",
     ],

@@ -1,4 +1,19 @@
 {
+  "bisonite-paint-tonawanda": {
+    "kind": "dec-site",
+    "siteCode": "C915010",
+    "reviewed": "2026-12-14",
+    "coordinates": [-78.883127518339819, 42.998894626580842],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915010",
+    "reason": "Marker follows the official DEC C915010 representative point for Bisonite Paint at 2268 Military Road, checked December 14, 2026. It identifies the current cleanup property, not the whole historical factory, a surveyed boundary or a sampling location."
+  },
+  "3800-highland-avenue-sanitizer-removal": {
+    "kind": "address",
+    "reviewed": "2026-12-14",
+    "coordinates": [-79.044654443415, 43.123430243285],
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3800%20Highland%20Avenue%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+    "reason": "Marker uses the Esri PointAddress match for 3800 Highland Avenue, Niagara Falls, NY 14305, score 100, checked December 14, 2026. It is a public address point, not the stockpile location, a surveyed parcel outline or a groundwater contamination boundary."
+  },
   "hamburg-landfill-former-nike-launch-area": {
     "kind": "dec-site",
     "siteCode": "915097",
