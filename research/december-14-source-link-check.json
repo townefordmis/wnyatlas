@@ -1,0 +1,336 @@
+{
+  "checked": "2026-12-14",
+  "scope": "Public narrative sources and located follow-up records; HTTP retrieval does not verify document contents",
+  "results": [
+    {
+      "url": "https://adams-search.nrc.gov/adv-search",
+      "status": 200,
+      "finalUrl": "https://adams-search.nrc.gov/adv-search"
+    },
+    {
+      "url": "https://buffalosewer.org/about/transparency/environmental-compliance/",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/about/transparency/environmental-compliance/"
+    },
+    {
+      "url": "https://buffalosewer.org/app/uploads/2022/04/BSA-LTCP-Appendices-8-1-thru-8-2.pdf",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/app/uploads/2022/04/BSA-LTCP-Appendices-8-1-thru-8-2.pdf"
+    },
+    {
+      "url": "https://buffalosewer.org/app/uploads/2022/04/BSA-LTCP-Volume-I-JAN-2014-COMPLETE-red-size.pdf",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/app/uploads/2022/04/BSA-LTCP-Volume-I-JAN-2014-COMPLETE-red-size.pdf"
+    },
+    {
+      "url": "https://buffalosewer.org/app/uploads/2022/12/PCM-Plan.pdf",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/app/uploads/2022/12/PCM-Plan.pdf"
+    },
+    {
+      "url": "https://buffalosewer.org/app/uploads/2025/03/Exhibit-B-with-Cover.pdf",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/app/uploads/2025/03/Exhibit-B-with-Cover.pdf"
+    },
+    {
+      "url": "https://buffalosewer.org/app/uploads/2025/12/Attachment-3-Draft-SPDES-Permit-Fact-Sheet.pdf",
+      "status": 200,
+      "finalUrl": "https://buffalosewer.org/app/uploads/2025/12/Attachment-3-Draft-SPDES-Permit-Fact-Sheet.pdf"
+    },
+    {
+      "url": "https://dec.ny.gov/sites/default/files/2024-03/listregts.pdf",
+      "status": 403,
+      "finalUrl": "https://dec.ny.gov/sites/default/files/2024-03/listregts.pdf"
+    },
+    {
+      "url": "https://dec.ny.gov/sites/default/files/2026-02/lfleachaterulemakingpres_0.pdf",
+      "status": 403,
+      "finalUrl": "https://dec.ny.gov/sites/default/files/2026-02/lfleachaterulemakingpres_0.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/dar/afs/permits/prr_929240001600053.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/dar/afs/permits/prr_929240001600053.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/915146/Report.HW.915146.2012-03-23.SiteManagementPlanFINAL.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/915146/Report.HW.915146.2012-03-23.SiteManagementPlanFINAL.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/915147/Easement.HW.915147.2026-09-16.Recorded%20EE%20and%20Notice%20to%20Municipality.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/915147/Easement.HW.915147.2026-09-16.Recorded%20EE%20and%20Notice%20to%20Municipality.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/915147/Report.HW.915147.2020-06-04.2019-2020_Periodic_Review.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/915147/Report.HW.915147.2020-06-04.2019-2020_Periodic_Review.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915194/Report.BCP.C915194.2002-01-01.investigationresults-vol.1.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/C915194/Report.BCP.C915194.2002-01-01.investigationresults-vol.1.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Agreement.BCP.C915407.2024-12-31.Former_Gleasons_Nursery.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Agreement.BCP.C915407.2024-12-31.Former_Gleasons_Nursery.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Application.BCP.C915407.2024-07-10.Complete%20Application.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Application.BCP.C915407.2024-07-10.Complete%20Application.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Report.BCP.C915407.2026-08-01.Draft_RIR.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Report.BCP.C915407.2026-08-01.Draft_RIR.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Work%20Plan.BCP.C915407.2026-08-01.Draft_RWP.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/data/DecDocs/C915407/Work%20Plan.BCP.C915407.2026-08-01.Draft_RWP.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R8/50S08_Seneca_Meadows_msw_R8_2024.2025-2-28.AR.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R8/50S08_Seneca_Meadows_msw_R8_2024.2025-2-28.AR.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R9/32S30_Modern_Landfill_MSW_R9_2024.2025-03-01.AR.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R9/32S30_Modern_Landfill_MSW_R9_2024.2025-03-01.AR.pdf"
+    },
+    {
+      "url": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Transfer%20Facilities/Transfer%20Annual%20Reports%20-%202023/R9/15TP0096_East_SideTransfer_Station_ts_R9_2023.2024-02-29.AR.pdf",
+      "status": 200,
+      "finalUrl": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Transfer%20Facilities/Transfer%20Annual%20Reports%20-%202023/R9/15TP0096_East_SideTransfer_Station_ts_R9_2023.2024-02-29.AR.pdf"
+    },
+    {
+      "url": "https://moderncorporation.com/projects/",
+      "status": 200,
+      "finalUrl": "https://moderncorporation.com/projects/"
+    },
+    {
+      "url": "https://moderncorporation.com/wp-content/uploads/2026/09/Modern-LF-Response-to-RFAIs-and-Addl.-Documents-9-4-26.pdf",
+      "status": 200,
+      "finalUrl": "https://moderncorporation.com/wp-content/uploads/2026/09/Modern-LF-Response-to-RFAIs-and-Addl.-Documents-9-4-26.pdf"
+    },
+    {
+      "url": "https://nucleus.iaea.org/sites/connect/IDNpublic/R2D2/Workshop%2012/01%20Historical%20Site%20Assessment.pdf",
+      "status": 200,
+      "finalUrl": "https://nucleus.iaea.org/sites/connect/IDNpublic/R2D2/Workshop%2012/01%20Historical%20Site%20Assessment.pdf"
+    },
+    {
+      "url": "https://oscinc.com/projects/manufactured-gas-plant-remediation-of-mgp-waste/",
+      "status": 200,
+      "finalUrl": "https://oscinc.com/projects/manufactured-gas-plant-remediation-of-mgp-waste/"
+    },
+    {
+      "url": "https://www.buffalo.edu/news/key-issues/decommissioning-ubs-buffalo-materials-research-center.html",
+      "status": 200,
+      "finalUrl": "https://www.buffalo.edu/news/key-issues/decommissioning-ubs-buffalo-materials-research-center.html"
+    },
+    {
+      "url": "https://www.buffalony.gov/DocumentCenter/View/9591/Residential-Drop-off-Hours---updated-09-23-2026?bidId=",
+      "status": 403,
+      "finalUrl": "https://www.buffalony.gov/DocumentCenter/View/9591/Residential-Drop-off-Hours---updated-09-23-2026?bidId="
+    },
+    {
+      "url": "https://www.catholicacademyofniagarafalls.com/assets/Uploads/cd3a0d2719/December-9-2026-Newsletter-1.pdf",
+      "status": 200,
+      "finalUrl": "https://www.catholicacademyofniagarafalls.com/assets/Uploads/cd3a0d2719/December-9-2026-Newsletter-1.pdf"
+    },
+    {
+      "url": "https://www.epa.gov/system/files/documents/2022-07/FinalDoseModeling.pdf",
+      "status": 200,
+      "finalUrl": "https://www.epa.gov/system/files/documents/2022-07/FinalDoseModeling.pdf"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2018/08/14/2018-17456/termination-of-operating-license-for-the-buffalo-materials-research-center-reactor",
+      "status": 200,
+      "finalUrl": "https://unblock.federalregister.gov/"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2013-02-19/html/2013-03762.htm",
+      "status": 200,
+      "finalUrl": "https://www.govinfo.gov/content/pkg/FR-2013-02-19/html/2013-03762.htm"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2018-08-14/html/2018-17456.htm",
+      "status": 200,
+      "finalUrl": "https://www.govinfo.gov/content/pkg/FR-2018-08-14/html/2018-17456.htm"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0037/ML003701761.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML0037/ML003701761.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0108/ML010890288.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML0108/ML010890288.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0210/ML021020167.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML0210/ML021020167.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0309/ML030910141.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML0309/ML030910141.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0409/ML040930140.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML0409/ML040930140.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML0509/ML050960498.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML0509/ML050960498.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1205/ML120540187.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML1205/ML120540187.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1228/ML12286A352.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML1228/ML12286A352.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1309/ML13098A101.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML1309/ML13098A101.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1409/ML14099A241.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML1409/ML14099A241.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1807/ML18075A415.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML1807/ML18075A415.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML1924/ML19248D351.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML1924/ML19248D351.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2003/ML20034A292.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2003/ML20034A292.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2008/ML20083B027.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2008/ML20083B027.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2008/ML20083K715.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2008/ML20083K715.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2009/ML20094N580.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2009/ML20094N580.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2010/ML20100M442.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2010/ML20100M442.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J288.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J288.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J345.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J345.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J384.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J384.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J559.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J559.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J593.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J593.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J602.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J602.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J608.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J608.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J624.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J624.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2011/ML20115J628.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2011/ML20115J628.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2015/ML20153C994.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2015/ML20153C994.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2020/ML20206H511.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML2020/ML20206H511.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML2024/ML20247A417.pdf",
+      "status": 403,
+      "finalUrl": "https://www.nrc.gov/docs/ML2024/ML20247A417.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML9930/ML993080256.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML9930/ML993080256.pdf"
+    },
+    {
+      "url": "https://www.nrc.gov/docs/ML9930/ML993080260.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nrc.gov/docs/ML9930/ML993080260.pdf"
+    },
+    {
+      "url": "https://www.nypirg.org/pubs/202609/NY-Lead_in_School_Report.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nypirg.org/pubs/202609/NY-Lead_in_School_Report.pdf"
+    },
+    {
+      "url": "https://www3.erie.gov/environment/sites/www3.erie.gov.environment/files/2021-07/chestnut_ridge.pdf",
+      "status": 200,
+      "finalUrl": "https://www3.erie.gov/environment/sites/www3.erie.gov.environment/files/2021-07/chestnut_ridge.pdf"
+    },
+    {
+      "url": "https://www3.erie.gov/environment/sites/www3.erie.gov.environment/files/2021-07/erie_county_parks_master_plan_update_final_volume_2-flat-compressed-reduced.pdf",
+      "status": 200,
+      "finalUrl": "https://www3.erie.gov/environment/sites/www3.erie.gov.environment/files/2021-07/erie_county_parks_master_plan_update_final_volume_2-flat-compressed-reduced.pdf"
+    }
+  ]
+}

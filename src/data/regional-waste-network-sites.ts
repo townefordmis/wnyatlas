@@ -10,7 +10,7 @@ export const regionalWasteNetworkSites: AtlasSite[] = [
     summary:
       "Active transformer works at 1747–1755 Dale Road where historic PCB-oil handling contaminated soil, groundwater, buried drains, and a downstream ditch system leading toward the Buffalo River. DEC also records a carefully qualified reported connection between Niagara Transformer waste oil and the Wide Beach cleanup.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.766667, 42.904167],
+    coordinates: [-78.77245672202747,42.90366803082954],
     newsEvents: [
       {
         date: "April 10, 1990",

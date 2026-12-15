@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DatedEvidence } from "@/components/dated-evidence";
 import { WasteInventoryTable } from "@/components/waste-inventory-table";
 import { municipalIncinerators, ashDestinations } from "@/data/waste-infrastructure";
 import { decemberSources as s } from "@/data/december-2026-sources";
@@ -25,6 +26,8 @@ export function BurningYearsInventory() {
       <p>The reviewed listings did not identify surviving incinerators at Como Lake, Ellicott Creek or Akron Falls. That does not establish that none ever existed there. Exact structure coordinates remain unresolved, so park centroids are not used as furnace pins.</p>
       <p>No confirmed ash-disposal location, waste-composition record or contamination measurement has been established here for either park. Ordinary park-refuse handling is a historical interpretation, not evidence of hazardous industrial waste.</p>
       <p><a href={s.parks.url}>{s.parks.publisher}: {s.parks.title}</a></p>
+      <DatedEvidence section="6" id="emery-park" />
+      <p>Chestnut Ridge’s park-specific master plan independently identifies a WPA-era incinerator west of Shelter 24 and recommends masonry repair (project P 4.0, PDF p. 31 / printed V2-63). That locates a documented structure relative to a park landmark; it does not identify an ash burial area or present contamination. <a href="https://www3.erie.gov/environment/sites/www3.erie.gov.environment/files/2021-07/chestnut_ridge.pdf#page=31">County Chestnut Ridge plan</a>.</p>
       <p>The National Register record for Deception Pass describes CCC incinerators as common facilities for park-generated garbage. This supports period context; it does not establish what was burned or where ash went in Erie County.</p>
       <p><a href={s.parkContext.url}>{s.parkContext.publisher}: {s.parkContext.title}</a></p>
     </section>

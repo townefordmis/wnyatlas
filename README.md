@@ -20,8 +20,11 @@ The project asks a simple question:
 
 ## Current foundation
 
-The [December 3, 2026 source review](research/december-2026-update-review.md) records the
-latest investigation updates, waste-infrastructure inventory and unresolved publication checks.
+The [December 14, 2026 handoff review](research/december-14-handoff-review.md) accounts for
+all 14 narratives, newer source findings, validation and remaining evidence gaps. The
+[unsent records-request drafts](research/december-14-record-request-drafts.md) specify the
+next agency and source records needed. The [December 3 review](research/december-2026-update-review.md)
+preserves the earlier investigation and waste-infrastructure verification history.
 
 For research planning, start with the [ranked follow-up priorities](research/follow-up-priorities.md). It consolidates site notes, candidate lists, school reviews, historical leads, and deferred topics from highest expected research value to work that should wait for stronger evidence. Run `npm run rank:research-followups` to refresh the register after editing its priority configuration or the underlying records.
 

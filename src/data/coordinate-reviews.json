@@ -1,0 +1,120 @@
+{
+  "hamburg-landfill-former-nike-launch-area": {
+    "kind": "dec-site",
+    "siteCode": "915097",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.90098665922837,
+      42.71182243093958
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915097",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Hamburg Town Landfill, Lakeview Avenue, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location. It locates the landfill; the former Nike launch area lies immediately south under a separate federal record."
+  },
+  "land-reclamation-landfill": {
+    "kind": "dec-site",
+    "siteCode": "915070",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.72305905225713,
+      42.90056941886133
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915070",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Land Reclamation, Indian Road and Broadway, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location."
+  },
+  "amherst-central-park-westwood-country-club": {
+    "kind": "dec-site",
+    "siteCode": "915291",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.77247573604254,
+      42.979344055493975
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915291",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Amherst Central Park, 772 North Forest Road, checked December 14, 2026 (DEC method 4.2). It is a representative registry point, not a surveyed boundary or sampling location."
+  },
+  "sinclair-refinery-wellsville": {
+    "kind": "dec-site",
+    "siteCode": "902003",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -77.93826003284782,
+      42.10708740133417
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=902003",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Sinclair Refinery, Brooklyn Avenue, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location."
+  },
+  "cayuga-island-industrial-fill": {
+    "kind": "dec-site",
+    "siteCode": "932008",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.98043166067391,
+      43.07108184257269
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=932008",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Cayuga Island, WEST RIVERSHORE DRIVE, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location. This locates the western-end investigation, not all Cayuga Island properties."
+  },
+  "little-valley-superfund": {
+    "kind": "dec-site",
+    "siteCode": "905026",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.7962324892078,
+      42.25169751478207
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=905026",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Little Valley - Route 353, State Route 353 to the Allegheny River, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location. The Little Valley groundwater plume extends approximately eight miles; this pin does not delimit that plume or identify an individual affected well."
+  },
+  "former-buffalo-forge-property": {
+    "kind": "dec-site",
+    "siteCode": "C915280",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.85658495049073,
+      42.89073142196554
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915280",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Former Buffalo Forge Property, 490 Broadway Street, checked December 14, 2026 (DEC method 1.1). It is a representative registry point, not a surveyed boundary or sampling location."
+  },
+  "niagara-transformer-cheektowaga": {
+    "kind": "dec-site",
+    "siteCode": "915146",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.77245672202747,
+      42.90366803082954
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915146",
+    "reason": "Marker follows the NYSDEC Remediation Sites point for Niagara Transformer - Dale Road, 1747 Dale Road, checked December 14, 2026 (DEC method 4.3). It is a representative registry point, not a surveyed boundary or sampling location."
+  },
+  "two-mile-creek-tonawanda": {
+    "kind": "context",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.903,
+      42.986
+    ],
+    "reason": "The marker represents Two Mile Creek in Sheridan Park. DEC 915244 identifies the GE service shop at 175 Milens Road, a separate upstream source property cited for its creek investigation; the factory point is not a creek location.",
+    "sourceUrl": "https://bnwaterkeeper.org/sheridan-park-living-shoreline-rfp/"
+  },
+  "cayuga-creek-erie-county": {
+    "kind": "context",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.716,
+      42.894
+    ],
+    "reason": "The marker represents the Cayuga Creek corridor in Erie County. DEC 915105 locates Depew Village Landfill, one of several source sites discussed here; its point is not the waterway marker.",
+    "sourceUrl": "https://extapps.dec.ny.gov/docs/water_pdf/buffsg1and2rap89.pdf"
+  },
+  "black-creek-village-fill-investigation": {
+    "kind": "context",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.948012,
+      43.08603
+    ],
+    "reason": "Approximate public intersection of 99th Street and Black Creek Drive, not a private sample point or contamination boundary. DEC 932020 identifies Love Canal, whose file contains historical neighborhood records; moving this marker to Love Canal would conflate separate investigations.",
+    "sourceUrl": "https://www.btpm.org/local/2026-11-30/niagara-falls-family-accuses-state-of-stalling-relocation-as-new-tests-begin-on-their-property"
+  }
+}

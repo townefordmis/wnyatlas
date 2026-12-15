@@ -58,7 +58,7 @@ export const erieCayugaExpansion: AtlasSite[] = [
     summary:
       "Former municipal and industrial landfill at Indian Road and Broadway beside Cayuga Creek. State records document hazardous industrial wastes, a 20-to-50-foot waste mass, groundwater flow toward the creek, closure deficiencies, and a later cap-and-control remedy.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.694, 42.898],
+    coordinates: [-78.72305905225713,42.90056941886133],
     story: {
       lastReviewed: "September 14, 2026",
       background: [
@@ -103,7 +103,7 @@ export const erieCayugaExpansion: AtlasSite[] = [
     summary:
       "Former Broadway foundry, blacksmith, and machine-manufacturing complex remediated for The Forge redevelopment. Cleanup removed source areas and black foundry sand while retaining other contamination beneath covers and long-term land-use controls.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.8537, 42.8868],
+    coordinates: [-78.85658495049073,42.89073142196554],
     story: {
       lastReviewed: "September 14, 2026",
       background: [
@@ -149,7 +149,7 @@ export const erieCayugaExpansion: AtlasSite[] = [
     summary:
       "Lakeview Road landscape containing a former municipal landfill and the former Nike BU-51/52 launch area. Their footprints and histories overlap geographically, but federal Nike investigation and landfill monitoring are separate records and do not justify combining contaminant sources.",
     evidenceStatus: "research-in-progress",
-    coordinates: [-78.868, 42.743],
+    coordinates: [-78.90098665922837,42.71182243093958],
     story: {
       lastReviewed: "September 14, 2026",
       background: [

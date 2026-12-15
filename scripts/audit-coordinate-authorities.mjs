@@ -1,6 +1,9 @@
 import fs from "node:fs";
+import { extractCoordinateRecords } from "./lib/coordinate-records.mjs";
 
-const source = [
+const coordinateReviews = JSON.parse(fs.readFileSync(new URL("../src/data/coordinate-reviews.json", import.meta.url), "utf8"));
+
+const sourceFiles = [
   "../src/data/featured-sites.ts",
   "../src/data/research-candidate-additions.ts",
   "../src/data/paint-industry-sites.ts",
@@ -16,31 +19,19 @@ const source = [
   "../src/data/waterway-hubs.ts",
   "../src/data/historic-cleanup-expansion.ts",
   "../src/data/county-expansion-2026.ts",
-]
-  .map((path) => fs.readFileSync(new URL(path, import.meta.url), "utf8"))
-  .join("\n");
+];
 
-const sitePattern =
-  /id: "([^"]+)"[\s\S]*?name: "([^"]+)"[\s\S]*?coordinates:\s*\[\s*(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)\s*,?\s*\]/g;
-const matches = [...source.matchAll(sitePattern)];
-const sites = matches.map((match, index) => {
-  const blockEnd = matches[index + 1]?.index ?? source.length;
-  const block = source.slice(match.index, blockEnd);
-  const decCodes = [
-    ...block.matchAll(/DecDocs\/([A-Z]?\d{6}[A-Z]?)/gi),
-    ...block.matchAll(/siteSources\("([A-Z]?\d{6}[A-Z]?)"/gi),
-  ].map((codeMatch) => codeMatch[1].toUpperCase());
+const sites = sourceFiles.flatMap((file) => extractCoordinateRecords(
+  fs.readFileSync(new URL(file, import.meta.url), "utf8"), file,
+));
 
-  return {
-    id: match[1],
-    name: match[2],
-    longitude: Number(match[3]),
-    latitude: Number(match[4]),
-    decCodes: [...new Set(decCodes)],
-  };
-});
+for (const [id, review] of Object.entries(coordinateReviews)) {
+  const site = sites.find((s) => s.id === id);
+  if (!site || !review.reason || !review.sourceUrl || !review.reviewed) throw new Error(`Incomplete coordinate review: ${id}`);
+  if (site.longitude !== review.coordinates[0] || site.latitude !== review.coordinates[1]) throw new Error(`Coordinate review is stale: ${id}`);
+}
 
-const decCodes = [...new Set(sites.flatMap((site) => site.decCodes))];
+const decCodes = [...new Set([...sites.flatMap((site) => site.decCodes), ...Object.values(coordinateReviews).flatMap((r) => r.kind === "dec-site" ? [r.siteCode] : [])])];
 const endpoint =
   "https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/" +
   "Remediation_Sites/FeatureServer/1/query";
@@ -107,12 +98,22 @@ function distanceMeters(from, to) {
 
 const comparisons = [];
 for (const site of sites) {
-  const comparisonCodes = coordinateSiteCodes.has(site.id)
+  const review = coordinateReviews[site.id];
+  if (review?.kind === "context") {
+    console.log(`Reviewed context marker | ${site.id} | ${review.reason}`);
+    continue;
+  }
+  const comparisonCodes = review?.kind === "dec-site"
+    ? [review.siteCode]
+    : coordinateSiteCodes.has(site.id)
     ? [coordinateSiteCodes.get(site.id)]
     : site.decCodes.slice(0, 1);
   for (const code of comparisonCodes) {
     const official = officialByCode.get(code);
-    if (!official?.geometry) continue;
+    if (!official?.geometry) {
+      if (review?.kind === "dec-site") throw new Error(`Reviewed authority point missing: ${site.id} / ${code}`);
+      continue;
+    }
 
     comparisons.push({
       site,
@@ -137,13 +138,15 @@ console.log(
   `Compared ${new Set(comparisons.map(({ site }) => site.id)).size} atlas places ` +
     `with ${comparisons.length} official NYSDEC site records.`,
 );
+const contextIds = new Set(Object.entries(coordinateReviews).filter(([, r]) => r.kind === "context").map(([id]) => id));
+console.log(`${contextIds.size} contextual markers have documented separate location reviews.`);
 console.log(
-  `${sites.length - new Set(comparisons.map(({ site }) => site.id)).size} places ` +
+  `${sites.length - new Set(comparisons.map(({ site }) => site.id)).size - contextIds.size} places ` +
     "require a non-DEC or manual location check.",
 );
 if (process.argv.includes("--list-manual")) {
   const comparedIds = new Set(comparisons.map(({ site }) => site.id));
-  for (const site of sites.filter(({ id }) => !comparedIds.has(id))) {
+  for (const site of sites.filter(({ id }) => !comparedIds.has(id) && !contextIds.has(id))) {
     console.log(
       `manual | ${site.id} | ${site.longitude},${site.latitude}`,
     );

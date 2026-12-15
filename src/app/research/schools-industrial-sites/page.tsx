@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { BuffaloSchoolsMap } from "@/components/buffalo-schools-map";
 import { SiteHeader } from "@/components/site-header";
+import { DatedEvidence } from "@/components/dated-evidence";
 import { ResearchSectionNav } from "@/components/research-section-nav";
 
 export const metadata: Metadata = {
@@ -53,6 +54,17 @@ export default function BuffaloSchoolsResearchPage() {
 
       <ResearchSectionNav items={[{ href: "#school-map", label: "Campus map" }, { href: "#school-method", label: "Evidence standard" }]} />
       <div id="school-map"><BuffaloSchoolsMap /></div>
+      <div className="school-method" id="waterfront">
+        <DatedEvidence section="4" />
+        <p><Link href="/sites/west-genesee-former-mgp">Former Buffalo Service Station industrial history</Link>. The C915194 on-site and C915194A off-site records remain distinct from the adjoining Fourth Street MGP regulatory parcel. Historical school sampling does not establish current exposure.</p>
+      </div>
+      <section className="school-method" id="school-water">
+        <p className="eyebrow">September 2026 report · Water sampling is separate from soil and radiation</p>
+        <h2>Niagara County school water: the original report’s denominator</h2>
+        <p>NYPIRG and Environment America’s report lists 32 of 52 Niagara County school buildings with at least one outlet above 5 ppb, and 223 of 3,662 outlets above that threshold (PDF p. 21). The threshold is strictly above 5 ppb, not at or above it.</p>
+        <p>The analysis used school-reported state data downloaded July 13, 2026. It used complete 2026–2028 reporting where available and otherwise retained 2023–2025 records, joined by BEDS code. Results can reflect retesting after remediation. These aggregate counts cannot establish that a particular outlet remains in service, identify a radiological finding, or replace a school’s original laboratory results and corrective-action history.</p>
+        <p><a href="https://www.nypirg.org/pubs/202609/NY-Lead_in_School_Report.pdf#page=21">Get the Lead Out New York, county table</a> · <a href="https://www.nypirg.org/pubs/202609/NY-Lead_in_School_Report.pdf#page=26">Methodology</a>.</p>
+      </section>
 
       <section className="school-method" id="school-method">
         <p className="eyebrow">Evidence standard</p>

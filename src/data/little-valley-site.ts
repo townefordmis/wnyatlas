@@ -9,7 +9,7 @@ export const littleValleySite: AtlasSite = {
   summary:
     "An approximately eight-mile trichloroethylene groundwater plume follows the valley from Little Valley toward northern Salamanca. EPA installed treatment on 91 private wells, investigated five current or likely historical source areas, mitigated vapor intrusion at five homes, and left a continuing system of monitoring, treatment, and groundwater-use controls.",
   evidenceStatus: "well-documented",
-  coordinates: [-78.8048, 42.2516],
+  coordinates: [-78.7962324892078,42.25169751478207],
   newsEvents: [
     {
       date: "1996–1997",
@@ -36,7 +36,7 @@ export const littleValleySite: AtlasSite = {
       "The Little Valley Superfund site is not a single fenced parcel. It is an approximately eight-mile plume of trichloroethylene, or TCE, in valley-fill groundwater extending southeast from the Village of Little Valley to the northern edge of Salamanca. The study area contains more than 200 residential properties and, outside the Village of Little Valley public-water district, historically depended on private wells.",
       "TCE was found in private wells in 1982. Sampling from 1989 through 1995 established a long groundwater problem rather than an isolated bad well: EPA's 1996 decision recorded 74 sampled wells, with TCE detected in 55 and concentrations at or above the federal five-microgram-per-liter drinking-water standard in 42.",
       "EPA investigated ten potential source areas from 1997 through 2005. Five were classified as current or likely past sources: Bush Industries, Cattaraugus Cutlery, the Great Triangle/Drum Storage Area, Luminite, and the Ninth Street Landfill. That wording matters. The investigation identified Cattaraugus Cutlery as a current localized source and described Great Triangle, Luminite, and Ninth Street as likely historical sources no longer acting as current sources; the five should not be presented as equally proven or equally active.",
-      "The map pin marks the plume's Little Valley end near the EPA-listed site location. It is a representative point, not a plume boundary, source-area boundary, affected-well location, or statement about any individual property.",
+      "The map pin follows DEC's representative point for site 905026 near the Little Valley end of the corridor, checked December 14, 2026. It is not a plume boundary, source-area boundary, affected-well location, or statement about any individual property.",
     ],
     timeline: [
       {

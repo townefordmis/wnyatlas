@@ -4,6 +4,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import { SiteHeader } from "@/components/site-header";
+import { DatedEvidence } from "@/components/dated-evidence";
+import coordinateReviews from "@/data/coordinate-reviews.json";
 import { StructuredData } from "@/components/structured-data";
 import { LoveCanalDisposalHistory } from "@/components/love-canal-disposal-history";
 import { BuffaloRiverFireHistory } from "@/components/buffalo-river-fire-history";
@@ -282,6 +284,10 @@ export default async function SitePage({ params }: SitePageProps) {
 
         <div className="story-layout">
           <div className="story-body">
+            {site.id in coordinateReviews && <aside className="story-chapter" aria-label="Map location evidence"><h2>Map location</h2><p>{coordinateReviews[site.id as keyof typeof coordinateReviews].reason}</p><p><a href={coordinateReviews[site.id as keyof typeof coordinateReviews].sourceUrl}>Location source · reviewed December 14, 2026</a></p></aside>}
+            {site.id === "former-gleasons-nursery" && <DatedEvidence section="2" id="nursery-application" />}
+            {site.id === "niagara-transformer-cheektowaga" && <DatedEvidence section="3" id="off-site-findings" />}
+            {site.id === "west-genesee-former-mgp" && <section className="story-chapter" id="waterfront-school"><h2>Waterfront School and the former gas works</h2><p><Link href="/research/schools-industrial-sites#waterfront">Read the school-specific history of the 1996 assessment, soil gas survey, 29 test pits, localized cyanide removal recommendation and foundation excavation.</Link></p><p>C915194 and off-site C915194A retain separate regulatory identities; the neighboring Fourth Street record is not merged into this parcel.</p></section>}
             <section className="story-chapter story-overview" id="overview">
               <div className="story-chapter-heading">
                 <span aria-hidden="true">01</span>

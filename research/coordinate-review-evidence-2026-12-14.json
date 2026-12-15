@@ -1,0 +1,103 @@
+{
+  "reviewed": "2026-12-14",
+  "authority": "NYSDEC Remediation Sites FeatureServer layer 1; WGS84 output",
+  "endpoint": "https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Remediation_Sites/FeatureServer/1/query",
+  "features": [
+    {
+      "siteCode": "915097",
+      "name": "Hamburg Town Landfill",
+      "address": "Lakeview Avenue",
+      "locality": "Hamburg",
+      "method": "4.3",
+      "coordinates": [
+        -78.90098665922837,
+        42.71182243093958
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915097"
+    },
+    {
+      "siteCode": "902003",
+      "name": "Sinclair Refinery",
+      "address": "Brooklyn Avenue",
+      "locality": "Wellsville",
+      "method": "4.3",
+      "coordinates": [
+        -77.93826003284782,
+        42.10708740133417
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=902003"
+    },
+    {
+      "siteCode": "915291",
+      "name": "Amherst Central Park",
+      "address": "772 North Forest Road",
+      "locality": "Williamsville",
+      "method": "4.2",
+      "coordinates": [
+        -78.77247573604254,
+        42.979344055493975
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915291"
+    },
+    {
+      "siteCode": "915146",
+      "name": "Niagara Transformer - Dale Road",
+      "address": "1747 Dale Road",
+      "locality": "Cheektowaga",
+      "method": "4.3",
+      "coordinates": [
+        -78.77245672202747,
+        42.90366803082954
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915146"
+    },
+    {
+      "siteCode": "932008",
+      "name": "Cayuga Island",
+      "address": "WEST RIVERSHORE DRIVE",
+      "locality": "NIAGARA FALLS",
+      "method": "4.3",
+      "coordinates": [
+        -78.98043166067391,
+        43.07108184257269
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=932008"
+    },
+    {
+      "siteCode": "905026",
+      "name": "Little Valley - Route 353",
+      "address": "State Route 353 to the Allegheny River",
+      "locality": "Little Valley & Salamanca",
+      "method": "4.3",
+      "coordinates": [
+        -78.7962324892078,
+        42.25169751478207
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=905026"
+    },
+    {
+      "siteCode": "C915280",
+      "name": "Former Buffalo Forge Property",
+      "address": "490 Broadway Street",
+      "locality": "Buffalo",
+      "method": "1.1",
+      "coordinates": [
+        -78.85658495049073,
+        42.89073142196554
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915280"
+    },
+    {
+      "siteCode": "915070",
+      "name": "Land Reclamation",
+      "address": "Indian Road and Broadway",
+      "locality": "Depew",
+      "method": "4.3",
+      "coordinates": [
+        -78.72305905225713,
+        42.90056941886133
+      ],
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915070"
+    }
+  ]
+}

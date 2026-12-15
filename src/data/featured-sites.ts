@@ -72,9 +72,10 @@ const featuredSiteRecords: AtlasSite[] = [
     category: "radiological",
     summary: "Preliminary November 19 findings identified slightly elevated radioactive material beneath parking areas; interior screening was below levels of concern. Agencies did not require immediate action. Final soil analysis, radon results and the material's origin remained unresolved at publication.",
     evidenceStatus: "research-in-progress",
-    updateNote: "Added November 19 preliminary agency findings, pavement shielding, interior screening and pending soil/radon results; preserved historical Anomaly #59 research.",
+    updateNote: "Added the school’s December 9 confirmation of a NECRA results briefing; original numerical soil/radon tables remain unavailable in this review.",
     coordinates: [-78.963702022547, 43.086544001981],
     sources: [
+      { title: "December 9, 2026 school newsletter — NECRA results briefing and Q&A", publisher: "Catholic Academy of Niagara Falls", url: "https://www.catholicacademyofniagarafalls.com/assets/Uploads/cd3a0d2719/December-9-2026-Newsletter-1.pdf" },
       decemberSources.academy,
       { title: "November 11, 2026 on-site reporting and EPA coordinator interview", publisher: "Buffalo Toronto Public Media / Michael Mroziak", url: "https://www.btpm.org/local/2026-11-11/epa-begins-follow-up-radiological-testing-on-grounds-of-niagara-falls-church-and-school" },
       { title: "August 1985 mobile gamma scanning report (ORNL/RASA-85/1) — October 1984 survey; Table 4, printed page 12 / PDF page 17", publisher: "Oak Ridge National Laboratory for the U.S. Department of Energy", url: "https://lmpublicsearch.lm.doe.gov/LMSites/2708-NY.17-9_NFSS.pdf" },
@@ -87,7 +88,7 @@ const featuredSiteRecords: AtlasSite[] = [
     ],
     newsEvents: [{ date: "November 19, 2026", headline: "Preliminary soil findings and interior screening released", summary: "BTPM reported a NECRA letter describing slightly elevated radioactive material beneath parking areas and interior screening below concern levels. Final soil analysis and radon results remained pending.", publisher: decemberSources.academy.publisher, url: decemberSources.academy.url, reach: "Local" }, { date: "November 11, 2026", headline: "EPA samples school parking areas after elevated screening readings", summary: "BTPM observed soil sampling and reported surveys at the school, church and rectory. EPA's coordinator reported no immediate threat to students based on screening; laboratory results were expected to take months.", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-11-11/epa-begins-follow-up-radiological-testing-on-grounds-of-niagara-falls-church-and-school", reach: "Local" }],
     story: {
-      lastReviewed: "December 3, 2026",
+      lastReviewed: "December 14, 2026",
       background: [
         "The Catholic Academy / Prince of Peace campus assessment is part of NECRA. Current screening readings require follow-up; they do not identify a contaminant, its source or an exposure dose.",
         "There is an original federal record for the church parking lot. ORNL's August 1985 mobile gamma scanning report describes an October 3–16, 1984 survey and names Prince of Peace Church, with the rectory listed at 908 North Military Road, in Table 4. It classifies the anomaly as Ra-226 and the property as a parking lot. The report's publication year must not be mistaken for the survey date.",
@@ -108,6 +109,7 @@ const featuredSiteRecords: AtlasSite[] = [
       ],
       cleanupAndControls: ["The November 19 NECRA letter, as reported by BTPM, says pavement provides shielding and EPA, DEC and DOH did not consider immediate intervention necessary. This is a preliminary, location-specific assessment rather than proof of completed remediation or an industrial source."],
       presentDay: [
+        "The school’s December 9 newsletter thanks the NECRA team for presenting results and hosting a Monday evening Q&A. It confirms a later briefing, but does not provide the outdoor laboratory tables, numeric radon results or survey coverage needed to independently evaluate the final findings.",
         "November 19 reporting places interior screening below levels of concern. Radioactive material in subsurface soil is not itself a demonstrated human exposure. Final soil and radon records remain to be obtained; the historical anomaly does not establish continuous conditions since 1984.",
         "Donovan Head Start is a useful comparison with a different evidence status: EPA identified uranium-238-bearing slag beneath its playground and parking lot, and its completed-removals summary records removal and restoration in 2023. EPA found no radiological contamination inside Donovan's building. Those findings and cleanup outcomes cannot be transferred to Catholic Academy, and the comparison does not establish a shared waste source.",
         "Whether all children's outdoor play spaces were surveyed is an open coverage question. The reviewed accounts describe parking-area screening and interior follow-up, but do not provide a complete georeferenced survey of playgrounds, lawns and other outdoor activity areas. This gap establishes neither that those spaces were omitted nor that they are contaminated.",
@@ -282,7 +284,7 @@ const featuredSiteRecords: AtlasSite[] = [
   },
   {
     id: "black-creek-village-fill-investigation",
-    updateNote: "Added late-November fieldwork, groundwater wells, contaminant-specific indoor testing and the relocation dispute; separated family-reported exceedances from agency exposure conclusions.",
+    updateNote: "Added December 10 reporting on planned mercury air retesting following laboratory problems; retained the disputed relocation and exposure assessments.",
     name: "Black Creek Village / 99th Street Fill Investigation",
     municipality: "Niagara Falls",
     county: "Niagara",
@@ -290,8 +292,9 @@ const featuredSiteRecords: AtlasSite[] = [
     summary: "Expanded soil, groundwater and indoor-air investigation near 99th Street. Late-November reporting documents fieldwork and a renewed relocation dispute; family-reported exceedances and the state's exposure assessment are distinct. The neighborhood marker is approximate.",
     evidenceStatus: "research-in-progress",
     coordinates: [-78.948012, 43.08603],
-    newsEvents: [{ date: "November 30, 2026", headline: "Expanded testing begins amid renewed relocation dispute", summary: "State contractors began soil and groundwater fieldwork. The family reported a denied relocation request and consultant results; DEC maintained that an active exposure pathway requiring evacuation had not been established.", publisher: decemberSources.blackCreek.publisher, url: decemberSources.blackCreek.url, reach: "Local" }, { date: "November 13, 2026", headline: "DEC expands investigation to nearby properties and former Black Creek", summary: "DEC and DOH announced an initial investigation following 2026 sampling and historical-record review. The announcement establishes planned investigation, not completed fieldwork or a Love Canal source connection.", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html", reach: "Local" }],
+    newsEvents: [{ date: "December 10, 2026", headline: "Mercury air retesting planned; relocation dispute continues", summary: "BTPM reports a state health letter planning additional mercury air sampling after laboratory problems. Consultant claims and the family’s request for relocation remain attributed and disputed; final well results are not established by this report.", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-12-10/falls-family-says-pregnancy-makes-relocation-from-toxic-home-by-new-york-state-more-urgent", reach: "Local" }, { date: "November 30, 2026", headline: "Expanded testing begins amid renewed relocation dispute", summary: "State contractors began soil and groundwater fieldwork. The family reported a denied relocation request and consultant results; DEC maintained that an active exposure pathway requiring evacuation had not been established.", publisher: decemberSources.blackCreek.publisher, url: decemberSources.blackCreek.url, reach: "Local" }, { date: "November 13, 2026", headline: "DEC expands investigation to nearby properties and former Black Creek", summary: "DEC and DOH announced an initial investigation following 2026 sampling and historical-record review. The announcement establishes planned investigation, not completed fieldwork or a Love Canal source connection.", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html", reach: "Local" }],
     sources: [
+      { title: "December 10, 2026 — state letter and planned mercury air retesting", publisher: "Buffalo Toronto Public Media", url: "https://www.btpm.org/local/2026-12-10/falls-family-says-pregnancy-makes-relocation-from-toxic-home-by-new-york-state-more-urgent" },
       decemberSources.blackCreek,
       decemberSources.blackCreekTesting,
       { title: "November 13, 2026 investigation expansion and DEC statement", publisher: "WIVB / Daniel Telvock, republished by AOL", url: "https://www.aol.com/articles/state-investigate-potential-contamination-99th-195710000.html" },
@@ -312,7 +315,7 @@ const featuredSiteRecords: AtlasSite[] = [
       }
     ],
     story: {
-      lastReviewed: "December 3, 2026",
+      lastReviewed: "December 14, 2026",
       background: [
         "This record separates an earlier chemical-fill removal from a renewed residential investigation. Proximity to Love Canal does not establish the source of newly encountered material."
       ],
@@ -343,6 +346,7 @@ const featuredSiteRecords: AtlasSite[] = [
         "Historical pesticide-fill removal does not establish that every neighboring parcel was investigated or remediated."
       ],
       presentDay: [
+        "December 10 BTPM reporting describes continued relocation demands, consultant opinions and a state health letter planning repeat mercury air sampling after laboratory problems. The article does not establish final groundwater results or a Love Canal source connection.",
         "BTPM reported November 30 that the family's latest relocation request was denied. DEC said the available information had not established an active exposure pathway requiring evacuation; the family and its attorney disputed that assessment. The chemical-fill investigation is separate from NECRA radiological screening.",
         "November 13 reporting describes chemicals in soil, including exceedances of residential cleanup standards, and traces in sump liquid. The announced investigation will assess the extent of legacy contamination; a source connection to the Love Canal landfill has not been established.",
         "A surface screening result does not answer every environmental question about the fill."

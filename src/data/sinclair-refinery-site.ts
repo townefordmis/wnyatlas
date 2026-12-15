@@ -29,7 +29,7 @@ export const sinclairRefinerySite: AtlasSite = {
   summary:
     "A 100-acre former refinery and hazardous-waste landfill beside the Genesee River. Cleanup moved Wellsville's drinking-water intake upstream, reconfigured part of the river, capped approximately 230,000 cubic yards of refinery waste, treated groundwater through a 3,300-foot collection system and constructed wetlands, and left long-term controls over contamination that remains.",
   evidenceStatus: "well-documented",
-  coordinates: [-77.9475, 42.112],
+  coordinates: [-77.93826003284782,42.10708740133417],
   newsEvents: [
     {
       date: "1981–1988",

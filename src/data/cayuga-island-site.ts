@@ -9,7 +9,7 @@ export const cayugaIslandSite: AtlasSite = {
   summary:
     "Residential portions of Cayuga Island were built on documented man-made extensions. A separate 1991 case traced contaminated residential fill to Occidental Chemical, and a renewed 2025–26 state investigation is evaluating mercury, BHC pesticides, soil vapor, indoor air, sump water, and possible exposure along West Rivershore Drive.",
   evidenceStatus: "well-documented",
-  coordinates: [-78.9709, 43.0729],
+  coordinates: [-78.98043166067391,43.07108184257269],
   newsEvents: [
     {
       date: "October 2025–June 2026",
