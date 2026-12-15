@@ -10,6 +10,7 @@ export const regionalWasteNetworkSites: AtlasSite[] = [
     summary:
       "Active transformer works at 1747–1755 Dale Road where historic PCB-oil handling contaminated soil, groundwater, buried drains, and a downstream ditch system leading toward the Buffalo River. DEC also records a carefully qualified reported connection between Niagara Transformer waste oil and the Wide Beach cleanup.",
     evidenceStatus: "well-documented",
+    updateNote: "Added the 1996–1997 project-wide removal totals and the subsequent roof-runoff recontamination history; cemetery and rail-yard findings remain tied to their actual sampling footprints.",
     coordinates: [-78.77245672202747,42.90366803082954],
     newsEvents: [
       {
@@ -22,7 +23,7 @@ export const regionalWasteNetworkSites: AtlasSite[] = [
       },
     ],
     story: {
-      lastReviewed: "August 31, 2026",
+      lastReviewed: "December 14, 2026",
       background: [
         "Niagara Transformer traces its corporate history to Erie Electric Corporation, founded by John H. Darby in 1924. The business built its first Niagara industrial transformer in 1933 and later became Niagara Power Transformer. The environmental record centers on the Dale Road property that Niagara Transformer purchased and developed in 1958.",
         "Until 1980, the plant stored or used PCB-containing oils as insulating fluid in some liquid-filled transformers. Former employees told investigators that waste transformer oil was spread on the formerly unpaved parking lot and driveway for dust suppression and used along the fence beside St. Adalbert's Cemetery for weed control.",
@@ -34,6 +35,8 @@ export const regionalWasteNetworkSites: AtlasSite[] = [
         { period: "1971", event: "Reports described a tank rupture that released an estimated 2,000–4,000 gallons of non-PCB mineral transformer oil in the parking-lot area." },
         { period: "April 1990", event: "Workers reported an oily seep in the ditch south of the property. The seep contained approximately 57,000 ppm PCBs, prompting a detailed investigation." },
         { period: "1990s", event: "Investigators found highly contaminated soil, oily product, groundwater impacts, and PCB sediment in the downstream drainage system. Cleanup addressed source areas and approximately 11,500 cubic yards of contaminated drainage sediment." },
+        { period: "April 1996–September 1997", event: "The 2012 management plan reports removal of 24,000 tons of hazardous waste, 21,000 tons of nonhazardous waste and 18 tons of decontaminated scrap steel across work involving the plant, adjacent cemetery areas, drainage ditches, sewer and retention pond. These are project-wide quantities, not cemetery-only totals." },
+        { period: "1997–2003", event: "The management plan describes PCB-contaminated roof runoff recontaminating parts of the cleaned drainage system, follow-up investigation and later stormwater-treatment work. The original excavation did not end every residual-contamination pathway." },
         { period: "Long-term management", event: "The operating industrial property remains subject to containment, monitoring, inspection, and maintenance requirements." },
       ],
       documentedImpacts: [

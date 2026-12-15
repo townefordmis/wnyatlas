@@ -24,6 +24,87 @@ import { cayugaCreekDisposalSites, gibsonReviewSource, dibaccoPhaseIISource, dib
 
 const featuredSiteRecords: AtlasSite[] = [
   {
+    id: "canalside-north-aud-block",
+    name: "Canalside — North Aud Block",
+    municipality: "Buffalo",
+    county: "Erie",
+    category: "cleanup",
+    summary: "DEC C915406, a distinct North Aud Block cleanup. Historical subsurface lead reached 11,400 ppm; that is not a Great Lawn surface-soil result. A November 2026 draft reports excavation progress and proposes restricted-use areas; certified completion remains unverified.",
+    evidenceStatus: "well-documented",
+    updateNote: "Added depth-specific lead results and the newer November 2026 dual-track proposal, with excavation progress separated from final certification.",
+    coordinates: [-78.87743213542889, 42.87865241551518],
+    sources: [
+      { title: "North Aud Block — C915406 document repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/" },
+      { title: "December 2025 decision — historical soil results and selected remedy", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/Decision%20Document.BCP.C915406.2025-12-10.Final_DD.pdf" },
+      { title: "November 2, 2026 draft dual-track plan — progress, retained soil and proposed controls", publisher: "Roux / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/Work%20Plan.BCP.C915406.2026-11-02.draft_Dual-Track_Excavation_Work_Plan.pdf" },
+      { title: "February 2026 remedial action work plan", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/Work%20Plan.BCP.C915406.2026-02-25.Remedial_Action_Work_Plan.pdf" },
+      { title: "Canalside — separate cleanup parcels and waterfront histories", publisher: "WNYAtlas", url: "/research/canalside" },
+    ],
+    story: {
+      lastReviewed: "December 14, 2026",
+      background: [
+        "North Aud Block, C915406, is separate from Heritage Point and the waterfront lawn, slip and wharf. DEC's December 2025 decision describes 1.870 acres at 130 Main Street, immediately north of the canal/ice rink. The November 2026 consultant plan uses 120 Main Street; the regulatory ID identifies the record despite changing addresses.",
+        "The decision describes seasonal rink-support structures along the site's southern edge. That dated description is not a current building inventory or a basis for assigning soil results to the neighboring rink.",
+      ],
+      timeline: [
+        { period: "December 2025", event: "DEC selected excavation, off-site disposal, confirmation sampling and targeted stabilization around RISB-2, where lead exceeded a leaching threshold." },
+        { period: "February 2026", event: "A remedial action work plan describes implementation of the selected remedy." },
+        { period: "November 2, 2026 draft", event: "Roux reports that approximately 80% of the site had been excavated to unrestricted soil objectives and proposes Track 4 restricted-residential areas where structures and utilities limit excavation. This is a consultant's dated progress report and proposal, not a completion certificate." },
+      ],
+      documentedImpacts: [
+        "The December 2025 decision reports lead above the 63 ppm unrestricted-use soil objective in 3 of 10 surface samples collected at 0–2 inches, with a maximum of 342 ppm. In the separate subsurface investigation, spanning depths up to 18 feet, 20 of 36 samples exceeded that objective; the maximum was 11,400 ppm. These historical sample maxima do not describe the entire site or present surface exposure.",
+        "DEC also identified PAHs and states that the reviewed surface/subsurface soil data did not indicate potential off-site migration. The November draft identifies Allied Waste Niagara Falls Landfill as a destination for excavated material, without providing a final shipment mass balance.",
+      ],
+      cleanupAndControls: [
+        "The November draft proposes retained-soil areas, demarcation, cover, an environmental easement and site management. Existing utilities, shoring and structural footings constrain excavation. Those proposed controls must not be presented as an approved final remedy or a surveyed final boundary.",
+      ],
+      presentDay: [
+        "The reviewed public repository contains newer work documents but no verified completion certificate. Track excavation, validated confirmation results and approval of any remedy modification before changing status. The 11,400 ppm subsurface maximum belongs to North Aud Block, not Canalside's Great Lawn.",
+      ],
+      researchNotes: ["Recover final approval, the engineering report, completion certificate, surveyed excavation limits and waste-receiver totals. Keep this representative DEC point separate from a cleanup boundary."],
+    },
+  },
+  {
+    id: "canalside-heritage-point",
+    name: "Canalside — Heritage Point / South Aud Block",
+    municipality: "Buffalo",
+    county: "Erie",
+    category: "cleanup",
+    summary: "Separate cleanup C915347, historically named 130 Main Street. DEC documented 24,290 tons of soil/fill removed in 2022 and certified a 0.491-acre property at 106 Main Street for unrestricted use. Its certificate does not cover the entire Canalside waterfront.",
+    evidenceStatus: "well-documented",
+    updateNote: "Added the 2022 excavation, confirmation sampling and unrestricted-use certificate, including the reduced certified acreage and 106 Main Street address.",
+    coordinates: [-78.87750323086107, 42.87759993009052],
+    sources: [
+      { title: "130 Main Street / Heritage Point — C915347 repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/" },
+      { title: "December 2022 decision — excavation and confirmation sampling", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Decision%20Document.BCP.C915347.2022-12-15.Decision_Document.pdf" },
+      { title: "December 2022 certificate — 0.491 acres at 106 Main Street, PDF p. 3", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Certificate%20of%20Completion.BCP.C915347.2022-12-30.COC.pdf#page=3" },
+      { title: "December 2022 investigation/remedy report — historical canal investigations", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Report.BCP.C915347.2022-12-05.Final_IRM_AAR.pdf#page=9" },
+      { title: "Canalside — separate cleanup parcels and waterfront histories", publisher: "WNYAtlas", url: "/research/canalside" },
+    ],
+    story: {
+      lastReviewed: "December 14, 2026",
+      background: [
+        "Heritage Point occupies a distinct South Aud Block cleanup property, C915347. The regulatory name is 130 Main Street, but the December 2022 certificate lists 106 Main Street and 0.491 acres following boundary amendments. The decision describes approximately 0.492 acres; the certificate controls the published certified acreage.",
+        "The former Auditorium district's redevelopment is not one cleanup boundary. North Aud Block C915406 and the waterfront's Great Lawn, Commercial Slip and Central Wharf retain separate records and footprints.",
+        "The December 2022 investigation report summarizes earlier canal-area work: 2009 sampling found PAH/metals exceedances around the development, while additional 2011 borings to its north and west did not exceed the cited CP-51 levels. Those historical results belong to the sampled locations, not the entire waterfront.",
+      ],
+      timeline: [
+        { period: "February–August 2022", event: "DEC reports removal of 24,290 tons of impacted soil/fill during an interim remedial measure, with excavation generally 1–20 feet deep and groundwater dewatering." },
+        { period: "December 2022", event: "DEC selected no further action after the completed unrestricted-use cleanup and issued the certificate following acreage amendments." },
+      ],
+      documentedImpacts: [
+        "The December decision reports 74 bottom/sidewall confirmation samples and achievement of unrestricted-use soil objectives across the remediated site. It also describes remaining contamination at perimeter property-line sidewalls as indicative of surrounding local fill. The certification is specific to the controlled property, not every adjoining parcel.",
+      ],
+      cleanupAndControls: [
+        "DEC's decision states the completed Track 1 remedy requires no additional remedial action, including institutional or engineering controls. The certificate permits unrestricted use, subject to its terms and ordinary land-use requirements.",
+      ],
+      presentDay: [
+        "The 2022 cleanup certification is verified. It establishes the environmental remedy status of this property, not the completion or occupancy of later buildings, a North Aud completion or a neighborhood-wide soil finding.",
+      ],
+      researchNotes: ["Match any later redevelopment or boundary change to the certificate survey. Do not transfer historical canal sampling to the Great Lawn or wharf without matching the original sample locations."],
+    },
+  },
+  {
     id: "bisonite-paint-tonawanda",
     name: "Bisonite Paint — Military Road",
     municipality: "Town of Tonawanda",
@@ -177,7 +258,7 @@ const featuredSiteRecords: AtlasSite[] = [
     municipality: "Niagara Falls",
     county: "Niagara",
     category: "radiological",
-    summary: "Preliminary November 19 findings identified slightly elevated radioactive material beneath parking areas; interior screening was below levels of concern. Agencies did not require immediate action. Final soil analysis, radon results and the material's origin remained unresolved at publication.",
+    summary: "Preliminary November 19 findings identified slightly elevated radioactive material beneath parking areas; interior and exterior screening were below levels of concern. Agencies did not require immediate action under the reported paved-cover conditions. Final numerical soil/radon records and the material's origin remain unresolved in this review.",
     evidenceStatus: "research-in-progress",
     updateNote: "Added the school’s December 9 confirmation of a NECRA results briefing; original numerical soil/radon tables remain unavailable in this review.",
     coordinates: [-78.963702022547, 43.086544001981],
@@ -217,7 +298,7 @@ const featuredSiteRecords: AtlasSite[] = [
       cleanupAndControls: ["The November 19 NECRA letter, as reported by BTPM, says pavement provides shielding and EPA, DEC and DOH did not consider immediate intervention necessary. This is a preliminary, location-specific assessment rather than proof of completed remediation or an industrial source."],
       presentDay: [
         "The school’s December 9 newsletter thanks the NECRA team for presenting results and hosting a Monday evening Q&A. It confirms a later briefing, but does not provide the outdoor laboratory tables, numeric radon results or survey coverage needed to independently evaluate the final findings.",
-        "November 19 reporting places interior screening below levels of concern. Radioactive material in subsurface soil is not itself a demonstrated human exposure. Final soil and radon records remain to be obtained; the historical anomaly does not establish continuous conditions since 1984.",
+        "November 19 reporting quotes NECRA's letter placing interior and exterior screening below levels of concern, while preliminary soil sampling found slightly elevated radioactive material beneath parking areas. The letter describes pavement shielding and limited access as reasons immediate action was not required. Final numerical soil and radon records remain to be obtained; the historical anomaly does not establish continuous conditions since 1984.",
         "Donovan Head Start is a useful comparison with a different evidence status: EPA identified uranium-238-bearing slag beneath its playground and parking lot, and its completed-removals summary records removal and restoration in 2023. EPA found no radiological contamination inside Donovan's building. Those findings and cleanup outcomes cannot be transferred to Catholic Academy, and the comparison does not establish a shared waste source.",
         "Whether all children's outdoor play spaces were surveyed is an open coverage question. The reviewed accounts describe parking-area screening and interior follow-up, but do not provide a complete georeferenced survey of playgrounds, lawns and other outdoor activity areas. This gap establishes neither that those spaces were omitted nor that they are contaminated.",
       ],

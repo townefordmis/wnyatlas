@@ -1,4 +1,16 @@
 {
+  "canalside-north-aud-block": {
+    "kind": "dec-site", "siteCode": "C915406", "reviewed": "2026-12-14",
+    "coordinates": [-78.87743213542889, 42.87865241551518],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915406",
+    "reason": "Official DEC C915406 representative point, checked December 14, 2026. It locates North Aud Block, not the adjacent rink or Great Lawn. It is not a surveyed cleanup boundary or the location of the historical 11,400 ppm subsurface lead sample."
+  },
+  "canalside-heritage-point": {
+    "kind": "dec-site", "siteCode": "C915347", "reviewed": "2026-12-14",
+    "coordinates": [-78.87750323086107, 42.87759993009052],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915347",
+    "reason": "Official DEC C915347 representative point, checked December 14, 2026. The regulatory name is 130 Main Street; the certificate lists 106 Main Street and 0.491 acres. This point is separate from North Aud Block and is not a surveyed certificate boundary or a waterfront-wide finding."
+  },
   "bisonite-paint-tonawanda": {
     "kind": "dec-site",
     "siteCode": "C915010",

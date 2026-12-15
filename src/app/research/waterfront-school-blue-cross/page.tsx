@@ -53,7 +53,7 @@ export default function WaterfrontPropertyHistoryPage() {
     </section>
     <section id="limits" className={styles.section}>
       <h2>Keep the waterfront records attached to their actual properties</h2>
-      <p>The school, the office development, Canalside’s Great Lawn and Central Wharf, Commercial Slip, North Aud Block and Heritage Point have different footprints and records. These documents do not establish a connection from the school or office parcels to CSO 017.</p>
+      <p>The school, the office development, <Link href="/research/canalside">Canalside’s Great Lawn and Central Wharf, Commercial Slip, North Aud Block and Heritage Point</Link> have different footprints and records. These documents do not establish a connection from the school or office parcels to CSO 017.</p>
       <p>Current conditions require later validated sampling, inspection and site-management records. Parcel boundaries, school sampling locations and utility-protection excavation limits should be checked on the original drawings before publishing more detailed map geometry.</p>
     </section>
   </article></main>;

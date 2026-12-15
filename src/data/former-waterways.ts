@@ -165,6 +165,9 @@ export const formerWaterwayRecords: FormerWaterwayRecord[] = [
     additionalSources: [{
       url: "https://www.epa.gov/great-lakes-aocs/buffalo-river-aoc",
       label: "U.S. EPA Buffalo River Area of Concern history and current work",
+    }, {
+      url: "/research/canalside",
+      label: "Canalside: separate Aud Block cleanups, waterfront history and CSO 017",
     }],
     changePeriod: "Downtown canal abandoned after the Barge Canal era; Commercial Slip filled in 1926",
     comparisonYears: ["Historic Erie Canal mapping", "1927", "1938", "1951", "Canalside reconstruction", "2024"],

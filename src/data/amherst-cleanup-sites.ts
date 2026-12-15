@@ -103,6 +103,7 @@ export const amherstCleanupSites: AtlasSite[] = [
     category: "cleanup",
     summary: "Former nursery at 4774–4780 Sheridan Drive, DEC C915407. August 2026 drafts add soil and localized groundwater findings and propose excavation; they do not document an approved or completed final remedy.",
     evidenceStatus: "research-in-progress",
+    updateNote: "Added the application's three dated dieldrin results and DEC's Track 1 recommendation, preserving the newer draft investigation and proposed remedy status.",
     coordinates: [-78.756808, 42.979511],
     story: {
       lastReviewed: "December 14, 2026",
@@ -112,8 +113,8 @@ export const amherstCleanupSites: AtlasSite[] = [
         { period: "2024–2025", event: "The applicant entered the Brownfield Cleanup Program and DEC reviewed a remedial investigation work plan." },
         { period: "August 2026 drafts", event: "The DEC repository includes a draft remedial investigation and draft work plan proposing excavation with confirmation sampling. Publication of a draft is distinct from approval or completion." },
       ],
-      documentedImpacts: ["Previous investigations detected pesticides, metals, PAHs, and herbicides in soil."],
-      cleanupAndControls: ["The August 2026 draft work plan proposes a Track 1 unrestricted-use cleanup. An approved decision, final engineering report and completed confirmation results have not been established in this review."],
+      documentedImpacts: ["Previous investigations detected pesticides, metals, PAHs, and herbicides in soil.", "The July 2024 application, PDF p. 24, reports dieldrin at MS-059 (1.7 mg/kg), MS-058 (0.772 mg/kg) and MS-063 (0.704 mg/kg). These northern planting-area samples were collected at 0–6 inches. They are specific historical on-site results, not neighboring-yard measurements."],
+      cleanupAndControls: ["The August 2026 draft work plan proposes a Track 1 unrestricted-use cleanup. An approved decision, final engineering report and completed confirmation results have not been established in this review.", "The brownfield agreement reproduced in Amherst's planning file recommends Track 1 because administering long-term controls across separate residential parcels could be difficult. That recommendation is not an approved blanket two-foot excavation requirement."],
       presentDay: ["Residential redevelopment is proposed, subject to investigation, remedy selection, and agency oversight."],
       researchNotes: ["The August 2026 investigation is a draft consultant report; distinguish its localized groundwater detections from demonstrated migration into neighboring yards. The Sheridan Drive location is distinct from the applicant’s Hamburg mailing address."],
     },
@@ -121,6 +122,8 @@ export const amherstCleanupSites: AtlasSite[] = [
       { title: "Former Gleason's Nursery Investigation Fact Sheet", publisher: "New York State Department of Environmental Conservation", url: "https://extapps.dec.ny.gov/data/der/factsheet/c915407riwp.pdf" },
       { title: "Former Gleason's Nursery Document Repository — C915407", publisher: "New York State Department of Environmental Conservation", url: "https://extapps.dec.ny.gov/data/DecDocs/C915407/" },
       { title: "Former Gleason's Nursery Brownfield Cleanup Agreement", publisher: "New York State Department of Environmental Conservation", url: "https://extapps.dec.ny.gov/data/DecDocs/C915407/Agreement.BCP.C915407.2024-12-31.Former_Gleasons_Nursery.pdf" },
+      { title: "July 2024 application — dieldrin sample identities, depths and concentrations, PDF p. 24", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915407/Application.BCP.C915407.2024-07-10.Complete%20Application.pdf#page=24" },
+      { title: "Amherst planning file — DEC Track 1 recommendation, PDF p. 15", publisher: "Town of Amherst / NYSDEC", url: "https://www.amherst.ny.us/pdf/planning/dev_proj_pending/sp/SP-2024-05_A%20aka%20SUB-2025-01_PP-app-3v1j6vvfyy.pdf#page=15" },
     ],
   },
   {
