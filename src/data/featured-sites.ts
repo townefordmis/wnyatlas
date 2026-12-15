@@ -31,7 +31,7 @@ const featuredSiteRecords: AtlasSite[] = [
     category: "cleanup",
     summary: "DEC C915406, a distinct North Aud Block cleanup. Historical subsurface lead reached 11,400 ppm; that is not a Great Lawn surface-soil result. A November 2026 draft reports excavation progress and proposes restricted-use areas; certified completion remains unverified.",
     evidenceStatus: "well-documented",
-    updateNote: "Added depth-specific lead results and the newer November 2026 dual-track proposal, with excavation progress separated from final certification.",
+    updateNote: "Added DEC's mapped boundary and the reported Allied Waste Niagara Falls disposal destination, with final tonnage and certification still unresolved.",
     coordinates: [-78.87743213542889, 42.87865241551518],
     sources: [
       { title: "North Aud Block — C915406 document repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/" },
@@ -39,6 +39,7 @@ const featuredSiteRecords: AtlasSite[] = [
       { title: "November 2, 2026 draft dual-track plan — progress, retained soil and proposed controls", publisher: "Roux / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/Work%20Plan.BCP.C915406.2026-11-02.draft_Dual-Track_Excavation_Work_Plan.pdf" },
       { title: "February 2026 remedial action work plan", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915406/Work%20Plan.BCP.C915406.2026-02-25.Remedial_Action_Work_Plan.pdf" },
       { title: "Canalside — separate cleanup parcels and waterfront histories", publisher: "WNYAtlas", url: "/research/canalside" },
+      { title: "Mapped DEC boundaries and BSA CSO 017 outlet", publisher: "WNYAtlas / agency GIS", url: "/?map=canalside#map" },
     ],
     story: {
       lastReviewed: "December 14, 2026",
@@ -72,14 +73,16 @@ const featuredSiteRecords: AtlasSite[] = [
     category: "cleanup",
     summary: "Separate cleanup C915347, historically named 130 Main Street. DEC documented 24,290 tons of soil/fill removed in 2022 and certified a 0.491-acre property at 106 Main Street for unrestricted use. Its certificate does not cover the entire Canalside waterfront.",
     evidenceStatus: "well-documented",
-    updateNote: "Added the 2022 excavation, confirmation sampling and unrestricted-use certificate, including the reduced certified acreage and 106 Main Street address.",
+    updateNote: "Added DEC's mapped boundary and the final report's disposal split: 12,688.50 tons to Chaffee and 11,601.35 tons to Modern, both classified as nonhazardous soil/fill.",
     coordinates: [-78.87750323086107, 42.87759993009052],
     sources: [
       { title: "130 Main Street / Heritage Point — C915347 repository", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/" },
       { title: "December 2022 decision — excavation and confirmation sampling", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Decision%20Document.BCP.C915347.2022-12-15.Decision_Document.pdf" },
       { title: "December 2022 certificate — 0.491 acres at 106 Main Street, PDF p. 3", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Certificate%20of%20Completion.BCP.C915347.2022-12-30.COC.pdf#page=3" },
       { title: "December 2022 investigation/remedy report — historical canal investigations", publisher: "NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Report.BCP.C915347.2022-12-05.Final_IRM_AAR.pdf#page=9" },
+      { title: "December 2022 final engineering report — actual disposal totals and classification, PDF pp. 21–23", publisher: "C&S / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/C915347/Report.BCP.C915347.2022-12-22.FER.pdf#page=21" },
       { title: "Canalside — separate cleanup parcels and waterfront histories", publisher: "WNYAtlas", url: "/research/canalside" },
+      { title: "Mapped DEC boundaries and BSA CSO 017 outlet", publisher: "WNYAtlas / agency GIS", url: "/?map=canalside#map" },
     ],
     story: {
       lastReviewed: "December 14, 2026",
@@ -94,6 +97,7 @@ const featuredSiteRecords: AtlasSite[] = [
       ],
       documentedImpacts: [
         "The December decision reports 74 bottom/sidewall confirmation samples and achievement of unrestricted-use soil objectives across the remediated site. It also describes remaining contamination at perimeter property-line sidewalls as indicative of surrounding local fill. The certification is specific to the controlled property, not every adjoining parcel.",
+        "The final engineering report records 12,688.50 tons of nonhazardous contaminated soil/historic fill disposed at Waste Management's Chaffee landfill and 11,601.35 tons at Modern Landfill in Model City. Their sum, 24,289.85 tons, underlies the rounded cleanup total. Nonhazardous waste classification does not mean the soil met unrestricted-use objectives on site.",
       ],
       cleanupAndControls: [
         "DEC's decision states the completed Track 1 remedy requires no additional remedial action, including institutional or engineering controls. The certificate permits unrestricted use, subject to its terms and ordinary land-use requirements.",

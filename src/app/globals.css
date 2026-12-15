@@ -520,6 +520,28 @@ h1 {
   transform: rotate(-45deg);
 }
 
+.atlas-agency-layers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1.1rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid rgba(245, 241, 231, 0.3);
+  color: var(--paper);
+  background: #20332b;
+  font-size: 0.8rem;
+}
+.atlas-agency-layers legend { padding: 0 0.4rem; }
+.atlas-agency-layers label { display: inline-flex; align-items: center; gap: 0.4rem; }
+.atlas-agency-layers input { width: auto; margin: 0; accent-color: #ddac64; }
+.atlas-agency-layers button { padding: 0.5rem 0.7rem; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+.atlas-agency-layers a { color: #bde6eb; }
+.atlas-agency-layers p { flex-basis: 100%; margin: 0; }
+.atlas-map-legend .atlas-boundary-key i { border-radius: 0; transform: none; }
+.atlas-map-legend .atlas-outfall-key i { border-radius: 50%; transform: none; }
+.maplibregl-popup-content { color: var(--ink); }
+
 .map-sidebar {
   display: flex;
   flex-direction: column;

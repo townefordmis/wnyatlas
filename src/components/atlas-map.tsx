@@ -7,6 +7,7 @@ import * as maplibregl from "maplibre-gl";
 import type { Map as MapLibreMap, Marker } from "maplibre-gl";
 
 import { featuredSites } from "@/data/featured-sites";
+import { canalsideBoundaryUrl, canalsideOutfallUrl, canalsideOutfallCoordinates, canalsideBounds, canalsideSiteBounds, canalsideCodeToSite } from "@/data/canalside-geometry";
 import { getPublicSiteName } from "@/lib/site-name";
 import {
   getPfasCompoundSummary,
@@ -73,6 +74,25 @@ export function AtlasMap() {
   const [visibleSiteCount, setVisibleSiteCount] = useState(SITE_LIST_PAGE_SIZE);
   const [mapUnavailable, setMapUnavailable] = useState(false);
   const [scrollZoomEnabled, setScrollZoomEnabled] = useState(false);
+  const [showCleanupBoundaries, setShowCleanupBoundaries] = useState(true);
+  const [showSewerOutfalls, setShowSewerOutfalls] = useState(true);
+  const [agencyLayerUnavailable, setAgencyLayerUnavailable] = useState(false);
+  const agencyPopup = useRef<maplibregl.Popup | null>(null);
+
+  const showCanalsideOutfall = useCallback(() => {
+    if (!map.current) return;
+    agencyPopup.current?.remove();
+    const content = document.createElement("div");
+    const title = document.createElement("strong");
+    title.textContent = "CSO 017 · Hamburg Canal Drain";
+    const note = document.createElement("p");
+    note.textContent = "BSA mapped outlet at Naval Park Cove / Buffalo River. Agency point is manually digitized, not survey GPS. Location does not establish an active discharge.";
+    const link = document.createElement("a");
+    link.href = "/research/canalside#commercial-slip";
+    link.textContent = "Sources, modeled overflow and waste history";
+    content.append(title, note, link);
+    agencyPopup.current = new maplibregl.Popup({ maxWidth: "310px" }).setLngLat(canalsideOutfallCoordinates).setDOMContent(content).addTo(map.current);
+  }, []);
 
   const filteredSites = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -127,6 +147,7 @@ export function AtlasMap() {
   useEffect(() => {
     if (!mapContainer.current || map.current) return;
 
+    maplibregl.setWorkerUrl("/maplibre/maplibre-gl-worker.mjs");
     const isMobileViewport = window.matchMedia("(max-width: 620px)").matches;
     const mapInstance = new maplibregl.Map({
       container: mapContainer.current,
@@ -146,6 +167,8 @@ export function AtlasMap() {
             attribution:
               '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
           },
+          "canalside-cleanup-boundaries": { type: "geojson", data: canalsideBoundaryUrl },
+          "canalside-sewer-outfalls": { type: "geojson", data: canalsideOutfallUrl },
         },
         layers: [
           {
@@ -153,6 +176,9 @@ export function AtlasMap() {
             type: "raster",
             source: "openStreetMap",
           },
+          { id: "canalside-boundary-fill", type: "fill", source: "canalside-cleanup-boundaries", paint: { "fill-color": ["match", ["get", "SITECODE"], "C915406", "#dc6b23", "#277db3"], "fill-opacity": 0.2 } },
+          { id: "canalside-boundary-outline", type: "line", source: "canalside-cleanup-boundaries", paint: { "line-color": ["match", ["get", "SITECODE"], "C915406", "#a4400c", "#075b92"], "line-width": 3 } },
+          { id: "canalside-outfall-point", type: "circle", source: "canalside-sewer-outfalls", paint: { "circle-radius": 8, "circle-color": "#7a2ba2", "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 } },
         ],
       },
     });
@@ -174,7 +200,27 @@ export function AtlasMap() {
       new maplibregl.AttributionControl({ compact: true }),
       "bottom-left",
     );
-    mapInstance.on("error", () => setMapUnavailable(true));
+    mapInstance.on("error", (event) => {
+      const sourceId = "sourceId" in event && typeof event.sourceId === "string" ? event.sourceId : "";
+      if (sourceId.startsWith("canalside-")) setAgencyLayerUnavailable(true);
+      else setMapUnavailable(true);
+    });
+    mapInstance.on("click", "canalside-boundary-fill", (event) => {
+      const code = event.features?.[0]?.properties?.SITECODE;
+      const site = featuredSites.find((record) => record.id === canalsideCodeToSite[code]);
+      if (site) {
+        selectSite(site);
+        mapInstance.fitBounds(canalsideSiteBounds[site.id], { padding: 45, maxZoom: 16, duration: 600 });
+      }
+    });
+    mapInstance.on("click", "canalside-outfall-point", showCanalsideOutfall);
+    for (const id of ["canalside-boundary-fill", "canalside-outfall-point"]) {
+      mapInstance.on("mouseenter", id, () => { mapInstance.getCanvas().style.cursor = "pointer"; });
+      mapInstance.on("mouseleave", id, () => { mapInstance.getCanvas().style.cursor = ""; });
+    }
+    if (new URLSearchParams(window.location.search).get("map") === "canalside") {
+      mapInstance.fitBounds(canalsideBounds, { padding: 40, maxZoom: 16, duration: 0 });
+    }
 
     const markerStore = markers.current;
     featuredSites.forEach((site) => {
@@ -198,10 +244,26 @@ export function AtlasMap() {
       window.visualViewport?.removeEventListener("resize", resizeMap);
       markerStore.forEach((marker) => marker.remove());
       markerStore.clear();
+      agencyPopup.current?.remove();
       mapInstance.remove();
       map.current = null;
     };
-  }, [selectSite]);
+  }, [selectSite, showCanalsideOutfall]);
+
+  useEffect(() => {
+    const instance = map.current;
+    if (!instance) return;
+    const update = () => {
+      for (const id of ["canalside-boundary-fill", "canalside-boundary-outline"]) {
+        instance.setLayoutProperty(id, "visibility", showCleanupBoundaries ? "visible" : "none");
+        instance.setFilter(id, ["in", ["get", "SITECODE"], ["literal", filteredSites.flatMap((site) => Object.entries(canalsideCodeToSite).filter(([, siteId]) => siteId === site.id).map(([code]) => code))]]);
+      }
+      instance.setLayoutProperty("canalside-outfall-point", "visibility", showSewerOutfalls ? "visible" : "none");
+    };
+    if (instance.isStyleLoaded()) update();
+    else instance.once("load", update);
+    return () => { instance.off("load", update); };
+  }, [showCleanupBoundaries, showSewerOutfalls, filteredSites]);
 
   useEffect(() => {
     const activeId = highlightedSiteId ?? displayedSite.id;
@@ -219,6 +281,10 @@ export function AtlasMap() {
 
   function focusSite(site: AtlasSite) {
     selectSite(site);
+    if (canalsideSiteBounds[site.id]) {
+      map.current?.fitBounds(canalsideSiteBounds[site.id], { padding: 45, maxZoom: 16, duration: 650 });
+      return;
+    }
     map.current?.flyTo({
       center: site.coordinates,
       zoom: 11.5,
@@ -290,6 +356,16 @@ export function AtlasMap() {
         <a href="#atlas-county">More counties ↓</a>
       </div>
 
+      <fieldset className="atlas-agency-layers">
+        <legend>Canalside agency layers</legend>
+        <label><input type="checkbox" checked={showCleanupBoundaries} onChange={(event) => setShowCleanupBoundaries(event.target.checked)} />Cleanup boundaries · DEC</label>
+        <label><input type="checkbox" checked={showSewerOutfalls} onChange={(event) => { setShowSewerOutfalls(event.target.checked); if (!event.target.checked) agencyPopup.current?.remove(); }} />Sewer outfalls · BSA</label>
+        <button type="button" onClick={() => { clearFilters(); setShowCleanupBoundaries(true); setShowSewerOutfalls(true); map.current?.fitBounds(canalsideBounds, { padding: 40, maxZoom: 16, duration: 650 }); }}>Show Canalside</button>
+        <button type="button" onClick={() => { setShowSewerOutfalls(true); map.current?.fitBounds(canalsideBounds, { padding: 40, maxZoom: 16, duration: 650 }); showCanalsideOutfall(); }}>Show CSO 017</button>
+        <Link href="/research/canalside#mapped-evidence">Geometry sources and limits</Link>
+        <p>Cleanup outlines identify program properties, not contamination plumes. The sewer point shows an outlet location, not a live discharge.</p>
+        {agencyLayerUnavailable && <p role="status">An agency overlay could not load. Use the geometry source links to check the agency map.</p>}
+      </fieldset>
       <div className="map-layout">
         <div className="map-stage">
           <button className={`map-interaction-toggle${scrollZoomEnabled ? " is-active" : ""}`} type="button" aria-pressed={scrollZoomEnabled} onClick={toggleScrollZoom}>{scrollZoomEnabled ? "Disable scroll zoom" : "Enable map zoom"}</button>
@@ -305,6 +381,9 @@ export function AtlasMap() {
             <span><i style={{ background: markerColors.radiological }} /> Radiological</span>
             <span><i style={{ background: markerColors.pfas }} /> PFAS documented</span>
             <span><i style={{ background: markerColors.pfasReview }} /> PFAS under review</span>
+            <span className="atlas-boundary-key"><i style={{ background: "#dc6b23" }} /> North Aud boundary</span>
+            <span className="atlas-boundary-key"><i style={{ background: "#277db3" }} /> Heritage Point boundary</span>
+            <span className="atlas-outfall-key"><i style={{ background: "#7a2ba2" }} /> CSO 017 outlet</span>
           </div>
           {mapUnavailable && (
             <p className="map-status" role="status">
