@@ -1,0 +1,24 @@
+# Ten EPA removal records — December 17, 2026
+
+Verified all ten EPA profiles against their unique federal IDs, street addresses, counties and removal-only/non-NPL classification. Searched existing source content by name, address, DEC and EPA identifiers; no existing matching place records were found. Added ten Accountability articles using the proposed slugs, linked from the searchable A–Z directory and waste infrastructure feature. County filters operate on the Accountability collection. Existing 225 mapped-place counts are preserved and distinguished from these ten unpinned records.
+
+The supplied handoff was treated as research leads, not as independently verified evidence or authorization to send records requests. No records requests were sent.
+
+## Supporting records independently checked
+
+- Garage: downloaded the 3,199-page October 2023 feasibility study. Read selected history, investigation, cost-volume, surface-water and conceptual-model pages, not every appendix page. Checked the enclosed November 12, 2015 DEC printout in the unrelated C932175 assessment, PDF pp. 55–57. Verified four inquiry recipients and spelling Oxidental, historical cover, maximum concentrations and units. Later investigation documents overlapping 3,440/5,400 cubic-yard estimates, ditch BHC results and uncertain flow. No reply letters, supplier attribution, final remedy or current inspection established. Do not name Trec as original waste hauler: later protective-cover work is different. Historical Hooker production and the separate schools' fill cannot establish a garage shipment; no such route is published.
+- Hazsorb: historical CERCLIS entry reproduced at PDF p. 112 of the 2008 C932145 assessment. Two removal periods and 2002 no-viable-PRP search result checked. Historical city ownership is not generator attribution.
+- Lorrain: visually checked manifest NYB5059683 at PDF p. 274. One container/50 pounds/P071, ship and receive dates, transporter and facility IDs verified. EPA identifies receiving handler OHD000816629 as CECOS Cincinnati, but actual 1996 delivery address and treatment remain unverified.
+- Stollberg: checked September 14, 2011 Niagara Frontier Publications report against EPA's matching street address. Fire details are attributed to reporting; no unsupported connection to EPA's particular removal action.
+- Buffalo Weaving: read embedded assessment at PDF p. 77 of Pierce Arrow work plan. April 9, 2004 removal and methyl ethyl ketone manifest listing checked. The 215 Chandler container count is excluded.
+- Hopkins: read 2004 state investigation chronology at PDF p. 57. 1997 trailer and deteriorating paints/solvents containers checked. No association inferred with historical granular fill, Nature Preserve or erroneous EPA point outside Buffalo.
+- Leslie: checked EPA main and alias profiles. Buffalo Plate Glass/1698 Genesee is a cross-reference within one record, not a second dump or attribution of illegal dumping. Separate NYR000159533 handler detail was not independently checked and is not published. Removal date remains unknown; registry-check date is explicitly labeled. Source publication is marked Undated.
+- 21st Street: visually checked company filing narrative, PDF p. 18 and schedule p. 102. January 12, 2021 agreement and $38,971 checked. Closure/liability release remain company-attributed; executed agreement and payment not independently established. One response-cost amount, not a fine or two payments. Filing publication date not independently established and marked Undated.
+- Memorial: read October 2021 assessment SEMS entry at PDF p. 26. Completed oily-water/drum removal attributed to assessment, separate from its subject parcel. Action date and migration remain unverified.
+- Genesee: checked action history and manifest extract, PDF pp. 450–454. 2002–2003 removal, December shipment and receipt dates, 25 pounds U211 and 105 kilograms B007 verified. Receiving/transporter IDs retained; no geographic route or pure-contaminant mass claimed.
+
+PDFs and extracted snippets are stored only in ignored `tmp/epa-ten`. Visual checks covered the garage health-assessment page, Lorrain manifest and National Fuel narrative. Source links appear beside published claims. EPA profile coordinates alone were not promoted to verified affected footprints; all ten articles remain unpinned pending address/site-plan checks.
+
+## Deferred verification
+
+Garage inquiry responses and legal matter identifiers; signed manifests and treatment certificates; removal reports and costs; original waste sources; current ownership and conditions; map/parcel verification. Missing documents do not establish nonresponse, concealment or liability. Existing counts and the broader automated screening register are regenerated separately; this memo describes the targeted checks performed for this addition.

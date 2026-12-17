@@ -1,4 +1,5 @@
 import { curatedAccountability } from "@/data/accountability-curated";
+import { epaRemovalStories } from "@/data/epa-removal-accountability";
 import { enforcementActions, type EnforcementAction } from "@/data/enforcement-actions";
 import type { AccountabilityStory } from "@/types/accountability";
 
@@ -12,12 +13,13 @@ const financialDates: Record<string, string> = {
 };
 
 export function getEnforcementStoryId(action: EnforcementAction) {
+  if (action.name === "21st Street asbestos response costs") return "21st-street-asbestos";
   return action.name === "Tonawanda Coke criminal sentence" ? "tonawanda-coke-criminal"
     : `financial-${action.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "")}`;
 }
 
 const financialStories: AccountabilityStory[] = enforcementActions
-  .filter((action) => action.name !== "Tonawanda Coke criminal sentence")
+  .filter((action) => !["Tonawanda Coke criminal sentence", "21st Street asbestos response costs"].includes(action.name))
   .map((action) => {
     const isNiagara = action.place.includes("Niagara County");
     const isCheese = action.name.startsWith("Great Lakes");
@@ -51,7 +53,7 @@ const financialStories: AccountabilityStory[] = enforcementActions
     };
   });
 
-export const accountabilityStories: AccountabilityStory[] = [...curatedAccountability, ...financialStories];
+export const accountabilityStories: AccountabilityStory[] = [...curatedAccountability, ...financialStories, ...epaRemovalStories];
 
 export function getAccountabilityForSite(siteId: string) {
   return accountabilityStories.filter((story) => story.siteIds.includes(siteId));

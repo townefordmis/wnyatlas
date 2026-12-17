@@ -12,6 +12,7 @@ registerHooks({ resolve(specifier, context, nextResolve) {
 } });
 const require = createRequire(import.meta.url);
 const { accountabilityStories: stories } = require("../src/data/accountability.ts");
+const { epaRemovalStories } = require("../src/data/epa-removal-accountability.ts");
 const { enforcementActions } = require("../src/data/enforcement-actions.ts");
 const { featuredSites } = require("../src/data/featured-sites.ts");
 const { deepHistoryFeatures } = require("../src/data/deep-history-features.ts");
@@ -22,7 +23,7 @@ const siteIds = new Set(featuredSites.map((site) => site.id));
 assert.equal(new Set(stories.map((story) => story.id)).size, stories.length, "Duplicate accountability slug");
 for (const story of stories) {
   for (const field of ["id", "title", "eventDate", "publishedDate", "checkedDate", "summary", "outcome", "response"]) assert(story[field], `${story.id}: missing ${field}`);
-  for (const field of ["eventDate", "publishedDate", "checkedDate"]) assert(/^\d{4}(-\d{2})?(-\d{2})?$/.test(story[field]), `${story.id}: invalid ${field}`);
+  for (const field of ["eventDate", "publishedDate", "checkedDate"]) assert((field === "publishedDate" && story[field] === "Undated") || /^\d{4}(-\d{2})?(-\d{2})?$/.test(story[field]), `${story.id}: invalid ${field}`);
   assert(story.sources.length > 0 && story.sections.length > 0, `${story.id}: missing evidence`);
   for (const source of story.sources) assert.equal(new URL(source.url).protocol, "https:", `${story.id}: source URL`);
   for (const id of story.siteIds) assert(siteIds.has(id), `${story.id}: unknown linked place ${id}`);
@@ -42,6 +43,10 @@ assert.equal(enforcementActions.find((action) => action.name === "Buffalo Munici
 assert(matchesAccountability(love, "Love Canal withheld"));
 assert(matchesAccountability(stories.find((story) => story.id === "kensington-asbestos"), "Henry Hawkins"));
 assert(!matchesAccountability(love, "zzqwrongname"));
+assert.equal(epaRemovalStories.length, 10);
+assert.equal(new Set(epaRemovalStories.map((story) => story.sources[0].url)).size, 10, "EPA profiles must be unique");
+for (const query of ["932163", "NYN000201735", "Oxidental", "Hazorb", "NYB5059683", "NYC200400091", "1698 Genesee", "MID096963194"]) assert(epaRemovalStories.some((story) => matchesAccountability(story, query)), `Missing EPA record search: ${query}`);
+assert.equal(epaRemovalStories.find((story) => story.id === "21st-street-asbestos").money.length, 1, "Do not double count the settlement");
 assert(overlapsEventDates("2021-10", "2021-10-30", "2021-11-01"), "Month-only dates must overlap a partial-month search");
 assert(!overlapsEventDates("2021-10", "2021-11-01", ""));
 

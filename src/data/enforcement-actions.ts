@@ -16,6 +16,14 @@ export type EnforcementAction = {
 
 const financialRecords: EnforcementAction[] = [
   {
+    rank: 0, name: "21st Street asbestos response costs", place: "Niagara Falls · Niagara County", year: 2021,
+    amount: "$38,971", numericAmount: 38_971, type: "Response-cost settlement",
+    note: "National Fuel reports an agreement to reimburse EPA response costs, not a penalty. Its cost schedule repeats the same amount; it is counted once.",
+    proceeding: "The company's regulatory filing says Distribution and EPA entered a January 12, 2021 agreement concerning asbestos in soil at a Niagara Falls jobsite.",
+    result: "National Fuel reports remediation, closure and a release of future liability. Executed terms and an independently verified payment date remain unavailable.",
+    source: { title: "SIR panel exhibits, item 10 and SIR-2 schedule", publisher: "National Fuel / NYS Department of Public Service", url: "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB088878B-0000-CA46-8FED-1618553DF15E%7D&DocTitle=SIR+Panel+Exhibits#page=18" },
+  },
+  {
     rank: 1,
     name: "Love Canal cost recovery",
     place: "Niagara Falls · Niagara County",

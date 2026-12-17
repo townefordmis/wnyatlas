@@ -5,9 +5,9 @@
     "places": 225,
     "expandedHistories": 116,
     "trails": 4,
-    "updates": 19,
+    "updates": 20,
     "routeSources": 40,
-    "accountabilityStories": 25
+    "accountabilityStories": 35
   },
   "records": [
     {
@@ -3069,7 +3069,17 @@
     },
     {
       "kind": "Update",
-      "id": "0:/accountability",
+      "id": "0:/accountability?topic=EPA+removal+records#records",
+      "textSha256": "7f89f0759292c043685e5e6c0a3d7a071b10f3c1ac01a0beb69065232b70ff44",
+      "matchedTerms": [
+        "fines"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "1:/accountability",
       "textSha256": "426af96407c27cfc1a00cb5e72b2b9c0e1f3a135c5528df8d4832e198bb6abe0",
       "matchedTerms": [
         "warnings",
@@ -3080,7 +3090,7 @@
     },
     {
       "kind": "Update",
-      "id": "1:/sites/cherry-farm",
+      "id": "2:/sites/cherry-farm",
       "textSha256": "15849e673955314041b1ceb8722c9255dc4ec20d25c609df339ee944f9f31e45",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3088,7 +3098,7 @@
     },
     {
       "kind": "Update",
-      "id": "2:/sites/booth-oil-north-tonawanda",
+      "id": "3:/sites/booth-oil-north-tonawanda",
       "textSha256": "2999cd4f738b07322f90e0aa98cbc0d3148dd315bd78ad5a6ab4692e951df069",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3096,7 +3106,7 @@
     },
     {
       "kind": "Update",
-      "id": "3:/sites/spaulding-fibre-tonawanda",
+      "id": "4:/sites/spaulding-fibre-tonawanda",
       "textSha256": "221035dbf4420259497c6a1d9fc8c5d288ca058a83ba4b308725350db10d6f23",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3104,7 +3114,7 @@
     },
     {
       "kind": "Update",
-      "id": "4:/sites/cherry-farm",
+      "id": "5:/sites/cherry-farm",
       "textSha256": "bdb87fab1d01951b94e27eb5dbb0984a0f2929458ed47d27ae2023d6dafd1613",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3112,7 +3122,7 @@
     },
     {
       "kind": "Update",
-      "id": "5:/sites/niacet-niagara-falls",
+      "id": "6:/sites/niacet-niagara-falls",
       "textSha256": "57e5dec40fb3e5f81c85ad399a8878ee7a68690d5132db4d06812b289fe4bd65",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3120,7 +3130,7 @@
     },
     {
       "kind": "Update",
-      "id": "6:/sites/prestolite-arcade",
+      "id": "7:/sites/prestolite-arcade",
       "textSha256": "8e0218c9448e61662d1c66c0dbe532c305de7553717d0e5a6058e04b678abdda",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3128,7 +3138,7 @@
     },
     {
       "kind": "Update",
-      "id": "7:/sites/837-bailey-jj-auto-parts",
+      "id": "8:/sites/837-bailey-jj-auto-parts",
       "textSha256": "a83ae03eb2345a69368c7f34721a7a26830b54a44809ad56c52cea3bbf4a3f30",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3136,7 +3146,7 @@
     },
     {
       "kind": "Update",
-      "id": "8:/research/canalside#mapped-evidence",
+      "id": "9:/research/canalside#mapped-evidence",
       "textSha256": "b51e0ac0da673cf337da04ab958ef9411b3ee3f61af1590ad2bcc541772a6044",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3144,7 +3154,7 @@
     },
     {
       "kind": "Update",
-      "id": "9:/research/canalside",
+      "id": "10:/research/canalside",
       "textSha256": "868ec68e757cf996df77e88f2873d3e4878721061cb3491a47e14b3dd548d2ca",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3152,7 +3162,7 @@
     },
     {
       "kind": "Update",
-      "id": "10:/research/waterfront-school-blue-cross",
+      "id": "11:/research/waterfront-school-blue-cross",
       "textSha256": "c6000835f4722d84ca86e135eda4934affab72ffe28c8dee13b48b255466764d",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3160,7 +3170,7 @@
     },
     {
       "kind": "Update",
-      "id": "11:/sites/former-gleasons-nursery#nursery-application",
+      "id": "12:/sites/former-gleasons-nursery#nursery-application",
       "textSha256": "6939a74616b6954de63eaf7d8cf29c8ad270ca22749e10d24bd58d942f23b941",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3168,7 +3178,7 @@
     },
     {
       "kind": "Update",
-      "id": "12:/research/aro-corporation",
+      "id": "13:/research/aro-corporation",
       "textSha256": "774ec588866d9bbafd74e13ae5436b9b38f7ba64ac7d69afc5bb993d03e3f0a0",
       "matchedTerms": [
         "notice"
@@ -3178,7 +3188,7 @@
     },
     {
       "kind": "Update",
-      "id": "13:/research/ub-reactor",
+      "id": "14:/research/ub-reactor",
       "textSha256": "bd27efb2bda38fd4dc6ca62a5433ac8cea4ff8aa5fa448a1acd4c976c126667c",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3186,7 +3196,7 @@
     },
     {
       "kind": "Update",
-      "id": "14:/research/waste-infrastructure#east-side-chaffee-2023",
+      "id": "15:/research/waste-infrastructure#east-side-chaffee-2023",
       "textSha256": "dc5b83f483616b1b937c426594eb5949f4bfc57cb838c4532571dec617c7d56f",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3194,7 +3204,7 @@
     },
     {
       "kind": "Update",
-      "id": "15:/research/schools-industrial-sites#waterfront",
+      "id": "16:/research/schools-industrial-sites#waterfront",
       "textSha256": "d5fac6226613779fcc2892749c0313be152c8103ed6b5722511532d4f18d286a",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3202,7 +3212,7 @@
     },
     {
       "kind": "Update",
-      "id": "16:/research/waste-infrastructure",
+      "id": "17:/research/waste-infrastructure",
       "textSha256": "e4794251cb91d21af879c212197f53b0d1d0fac8941517a748576b96cf203ae4",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3210,7 +3220,7 @@
     },
     {
       "kind": "Update",
-      "id": "17:/research/burning-years#municipal-inventory",
+      "id": "18:/research/burning-years#municipal-inventory",
       "textSha256": "38df7856fefe486fa55d7473ca226b782ba846ee46ad8503023bf07646831991",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3218,7 +3228,7 @@
     },
     {
       "kind": "Update",
-      "id": "18:/research/lead#east-side-soil",
+      "id": "19:/research/lead#east-side-soil",
       "textSha256": "f83fe6388d96b486bfbad05bfa01703b92772e36d7a5852f6566dd2540e30d0f",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3297,7 +3307,7 @@
     {
       "kind": "Route source",
       "id": "places/page.tsx",
-      "textSha256": "8c06af40b5308865b3fae49aaf5a36173a07ef40d1f327f8c617c312698199bf",
+      "textSha256": "9c17709c601572c238d1b64e25f9ec314577b05bcab85625ba985ea9e4448dbb",
       "matchedTerms": [],
       "linkedAccountability": [],
       "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
@@ -3492,8 +3502,10 @@
     {
       "kind": "Route source",
       "id": "research/waste-infrastructure/page.tsx",
-      "textSha256": "492ad2b39ad4dbce3ac9cf1ab4e55f34d1e5ce9fce1ad8b23f1922b32b34d3f2",
-      "matchedTerms": [],
+      "textSha256": "36479e5414fe03f43f879134327f4da14103f992af30fff2f394d3f17042d539",
+      "matchedTerms": [
+        "settlement"
+      ],
       "linkedAccountability": [],
       "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
     },

@@ -35,7 +35,7 @@ export default function PlacesPage() {
           </div>
           <p>
             A crawlable A–Z index of {featuredSites.length} researched place
-            records. Search below by name, alternate name, DEC number,
+            records, plus ten EPA removal histories awaiting map verification. Search below by name, alternate name, EPA or DEC number,
             county or environmental topic. The collection currently includes
             environmental place records in {coveredCounties.size} of the eight
             WNYAtlas counties; absence from this index is not evidence that a place
