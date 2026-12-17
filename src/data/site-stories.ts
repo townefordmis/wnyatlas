@@ -1687,49 +1687,37 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "cherry-farm": {
-    lastReviewed: "July 27, 2026",
+    lastReviewed: "December 17, 2026",
     background: [
-      "Cherry Farm is an inactive Niagara River landfill in the Town of Tonawanda. Steel-manufacturing wastes and later industrial fill created an elevated landform of foundry sand, slag, cinders, fly ash, sludge, cutting oils, boiler-cleaning waste, concrete rubble, and related material.",
-      "The approximately 56-acre property is hydrologically connected to drainage ditches, wetlands, and the Niagara River. New York addressed Cherry Farm together with the adjoining River Road site through investigation, capping, water controls, and habitat-oriented restoration.",
+      "Cherry Farm is an approximately 56-acre inactive landfill beside the Niagara River in the Town of Tonawanda. Industrial disposal created an elevated landform containing steelmaking wastes, foundry sand, slag, ash and other fill. Cherry Farm, DEC 915063, and the adjoining River Road/INS Equipment site, 915031, have separate identities within a coordinated remedial program.",
+      "The 2026 shoreline design describes a remedy completed in August 1999: waste consolidation, containment barriers and cover, shoreline protection, groundwater/leachate collection and treatment, and deed restrictions. It also describes removal of adjacent river sediment and consolidation of that sediment within the waste mass before covering. This was containment with continuing maintenance, not removal of every buried waste.",
     ],
     timeline: [
-      {
-        period: "1908–1970",
-        event:
-          "Steel-manufacturing and other industrial wastes were disposed across the Cherry Farm and neighboring River Road properties.",
-      },
-      {
-        period: "1980s",
-        event:
-          "State investigations documented widespread groundwater and surface-water standard exceedances and evaluated migration toward the Niagara River.",
-      },
-      {
-        period: "1990s–2000",
-        event:
-          "Remedial construction capped the disposal areas, managed water pathways, and incorporated wetland and wildlife-habitat features.",
-      },
-      {
-        period: "Present",
-        event:
-          "The completed remedy remains in operation, maintenance, and monitoring status.",
-      },
+      { period: "1945–1970", event: "The 2026 design recounts steel-furnace dust and slag disposal from 1945 to 1963, subsequent foundry-sand disposal, and Niagara Mohawk’s 1970 purchase." },
+      { period: "1990s–1999", event: "The coordinated Cherry Farm/River Road remedy established containment, shoreline protection and water-management infrastructure, with construction completed in August 1999 according to the later design record." },
+      { period: "September 2024–April 2025", event: "A boat inspection documented deteriorating gabion mesh; the April 2025 engineering evaluation recommended reinforcing the shoreline with stone." },
+      { period: "2025–March 2026", event: "Monitoring recorded no additional upper-basket rock loss or cap deficiencies, while a Sump 4 line blockage restricted flow late in 2025. The March 2026 periodic review documents these separate findings." },
+      { period: "May–October 2026", event: "A May work plan proposed replacing the blocked line section. The October shoreline transmittal submitted the design for final approval and said permitting remained under final supervisor review." },
     ],
     documentedImpacts: [
-      "Fill included foundry sand, slag, cinders, fly ash, industrial sludge, oils, and other manufacturing wastes.",
-      "Agency records identified PCBs, PAHs, metals, and other contaminants in the combined Cherry Farm and River Road investigation.",
-      "Groundwater, surface water, drainage ditches, and adjacent wetlands created potential pathways to the Niagara River.",
+      "The coordinated investigation and remedy address contaminated industrial fill and potential groundwater/leachate migration toward the Niagara River. Results from the combined treatment system must not be assigned entirely to one property.",
+      "The March 2026 review reports May 2025 shallow-sump exceedances for selected semivolatile compounds, dieldrin, PCBs and metals at specific locations. VOCs did not exceed the groundwater comparison values in the sampled shallow or intermediate/deep zones. These are dated monitoring results for the combined remedy, not drinking-water sampling results or proof of an off-site exposure.",
+      "The September 2024 inspection found corroding wire mesh and loss of stone from shoreline gabion baskets. The 2025 evaluation and later design found no evidence at the time of damage to the landfill cap or groundwater collection infrastructure and did not anticipate imminent failure. They nevertheless identified reinforcement as necessary for continued protection.",
+      "The 2026 design states that the four gabion-wall segments are on Cherry Farm, not the adjoining River Road site. That shoreline deterioration is separate from the shared system’s Sump 4 conveyance-line blockage, which limited flow in the fourth quarter of 2025.",
     ],
     cleanupAndControls: [
-      "The remedy consolidated and capped contaminated fill to reduce direct contact and rainwater infiltration.",
-      "Drainage and water-management components limit contaminant migration, while long-term monitoring evaluates remedy performance.",
-      "Habitat plantings and wetland features were incorporated into the cover design but do not replace the underlying containment controls.",
+      "The original remedy consolidated and covered waste, controlled water pathways and incorporated shoreline wetlands and habitat plantings. The engineered cover and water controls require long-term care even where vegetation appears healthy.",
+      "The shoreline design calls for riverside stone armoring to buttress the existing baskets. It reports DEC approval of the selected alternative, but the October 29, 2026 transmittal still requests final work-plan approval and describes the permit as under final supervisor review. Its preliminary construction schedule is not evidence that work occurred.",
+      "The May 5, 2026 Sump 4 work plan proposes excavating and replacing a blocked section of pipe to restore flow to the treatment plant. Jetting, acid treatment and drain-snake work had not fully cleared the obstruction. A planned excavation is not a completed repair.",
+      "For the combined Cherry Farm/River Road system, the March 2026 review reports approximately 3,061,779 gallons of groundwater treated and discharged to the Town of Tonawanda Wastewater Treatment Facility during 2025, with about 94.3 percent system uptime. It reports no observed surface overflows from the collection trench during that period; this does not establish perfect capture or December 2026 performance.",
+      "The review’s waste section reports 37 55-gallon drums containing spent treatment carbon and PPE/solid material removed on December 11, 2025 and transported to Bass Environmental–Campbell in Campbell, Ohio as nonhazardous waste. This is a maintenance waste stream, separate from historical landfill sediment. The proposed later equipment shipment to New Jersey is not treated as completed.",
     ],
     presentDay: [
-      "Remedial construction is complete, and the site is in long-term operation and maintenance. Its vegetated appearance reflects an engineered containment and habitat remedy, not removal of all buried industrial material.",
+      "The latest located shoreline submission is October 29, 2026. Completed reinforcement and Sump 4 replacement remain unverified in the reviewed records. The favorable 2025 cap inspections and the outstanding repairs are both part of the documented condition history.",
     ],
     researchNotes: [
-      "Keep Cherry Farm and the adjacent River Road/INS Equipment site distinct while explaining their combined remedial design.",
-      "Locate the most recent periodic-review certification before stating current groundwater or surface-water trends.",
+      "The map now uses DEC’s 915063 representative point, checked December 17, 2026, replacing an older contextual marker approximately 2.8 kilometres away. The point is not a surveyed landfill boundary, gabion segment, Sump 4 location or contamination extent.",
+      "Keep Cherry Farm and River Road/INS Equipment distinct. Recover final approvals, permits, construction-completion reports, subsequent inspections and original receiving records before marking repairs complete or independently reconciling the reported waste shipment.",
     ],
   },
   "niagara-erie-radiological-assessment": {

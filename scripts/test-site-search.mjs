@@ -18,6 +18,9 @@ const { matchesSiteSearch } = require("../src/lib/site-search.ts");
 const matches = (query) => featuredSites.filter((site) => matchesSiteSearch(site, query)).map((site) => site.id);
 
 for (const [id, queries] of [
+  ["booth-oil-north-tonawanda", ["932100", "Booth Oil Company", "75 Robinson Street", "76 Robinson Street"]],
+  ["spaulding-fibre-tonawanda", ["E915050", "915050", "Spaulding Fiber", "Spaulding Fibre", "Spaulding Composites", "Spauldite"]],
+  ["cherry-farm", ["915063", "Niagara Mohawk Cherry Farm"]],
   ["niacet-niagara-falls", ["C932172", "v00373", "DEC # C 932172", "NYSDEC Site No. V00373", "Niacet Chemicals"]],
   ["prestolite-arcade", ["961009", "Leece Neville", "Cemetery Creek", "prestolite wyoming"]],
   ["837-bailey-jj-auto-parts", ["C915298", "C915298A", "J&J Auto Parts", "J & J Auto Parts", "J and J Auto Parts", "JJ Auto Parts", "Peru Place"]],

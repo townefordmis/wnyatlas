@@ -1410,14 +1410,22 @@ const featuredSiteRecords: AtlasSite[] = [
   {
     id: "cherry-farm",
     name: "Niagara Mohawk–Cherry Farm",
+    aliases: ["Cherry Farm", "Cherry Farms", "Niagara Mohawk Cherry Farm", "4100 River Road"],
+    decSiteNumbers: ["915063"],
+    updateNote: "Added the 2026 shoreline design and Sump 4 replacement plan, dated monitoring and waste destinations, and corrected the marker to DEC’s site point.",
     municipality: "Town of Tonawanda",
     county: "Erie",
     category: "cleanup",
     summary:
-      "Former Niagara River landfill containing foundry sand, slag, cinders, and other fill, later remediated with habitat-oriented cover and plantings.",
+      "Managed Niagara River landfill with a habitat-oriented cover and groundwater collection system. Deteriorating shoreline gabions and a blocked Sump 4 conveyance line prompted separate 2026 repair plans; completed repairs remain unverified.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.918, 43.012],
+    coordinates: [-78.93745832256732, 42.99126430465206],
     sources: [
+      { title: "April 2025 shoreline evaluation — inspection and recommended reinforcement", publisher: "CHA Consulting / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2025-04-10.Shoreline_Eval_Report.pdf" },
+      { title: "March 2026 periodic review — 2025 monitoring, maintenance and waste, §§3.5–3.7 and 5.3", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2026-03-25.PRR_and_IC-EC_Certification.pdf" },
+      { title: "May 2026 work plan — Sump 4 conveyance line excavation and replacement", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Work%20Plan.HW.915063.2026-05-05.Sump_Line_Replacement_WP.pdf" },
+      { title: "October 29, 2026 shoreline submission — final approval requested; design and permitting status", publisher: "CHA Consulting / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Work%20Plan.HW.915063.2026-10-29.Shoreline_RDWP.pdf" },
+      { title: "DEC site record 915063 — representative Cherry Farm point", publisher: "NYSDEC", url: "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915063" },
       {
         title: "Niagara Mohawk–Cherry Farm Site Summary",
         publisher: "U.S. Environmental Protection Agency",
