@@ -14,13 +14,13 @@ export type EnforcementAction = {
   relatedSiteId?: string;
 };
 
-export const enforcementActions: EnforcementAction[] = [
+const financialRecords: EnforcementAction[] = [
   {
     rank: 1,
     name: "Love Canal cost recovery",
     place: "Niagara Falls · Niagara County",
     year: 1995,
-    amount: "$129 million + interest",
+    amount: "$129 million including interest",
     numericAmount: 129_000_000,
     type: "Cleanup-cost recovery",
     note: "Occidental agreed to reimburse federal response costs. This was a cost-recovery settlement, not a civil fine.",
@@ -63,7 +63,7 @@ export const enforcementActions: EnforcementAction[] = [
     type: "Cost recovery & damages",
     note: "Combined federal and state cleanup reimbursements and natural-resource damages; the agreement also required wetlands restoration.",
     proceeding: "The agreement resolved the last of four federal Superfund cases involving Love Canal-area waste sites and addressed liability at the 102nd Street Landfill.",
-    result: "Payments covered federal and state response costs and natural-resource damages; the settlement also required restoration of wetlands affected by the landfill.",
+    result: "The announced terms called for $6 million in federal reimbursement, $610,000 in state reimbursement, $500,000 in natural-resource damages and two wetland projects. These terms are not a payment-receipt audit.",
     source: {
       title: "Occidental Chemical and Olin to Pay $7.1 Million",
       url: "https://www.justice.gov/archive/opa/pr/1999/July/312enr.htm",
@@ -78,10 +78,10 @@ export const enforcementActions: EnforcementAction[] = [
     year: 2021,
     amount: "$6.25 million",
     numericAmount: 6_250_000,
-    type: "Natural-resource settlement",
-    note: "A settlement valued at $6.25 million for habitat preservation and restoration along the Buffalo River.",
+    type: "Announced restoration package",
+    note: "The November 2021 announcement proposed a package valued at about $6.25 million: $4.25 million for restoration and about $2 million in conserved land value.",
     proceeding: "Federal, state, and Tuscarora Nation natural-resource trustees negotiated the settlement under Superfund for injuries to river resources associated with historical industrial contamination.",
-    result: "The agreement funds restoration and preserves more than 70 acres of undeveloped habitat; trustee selection and implementation of restoration projects continue.",
+    result: "The announced proposal combined restoration funding and conservation of more than 70 acres. Its $6.25 million value is not a cash fine; the announcement alone does not verify final entry, payment or completion.",
     source: {
       title: "Buffalo River NRDAR",
       url: "https://www.fws.gov/media/buffalo-river-nrdar",
@@ -132,10 +132,10 @@ export const enforcementActions: EnforcementAction[] = [
     year: 2024,
     amount: "$671,000",
     numericAmount: 671_000,
-    type: "Civil penalty",
-    note: "Clean Air Act settlement addressing landfill-gas controls and methane and organic-compound emissions.",
+    type: "Proposed civil penalty",
+    note: "EPA’s January 2024 announcement described a proposed settlement addressing landfill-gas controls. Final entry and payment are not established by that announcement.",
     proceeding: "EPA alleged failures involving landfill-gas collection and control requirements under the Clean Air Act at the Niagara Falls landfill.",
-    result: "The settlement required a civil penalty and compliance work intended to improve collection and control of methane and non-methane organic compounds.",
+    result: "The proposed decree called for $671,000 and gas-control work. The announcement was subject to comment and final court approval; this record does not certify payment or decree termination.",
     source: {
       title: "Allied Waste Resolves Clean Air Act Violations",
       url: "https://www.epa.gov/newsreleases/allied-waste-resolves-clean-air-act-violations-its-niagara-falls-landfill",
@@ -150,7 +150,7 @@ export const enforcementActions: EnforcementAction[] = [
     amount: "$475,000",
     numericAmount: 475_000,
     type: "Penalty & benefit project",
-    note: "$250,000 payable, $75,000 suspended, and a $150,000 environmental-benefit project after a discharge and wildlife die-off.",
+    note: "DEC reported $250,000 paid, $75,000 suspended pending compliance, and a $150,000 environmental-benefit project after a discharge and wildlife die-off.",
     proceeding: "DEC's 2025 order followed a wastewater discharge to Ischua Creek and a documented fish and wildlife mortality event.",
     result: "The order combined payable and suspended penalties, corrective actions, and a local environmental-benefit project. It is not presented as a site-wide cleanup settlement.",
     source: {
@@ -183,7 +183,7 @@ export const enforcementActions: EnforcementAction[] = [
     year: 2023,
     amount: "$252,000",
     numericAmount: 252_000,
-    type: "Conditionally waived penalty",
+    type: "Waived penalty",
     note: "EPA assessed the amount for lead-paint rule violations, then waived it after the housing authority completed required corrective actions.",
     proceeding: "EPA alleged failures under federal lead-disclosure and renovation rules at Buffalo public-housing properties and entered a 2023 administrative settlement.",
     result: "EPA later reported that BMHA completed the required plans, reporting, staff certification, and compliance work, allowing the $252,000 remittable penalty to be waived.",
@@ -194,4 +194,18 @@ export const enforcementActions: EnforcementAction[] = [
     },
     additionalSources: [{ title: "EPA Settlement Protects BMHA Residents from Lead Paint", url: "https://www.epa.gov/newsreleases/epa-settlement-protects-buffalo-municipal-housing-authority-residents-lead-paint", publisher: "U.S. EPA" }],
   },
+  {
+    rank: 0, name: "DuPont Yerkes air settlement", place: "Town of Tonawanda · Erie County", year: 2014,
+    amount: "$440,000", numericAmount: 440_000, type: "Court-approved civil penalty",
+    note: "EPA reported federal court approval of the air and community-right-to-know settlement in July 2014.",
+    proceeding: "EPA alleged deficient pollution-control monitoring and underreported emissions at the Yerkes plant.",
+    result: "The approved agreement required a $440,000 penalty, emissions testing and monitoring improvements. EPA reported corrected reporting deficiencies; payment receipt is not independently verified here.",
+    source: { title: "EPA Air Pollution Settlement with DuPont Approved by Federal Court", publisher: "U.S. EPA", url: "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/ddb046c309cbd02085257d1d00535bd5.html" },
+    relatedSiteId: "dupont-yerkes",
+  },
 ];
+
+
+export const enforcementActions: EnforcementAction[] = [...financialRecords]
+  .sort((a, b) => b.numericAmount - a.numericAmount)
+  .map((action, index) => ({ ...action, rank: index + 1 }));

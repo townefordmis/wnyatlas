@@ -3863,6 +3863,7 @@ const featuredSiteRecords: AtlasSite[] = [
   {
     id: "1827-fillmore-former-quarry",
     name: "1827 Fillmore Avenue Former Quarry",
+    aliases: ["Kensington Heights", "Kensington Towers", "Kensington Towers asbestos project"],
     municipality: "Buffalo",
     county: "Erie",
     category: "cleanup",

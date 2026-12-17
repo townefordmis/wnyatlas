@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { AtlasMap } from "@/components/atlas-map";
 import { FeaturedPlaces } from "@/components/featured-places";
 import { RecentUpdates } from "@/components/recent-updates";
@@ -44,6 +45,8 @@ export default function Home() {
           <p>Every atlas entry will show how we know what we know.</p>
         </aside>
       </section>
+
+      <section className="about-panel" aria-labelledby="accountability-title"><p className="eyebrow">Accountability in the public record</p><h2 id="accountability-title"><Link href="/accountability">Who knew. Who decided. What changed. →</Link></h2><p>Follow warnings, disclosure disputes, prosecutions, fines, public costs and cleanup outcomes across Western New York.</p></section>
 
       <FeaturedPlaces />
 

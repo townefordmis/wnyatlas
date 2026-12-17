@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 
 import { SiteHeader } from "@/components/site-header";
 import { DatedEvidence } from "@/components/dated-evidence";
+import { getAccountabilityForSite } from "@/data/accountability";
 import coordinateReviews from "@/data/coordinate-reviews.json";
 import { StructuredData } from "@/components/structured-data";
 import { LoveCanalDisposalHistory } from "@/components/love-canal-disposal-history";
@@ -125,6 +126,7 @@ export default async function SitePage({ params }: SitePageProps) {
       ...story.presentDay,
     ].join(" "),
   );
+  const accountability = getAccountabilityForSite(site.id);
   const connectionGroups = getConnectionGroupsForSite(site.id, featuredSites);
   const relatedWaterways = formerWaterwayRecords.filter(
     (record) => record.relatedSiteId === site.id,
@@ -284,6 +286,7 @@ export default async function SitePage({ params }: SitePageProps) {
 
         <div className="story-layout">
           <div className="story-body">
+            {accountability.length > 0 && <section className="site-accountability-links" aria-label="Accountability and public record"><p className="eyebrow">Accountability</p><h2>Decisions, disclosure and consequences</h2><ul>{accountability.map((record) => <li key={record.id}><Link href={`/accountability/${record.id}`}>{record.title}</Link> · {record.outcome}</li>)}</ul></section>}
             {site.id in coordinateReviews && <aside className="story-chapter" aria-label="Map location evidence"><h2>Map location</h2><p>{coordinateReviews[site.id as keyof typeof coordinateReviews].reason}</p><p><a href={coordinateReviews[site.id as keyof typeof coordinateReviews].sourceUrl}>Location source · reviewed {new Date(`${coordinateReviews[site.id as keyof typeof coordinateReviews].reviewed}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</a></p></aside>}
             {site.id === "former-gleasons-nursery" && <DatedEvidence section="2" id="nursery-application" />}
             {site.id === "niagara-transformer-cheektowaga" && <DatedEvidence section="3" id="off-site-findings" />}

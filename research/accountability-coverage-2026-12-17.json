@@ -1,0 +1,3613 @@
+{
+  "checked": "2026-12-17",
+  "method": "Automated existing-text and news screening, followed by targeted external verification; not an exhaustive investigation of all regional events",
+  "counts": {
+    "places": 225,
+    "expandedHistories": 116,
+    "trails": 4,
+    "updates": 19,
+    "routeSources": 40,
+    "accountabilityStories": 25
+  },
+  "records": [
+    {
+      "kind": "Place",
+      "id": "canalside-north-aud-block",
+      "textSha256": "9c7c096957349e120cb7fd776d58f4d031155f453c7aae208f462d930cd3b5cd",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "canalside-heritage-point",
+      "textSha256": "4712af1d9c389ebbe54196ffd589d8c660bc0a7175668215da3b57a430ab1bf8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bisonite-paint-tonawanda",
+      "textSha256": "087d067555a02379830eb1d8d77810c6b6246883fc0e78841583563a54d1805a",
+      "matchedTerms": [
+        "deadline"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "3800-highland-avenue-sanitizer-removal",
+      "textSha256": "662b3fa9a9c883678417da80c050f2eb516a859514d0e30d8f0af3873e5a472d",
+      "matchedTerms": [
+        "sentencing",
+        "sentence",
+        "prosecutors",
+        "prosecution"
+      ],
+      "linkedAccountability": [
+        "highland-false-statement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "williamsville-water-mills",
+      "textSha256": "d49992f6c09da485ad69ca32da280bbb8ac0b0bdde99f9983e21cc492c1d5188",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "catholic-academy-niagara-falls-radiological-assessment",
+      "textSha256": "08daa6e4d3e5cc5e8f81a84723d79aaece78c168a7fc1663a0c74d4cbb4f73ac",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "swan-chicago-streets-brownfield",
+      "textSha256": "d35bd1a2d66c6b1c7371f53f3620f3a0013a0200d698c459b9acdaaf758deb86",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "witmer-road-drive-in",
+      "textSha256": "be8f040fb7a3a36617e44ac9e0fb89f504b0380335f7b573fd346cea5d2ec35f",
+      "matchedTerms": [
+        "warning",
+        "notice",
+        "concealment"
+      ],
+      "linkedAccountability": [
+        "witmer-assessment"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "black-creek-village-fill-investigation",
+      "textSha256": "37755226786bd2a1063e5773492aea96814e2f459ee7c40f1983872f9d16f451",
+      "matchedTerms": [
+        "complaint"
+      ],
+      "linkedAccountability": [
+        "black-creek-relocation-dispute"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "love-canal",
+      "textSha256": "2df6623be6ef7ff65b0397cea3c812796706344f79861aad44368d9c67bba554",
+      "matchedTerms": [
+        "complaints",
+        "court",
+        "settlement",
+        "consent order"
+      ],
+      "linkedAccountability": [
+        "love-canal-disclosure",
+        "financial-love-canal-cost-recovery"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-color",
+      "textSha256": "135f0c413fbce9b623dc3b43fdef3a5ec3efc219ee25c1bc2bb13ad9683db3af",
+      "matchedTerms": [
+        "complaints",
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-river",
+      "textSha256": "d5f22cf4b354d0afc72ac891ecb57f97f41a70cb288ae65c57e18e4328041122",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "financial-buffalo-river-natural-resource-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "linde-air-products",
+      "textSha256": "e4e2195c4b110992d6fe91398972aa76982876c4afecf3a7cd2b665ab18e0209",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bethlehem-steel",
+      "textSha256": "4b835db14b1479bd31455d169d41d5fd9b213f3d2678d83172481b32be1ecc5b",
+      "matchedTerms": [
+        "advisory"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "west-valley",
+      "textSha256": "cd4f0b152d6a4a6ea43361476a1d6d99d3289e6016f7fdfa9cf339f8a180eccc",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "republic-steel",
+      "textSha256": "378d49a3be471369cebf0bd2033b9c19152c5e084c994e33053f4a7b80281b8d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tonawanda-coke",
+      "textSha256": "d0a281a6c957860e4d086a8ea8b982a4f1f9bf9bbee143f195099d26c5f625b9",
+      "matchedTerms": [
+        "convicts",
+        "violations",
+        "prosecution",
+        "complaint",
+        "convicted",
+        "sentence",
+        "penalty"
+      ],
+      "linkedAccountability": [
+        "tonawanda-coke-criminal",
+        "financial-tonawanda-coke-civil-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "woodlawn-beach",
+      "textSha256": "5036290fa6a1c82de55fbefc7c546ce9ec736f39a50faefb6788424365d41ee6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "seaway-site",
+      "textSha256": "4713d165edce77a3a678b7484f3d91e95aebf30626371a9c1f095b34ed98fae2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "gratwick-riverside-park",
+      "textSha256": "a3a82053ce5c3c72d266e592b65dfc57c7b5dfefca40477a6e66a35d819f973f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cherry-farm",
+      "textSha256": "c2219d89b1410a2dc1e6ba1ba9b46afe3098a66ea508fbad14879e45b9b7fe65",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "cherry-maintenance-followthrough"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-erie-radiological-assessment",
+      "textSha256": "1170034fcd38f4f8493428e5bbbc959cdffd93be9cd02b45e69eae4362b3c3d0",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "witmer-assessment"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-falls-boulevard-radiation-site",
+      "textSha256": "2713694c539ae81cd57a452e65a8581cd1e9f87c633cca090922690b3e9936e0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "donovan-head-start-radiation-site",
+      "textSha256": "144c4ce7812917965d7b1b56059e8b8ee6e0e1e53ce8afa868512a200386cd91",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "upper-mountain-road-radiation-site",
+      "textSha256": "85c91690527df5966fb03c8c8d20cdc8bb99fb1e991748dc0388dcfcccc0aa97",
+      "matchedTerms": [
+        "court",
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "holy-trinity-radiation-site",
+      "textSha256": "20c43fa8a1ba8885e0d09fc02738b34478fb995b743dd2e3a04ed3625c23f6b2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "michael-heyman-east-ferry",
+      "textSha256": "1261a834bfc0d601fb3b9bf1289ffee22ec13fca869f835f0c869d95ca6453a3",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-color-area-e-field",
+      "textSha256": "093245f9ef733a292fa2c36aba1c3f5b1aa8626100d7307f36559aaf8b82cbf0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "ashland-1-refinery-site",
+      "textSha256": "fcf3cd6091623c67308c6a2b79903e7c9df10888f055f8b495bafeb73d4ed2a0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "huntley-generating-station",
+      "textSha256": "4b712407fea2ead112ed947577eb094da17832f673f12e7216099ae2625179b2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dunlop-disposal-sites",
+      "textSha256": "73f52925d826986e5361593ce44ba16c26d4ceefb1279fafe5a60be617cc7415",
+      "matchedTerms": [
+        "consent order",
+        "warning"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-harbor-cdf-4",
+      "textSha256": "4ced80af088994183ccc65f3e3eef99a28cac4d36e602cf1a0b9398b5e449783",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pfohl-brothers-landfill",
+      "textSha256": "43813715c4e5aace2f63cdc8b49bd8c0185c472fcccf4b8d85363124e9b59778",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tifft-nature-preserve",
+      "textSha256": "19592f5e04ffa74573bf16b42773cb19378e6e78518ae601732fa61a925982b2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "main-hertel-the-rails",
+      "textSha256": "f4a8549ee96709e669531b9ac89085e8b560765f6ed5906450ea4a9b5f7d4127",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-trico-plant",
+      "textSha256": "2a801d775b8d27e78c861b7898b54a724546cbd4ca575e251756e52af2f28c67",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-falls-air-reserve-pfas",
+      "textSha256": "245a72b1b397ac7cd1a70e6cdb4f3312eb10dc6311458e1de7ea0e4f1e2b6225",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cayuga-creek-niagara-county",
+      "textSha256": "d9e5557df5c76a839b63c4a8443049fd77628b7ed0ba6043fe9c7c7fab7ee316",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bergholtz-creek",
+      "textSha256": "bc0ae798030bc5132d2b7df80826eb31ec14b2d8fe42a24cd5c258dbb54e73fc",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "two-mile-creek-tonawanda",
+      "textSha256": "bb6792b54ab5addde1f68fc2a37579375a4349abd9439a7c81691b0b984e8d3e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "scajaquada-creek",
+      "textSha256": "7c7f9730ba4ab9e9058ed027dd0bf78079656f1ae6b0680b0888e1bd01856d48",
+      "matchedTerms": [
+        "advisory"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "mayville-pfas-site",
+      "textSha256": "d5d7ec72290964122539ad3c2026430851aaee64cc4f668450b96e984be4ff7f",
+      "matchedTerms": [
+        "advisory",
+        "notice"
+      ],
+      "linkedAccountability": [
+        "mayville-water-decision"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "marine-drive-apartments-east-pfas",
+      "textSha256": "c849203489b40972412769f7ac162b8552ae0bb65630f728241fd1a322b6f46b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "iroquois-gas-westwood",
+      "textSha256": "433174dc3592c976da76eba096be889041dc9013b54cc6a4d5ab4453b124bcda",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "west-genesee-former-mgp",
+      "textSha256": "37b13d612120777c0b806d640535ac212982db7cd99c805c94b6309c0a293741",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "solvent-chemical-niagara-falls",
+      "textSha256": "8b9323daa378b312c47bccbd4c14490caa2b6cae7016e9a546d45d536cddbabc",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "ashland-2-fusrap-site",
+      "textSha256": "aaffb8f11e2af7abd8b473734a5c146756813b325681a88f1a57a0140a555eac",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tonawanda-landfill-fusrap-vicinity",
+      "textSha256": "4f4a63968b7605bfd3f5a2b09972a0e6d90e43eb05201f45be00760924b37cc6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-falls-storage-site",
+      "textSha256": "dd6869c23debe42e53dcab7b7f0e92dd523a7fbe34cb47c287c9b1f622c6c19d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-falls-storage-site-vicinity-properties",
+      "textSha256": "6b31bf9359ced69710fb9c6e0b2cc7e23dcbdd26b9dfd1c026598c2b97cae095",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "electro-metallurgical-company",
+      "textSha256": "c823cfc77c114a881b30a7e0ff56c56a05e588d7979857e0812b1b39047e34bb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bliss-laughlin-steel",
+      "textSha256": "6a1ed66f49dbf6976d354ac17a4838a5b508d27416d59b43ac3451251a2c6693",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "guterl-specialty-steel",
+      "textSha256": "d317012f07f8baa525475c1273353f7c1af5b35cfcf90f59efbdc77c7d0c2f71",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "katherine-street-peninsula",
+      "textSha256": "e9c5d817d9f178e8472214db6bb1fe72ff6c7830f51daf2bcb6ae0c580c961d9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "exxonmobil-former-buffalo-terminal",
+      "textSha256": "e65c6df0ae43904740109656267fa9407d0d855c568b7a2540df4a8218c4d65a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "polymer-applications",
+      "textSha256": "284b1236b1f573c48154255296d56b23dafd7172117ea5a1e5a361a467a88c2f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "3m-o-cel-o-tonawanda",
+      "textSha256": "9abcd4c86fd70c9a09606984aa6b70375913794193d73199e36dd08e5e0b94e8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dupont-yerkes",
+      "textSha256": "f6add83cf00c96152d038a69e0a452b2409173266a53f6cf8f948e926f94f4a0",
+      "matchedTerms": [
+        "notice",
+        "settlement",
+        "court",
+        "penalty",
+        "violations"
+      ],
+      "linkedAccountability": [
+        "financial-dupont-yerkes-air-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "fmc-peroxychem-evonik-tonawanda",
+      "textSha256": "1b5d1ae657de0e3434426414cbe6fd120c91309f74bc874325e918070e32c382",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "gastown-former-mgp",
+      "textSha256": "183a16e81d15379d172adade4ac5855a08e3dbd4d8078b7eedcdbbf1165a9fae",
+      "matchedTerms": [
+        "complaint"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lockport-transit-street-former-mgp",
+      "textSha256": "4a456e211bbf0ad12cd652eefac08d1e9dcea654cd6897b5d034b1e2d2f9347b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "mineral-springs-road-former-mgp",
+      "textSha256": "07dbe822f3b91d7f5d154fd9a638d105124898fa046580f22a9ee2e474e320dd",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-gas-light-tonawanda-street",
+      "textSha256": "22518ee33c7fef757b279a684591be8caa74bfed3e7e057d235d59dd2026e947",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "jamestown-former-mgp",
+      "textSha256": "24c369c5f5c9bd19ee9265de6045b84cc17d86515adff920732acdae7e743e61",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dunkirk-former-mgp",
+      "textSha256": "6f555eedd236a5bd71dd8cdf192f06264f8ce7ca743948ab0bad7f052af3b712",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-falls-former-mgp",
+      "textSha256": "87139ea341d32a7c57ca9d435f35c06e9c5fc53164aed50aa0f13e61ac261b37",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "salamanca-former-mgp",
+      "textSha256": "3226f64dad98c8b12ae287e0ac32f1b8ac4e82c420ea065a130f1b72be1dec9f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pierce-arrow-manufacturing-complex",
+      "textSha256": "97315d4542375b819a7de81c9636c703ca5f62d4529404d9cf2887a2c9d3d7a5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "union-road-gardenville-yard",
+      "textSha256": "264aca168a05329cb50bacedce4a59842b3c0b94f86c20ae884daf370d49c255",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hooker-hyde-park-landfill",
+      "textSha256": "2a384a6602c8029ba92d0dd097114bd0609093b4c49c60c930599f2a355693d8",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hooker-102nd-street-landfill",
+      "textSha256": "78226f5cf116f7c9963c856e75f2bec4bea82b7677eea34e4cdc9b80a866882a",
+      "matchedTerms": [
+        "warn",
+        "warning"
+      ],
+      "linkedAccountability": [
+        "financial-102nd-street-landfill-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "griffon-park-landfill",
+      "textSha256": "a819e8f95eab261dadc327824370106394efeb545e5967c588ecf6e56143b34a",
+      "matchedTerms": [
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hooker-s-area-landfill",
+      "textSha256": "22b0dc1f22ab358c63dd25c3a1ac8969c335706945b60ad0013d7b0d1b0b23e6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dupont-necco-park-landfill",
+      "textSha256": "a14352e4a4b9c2ee42e609abae86aaa8d0bdb787782a274afecdc5d4fb4b5042",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-sanitation-nash-road-landfill",
+      "textSha256": "2acba214f9fbf0730d964673eb04f0b3467f49eb3fd0adaf0dc1b97ff226f870",
+      "matchedTerms": [
+        "hearing"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lancaster-sanitary-landfill",
+      "textSha256": "ab7338277313611059c8ea793ead3f17e78384395f1f9b589fca64d60304b6c7",
+      "matchedTerms": [
+        "consent order",
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-county-refuse",
+      "textSha256": "596bb0e2a922f1468e974ed8679ec2288131fc48400d6a87c1201e31d4f4e374",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "alltift-landfill-ramco-steel",
+      "textSha256": "b9799d6df7c2db1a40deecfd7642df1e4be22e127e73cb42d22bc2f7aa237ff1",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "outer-harbor-greenbelt",
+      "textSha256": "b48b34861e9afec944e1b2748cf753a10a96a836a59ece7216df5061bab75a0a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "times-beach-disposal-site",
+      "textSha256": "79173ece02537c0fbc2632c54eebe77bae4f3f47050644788308a0ae92097e35",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pettit-flume-durez-outfall",
+      "textSha256": "c053109f24a474fccaa7c566527df312f27e9d7e78155d695f24058e672cd9b3",
+      "matchedTerms": [
+        "warning"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "gill-creek-chemical-corridor",
+      "textSha256": "cc64328c8544ddb1168b64be3bc97b53c9a4714d031b5d56f08c794afb0bb1fe",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "smokes-creek-bethlehem-corridor",
+      "textSha256": "143525025b41d99d2803813f50c12c1a0b6a42cea00bc2b2c26437718fc84ad8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "southtowns-awtf-ash-landfill",
+      "textSha256": "07f9c64639c8436c0237ca277f8285245a36f7acb97717aca3617cc4658212b3",
+      "matchedTerms": [
+        "notice",
+        "advisory"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lasalle-reservoir-quarry-landfill",
+      "textSha256": "9ada1fc7891dbfdb1d241d314f83ae1cc9724841f7b8b01c0f5805c797a631a2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "1827-fillmore-former-quarry",
+      "textSha256": "0b65d96c0f49290988ec67a207b6a19272648961bec9edf5c9d57bf06c3baec1",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "kensington-asbestos"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "eighteenmile-creek-superfund",
+      "textSha256": "e9226fae24ff4b869e6d239676d871ebfe1362077d8d4f2ee75e41f4d7c49922",
+      "matchedTerms": [
+        "advisory",
+        "fine"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "forest-glen-mobile-home-subdivision",
+      "textSha256": "1ecda5a110527daf3ac26fa30bdd611d4dd27e66dfaf85717c3270d26a67692f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "wide-beach-development",
+      "textSha256": "170eb0857f3a471aca2f6d9298b742c779693c9fbfe37392df43b10d98a67c34",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "fmc-middleport",
+      "textSha256": "3a2069949d67ce548cfb421529bef9e61461b1dfe82eee77588937951f0f73a4",
+      "matchedTerms": [
+        "advisory"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-american-axle-east-delavan",
+      "textSha256": "08df465879dfc41376b826cb29c71525da3399a6cf775434c1ab46477ea80eec",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cecos-international",
+      "textSha256": "ebed7ea562d679dc1fdcf6b8b2c272070d4e8c2de51e25cf375a38cf363fae69",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "fashion-outlets-sabre-park",
+      "textSha256": "828f2764ff2188019d32164da391f27c43ef3a67fc328e9baa9be8ed91091209",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "frontier-chemical-royal-avenue",
+      "textSha256": "a1279e58bdc818da63866f8119f63f038be3e47411005ab6a879e1af75e9b3b6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "jonnies-porta-signs",
+      "textSha256": "92ca912eabb75c6d7d1978f12b84e7d3ff50ae3d886162908ce8ae800ce92dcb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tract-ii-highland-avenue",
+      "textSha256": "3f1a0499dcb14f00dd7a545097035d5f2b1aa06d76b425481ec0cc33f75083e9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tam-ceramics-niagara",
+      "textSha256": "0f8c646c540a6e01eba25bd394891b754eeefa8043dcfa0e0d5d7d433a286d3a",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "ead-metallurgy-americium",
+      "textSha256": "126c54736a737e9c97cf53a5fd8bc83e5939a3a7fa3309246cce81aae01fe905",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "witmer-road-disposal-site",
+      "textSha256": "0ca25888fe0349b094c40e6bf37404ae0d1dd64d25ba96060d54071a0827e4f2",
+      "matchedTerms": [
+        "notice",
+        "violation"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bell-aerospace-impoundment",
+      "textSha256": "6a7771f4a32acfe1bd0a2b41f0b93360439c2c31a4253259d83aed4ffc333933",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "carborundum-globar-site",
+      "textSha256": "15c6f572c4e28035c787acc7e7a4dab0e8791b53bd93367b70ebde0cc0caa335",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "diaz-chemical-holley",
+      "textSha256": "978f4b57d6b9e81d87f1a5514965223c273437221aec013d97fc424e76117a0a",
+      "matchedTerms": [
+        "lawsuit",
+        "fines",
+        "violations",
+        "complaints",
+        "warning",
+        "penalties",
+        "court"
+      ],
+      "linkedAccountability": [
+        "diaz-community-oversight"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "booth-oil-north-tonawanda",
+      "textSha256": "11d96897f6b2bbdc45bb58a020d7d08f49f21e67d6c58ec4f6089be18219b09d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "spaulding-fibre-tonawanda",
+      "textSha256": "c5186d874b7b5cc722d8c559fc76b7b6e5b0dddc680ffa0e87f82ddd74ce82a3",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niacet-niagara-falls",
+      "textSha256": "038574ad8d5d0ad3639937a0d861ff3ebdb457a99c9c777ab4f4c548cbde2c86",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "niacet-waste-destinations"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "prestolite-arcade",
+      "textSha256": "f594d90819103a6d423244cf3a23f0fa9898e5ce3b6a8811f95fe3bc85be00c5",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "prestolite-vapor-controls"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "837-bailey-jj-auto-parts",
+      "textSha256": "e46292badad5bcfb43d6c65af65323a5ea37c649e0275e945478caaceefe95e8",
+      "matchedTerms": [
+        "notice",
+        "violations"
+      ],
+      "linkedAccountability": [
+        "bailey-offsite-cleanup"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pratt-lambert-scajaquada",
+      "textSha256": "fa42be9d673621ee4b29fd2cc15be940a75d885379e5c00f8dd3db39b24fec65",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "mcdougall-kellogg-elk-street",
+      "textSha256": "3e81ebbc29d97a4e81ec6f23adf966fec3687bc876caa1d5fe9229fbf8485972",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pratt-letchworth-foundry",
+      "textSha256": "6ac0843cc19cd8c06256af2fe58a4b4f664edd11dacfab24d2e964cd0aeb0d3c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "peters-dry-cleaning",
+      "textSha256": "2596144a9d673736773f854a7f98c2ac2b3f11b5914b17bfb8e07989872a3f1b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "time-one-hour-cleaners",
+      "textSha256": "4496252b620622942931c1ae78caa8557ea8ac207ec868e8dd7f167e4da26188",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cayuga-island-industrial-fill",
+      "textSha256": "ba4eab121a676fa069bc8bcbe200285c4147c5e1575e9206fff9a4949f76bb75",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "little-valley-superfund",
+      "textSha256": "32d1681caf20a59de54c9120959ae7b52208c4cb576270a319e4474311f10f90",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "sinclair-refinery-wellsville",
+      "textSha256": "40e81fb3702ae2b347b47a8c0dab3ddb380dfbd2b1b553e2c86474c06025de80",
+      "matchedTerms": [
+        "settlement",
+        "notice"
+      ],
+      "linkedAccountability": [
+        "sinclair-restoration-proposal"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-transformer-cheektowaga",
+      "textSha256": "a767f3fccf182a47b802963bfc6e7c6dabfbca77aa7b3e5a947e1c1214e061b9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "clean-harbors-bdt-clarence",
+      "textSha256": "173f4bec61ccf0ee68ecf4edbb7c1625971ac3568fba4be62ee6171898a9ca72",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "619-exchange-street",
+      "textSha256": "12431f2cc511348c028cafee7e6afd68a8dd84dc3973e9d35074ee32e40b33b4",
+      "matchedTerms": [
+        "notice",
+        "fines"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "curtiss-malt-house",
+      "textSha256": "4431b9f3c1d4846bb6d693945892d2a9bb618f093a94038f18f684919af0affb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "1440-main-street",
+      "textSha256": "d305e1af10ed38198567088a23f98026548c429238fd50e6298dca906c34dc19",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "3701-river-road",
+      "textSha256": "6b6f2e648a15bf2c7aaca0d8783d599176520a18f603fc46bd1291792e91e977",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "olin-industrial-welding",
+      "textSha256": "cbede24569b708a859a85bab253440be302bfde0d6057a91a7deade07e9f8380",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "durez-packard-road",
+      "textSha256": "7cb6982d89d45a1790cac492385b06bd4e10a0c9c885cd37ae4389f850370760",
+      "matchedTerms": [
+        "notice",
+        "violation"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "billy-wilson-park-hopkins-road-dump",
+      "textSha256": "5b3290d99e7e6c73665fc05885827336601e6b4e598e7cf2f80c561f17fdcdb5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "amherst-central-park-westwood-country-club",
+      "textSha256": "0d852737488d0192d889564ec4c74cb164a17516993a10e0e9b90787c33b60ba",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "330-maple-road-buffalo-shooting-club",
+      "textSha256": "cb2a47a5be123d63a21fe1f32b74fa8eca8e6ea43400c5a9d0ecc1f61323f71b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-gleasons-nursery",
+      "textSha256": "4ef45a3760be18893d41c5fbdea6d9c9bfbc9afb7d69bed85830391b073fcbb5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "northtown-plaza-former-dry-cleaner",
+      "textSha256": "26ff8408e08ac15dbcc3c27b48858127603b6b6888091605d010f0839acf33b7",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cayuga-creek-erie-county",
+      "textSha256": "496d90e920d884f5c10d350db42875460abf77bbf73860b0a7a006b303216bcf",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "land-reclamation-landfill",
+      "textSha256": "8c3b4fc5ff1a58b9584ded5d952556c242506e78674039760e0ff797ab95cf6b",
+      "matchedTerms": [
+        "complaints",
+        "consent order"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-buffalo-forge-property",
+      "textSha256": "0d8d9af743f468d6f34602fa201194bb96d10e431e9a18bbf077b57b01850da8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hamburg-landfill-former-nike-launch-area",
+      "textSha256": "25e0cedd25a5285868e25b72a0ff93b8b1211577d6d38335aaf48776af232033",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "charles-gibson-site",
+      "textSha256": "761b9b94b34fbfc133f84475899a4f4c6f3e2ef6ef7e303c7531e7eb691e6958",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dibacco-old-creek-site",
+      "textSha256": "de87c44920e1cc1ef79b33e08123b09c04b6865720747c4b2c68afa87a487b88",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "black-rock-canal",
+      "textSha256": "94f36d4e82b8479b776b79439e05fbb8434e26b3151cb82c744af348b0d178f8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "niagara-river-waterway",
+      "textSha256": "d2f112b1df5fe8538a3d67753ed8579bd4971aae2e962c7d260b7e618e0b6912",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "webb-road-grand-island",
+      "textSha256": "e8ec7f0aa901b727229be45820adf1729ac17fb73c5e017f9e01432ea39bf293",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "motor-frog-islands-restoration",
+      "textSha256": "8a236d5ca7a004ab0c6a136d3a1c3c10771a13b99752883041c6744958df9727",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "strawberry-island-restoration",
+      "textSha256": "a6505fa43d42109f76d1033e0aca2a485b8b0c78df877b025bf965cd1d4345dd",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "durez-occidental-north-tonawanda",
+      "textSha256": "0ff2d9a5cedba8d8a9a143ba065c4f9b294f088f1ffc70c7337a11dbd160d062",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "chemical-leaman-tank-lines",
+      "textSha256": "cd3f49246cd80952f0d35f57b85714c6ea2470e7da44f0090524b7307a5a2dab",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "5565-river-road",
+      "textSha256": "039687aebb9dfba9c2cab41ff4d8f113b24d6ffc0cd81147837abd893fe3db77",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tennessee-gas-station-229",
+      "textSha256": "95177e6d99c3aad826c7cc283c58ed0475e9e04ba2035f161927744ed6b0f829",
+      "matchedTerms": [
+        "warning"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "weber-knapp-company",
+      "textSha256": "ba8ea507a49fda0c874fa52ef730ddc1f23f6c4c3f9968bc39383728c7a2e44f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pvs-chemicals-buffalo",
+      "textSha256": "63277b14d03eb6dad728c49106d4818a1dd3ffdce645a665d19105d4059915dc",
+      "matchedTerms": [
+        "violations",
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "depew-village-landfill",
+      "textSha256": "9a0110a30f7941793bf76ba7f0a71788e352d723a5bb8664a8ac55ce30a87cb2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lockport-city-landfill",
+      "textSha256": "6478688c5a98c83a2d478cfb7fc771574297f869943b24f451ec6b0609428b3f",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "batavia-iron-and-metal",
+      "textSha256": "d1a19ec0e5892d007ee5140c217d5cff9901aaca7d5b8a6b9025c973eb3f9fe1",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lehigh-valley-railroad-derailment",
+      "textSha256": "e586f23d546ebd565350f6fef3b02e7317f0805150a7bc8ae39b3d5968e8dece",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "lehigh-long-cleanup"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "harrison-radiator-lockport",
+      "textSha256": "5ae367ebef71ff38e50cabd653bb7909ed83b6302b398c3406a74faa2b6cf117",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-electruk-battery",
+      "textSha256": "0ebcc8555cdc7bd0cf11bd78c76fc3de7d87eb8383e8d3884c637a1d468912b8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "stauffer-chemical-pasny",
+      "textSha256": "7105c16ed4bd355c01d9114537ae0445f35a9f27865108c45ee34e1eeee6c3ae",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "frontier-chemical-pendleton",
+      "textSha256": "1a737c1fbb97e642cc76389321739bd7a7b396929b34547df696138c5fa8ae21",
+      "matchedTerms": [
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "1660-niagara-street-sediment",
+      "textSha256": "684dfb97e4b96827053db6c5ed533606ad73c392284e3c584ae4aa8101a29751",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "union-ship-canal-hanna-furnace",
+      "textSha256": "64004c712493adfa1c4fc9f50f029ee60f165fcd6993457c7fba2957679412cf",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "houdaille-strippit-landfill",
+      "textSha256": "9d55c0aaac63917c754cd4775c7a1342f801be64045b277b382f914bb804d4e3",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "farwell-road-landfill",
+      "textSha256": "cff02faa073e441b5a37fe8f589004e156657a374f0ffc12750cd728107ca64f",
+      "matchedTerms": [
+        "consent order"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "carroll-landfill",
+      "textSha256": "a1309ab8b90e88ce71bb52d84e4adee6331ed2f2894d83d52353c9d93aa66f54",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dc-rollforms-proto-tool",
+      "textSha256": "7739941d8fd5259467c7b6728bf6a6f023239608e867f9c7ea289519cede5b63",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "altech-specialty-steel",
+      "textSha256": "06f63cca6dbdfcb8ae70cc2fc01eb837cd4c23a5732465c30283263264cef48e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-roblin-steel-dunkirk",
+      "textSha256": "cad460df5641b2a0355bd059f886bfe18fb9d8c051917ad2c121c4eafe827f06",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "special-metals-dunkirk",
+      "textSha256": "7244ad78cf737c61d2aefdb7ac038ed888bf69d1430597b51ef132ae65cc36ef",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lexington-machining",
+      "textSha256": "d6f13cdfae39d6048faa078a0dd80e8bdc01fd890ec1f062aa720c96711e29ce",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-cb-dry-cleaners",
+      "textSha256": "20e106bce2e298d6aa32691524cb3506322bab4d935e36ff0e0995f3c5b69d73",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "essex-hope-site",
+      "textSha256": "0ecad69e6599455e0bd37d31dcf4bba1993029e3b91f9df1816243bca701b27c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dowcraft-south-dow-street",
+      "textSha256": "7f980cd48e6908ff00d62d4598e51a56bcc360211b83399195277243d87b931d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-jamestown-city-landfill",
+      "textSha256": "e14352e08de68de87ec9bb04d62519be734275401af788660e72475627b0d3d4",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "ellison-bronze-company",
+      "textSha256": "619795a3ace3d29ee14fe8f63e5ee44b687f51b8b8961fdd46410de8960c9c35",
+      "matchedTerms": [
+        "consent order"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "marsh-valve-dunkirk",
+      "textSha256": "e6fd9109959270c7f82db4618c7f7390cc0cf20fdb2aac2e9029b207094a853a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bush-industries-cattaraugus",
+      "textSha256": "d70f21a349e99214fa00d7bff25ee24ccbe639bae87cbfc54086c8ab90ac19da",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-randolph-foundry",
+      "textSha256": "6bd0b5d4574fc53f3856c8f7c068a4ee8ab8dd99e573d46ae2f78d27c50a83d8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-signore",
+      "textSha256": "c1e8cff65a505d0508588a93298effb367dbaa2f72e72d4a3099d4124e9e818e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-buffalo-china",
+      "textSha256": "117aa9bc006fbbc583a5335546545d14ca1827347ce3717ac25cf0fe77d2777f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-nl-industries-foundry",
+      "textSha256": "6e50324a6fa1f3292c2880181aed30694a60ea6b0d20ad2cd0aa5ada939a6730",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-mill-no-2",
+      "textSha256": "0c9fa84fa33485856f8c458f15f4114a52b79f9b0d90d0a1c3d5c3d7594329c6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "remington-rand-north-tonawanda",
+      "textSha256": "b5dbeb9a0daad05873d3d3341897dc0bafbd5d147ea73b6c69a4ac27723a6586",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tonawanda-plastics",
+      "textSha256": "253952c2f692db3133de32ccbe460f05c42b4fe898ad782a98bcc755d9bf0368",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "roblin-steel-tonawanda",
+      "textSha256": "692b4c3a62239db8f479fa6348240fbdb718689350df6584db8816d09e556109",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "batavia-landfill",
+      "textSha256": "5e830329fcff9bbce0845708840ab0113524ecfc0fb5eba7bb23859d128467dd",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "chaffee-landfill",
+      "textSha256": "dffb1001017f409b5d620f52162923bb586e28859a447c06a4d3ab387f65799d",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "olean-well-field-superfund",
+      "textSha256": "976c7a8114d1d06cd337abefacc3f490344c1679292838d29fc321eb6c165d66",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "peter-cooper-gowanda",
+      "textSha256": "602786d54151d6f258d4d60c728e4fe32601be3b6978627f15a37a8daf715db8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "peter-cooper-markhams",
+      "textSha256": "3b7146017bdc26a5082733381e6c5bd01003b58c55bae77b5ad545efe334263b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "moench-tanning-gowanda",
+      "textSha256": "02121a60c487b706e184687951b67c59f88fddfa7592f7c61e5a4544c28e25fa",
+      "matchedTerms": [
+        "consent order",
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "standard-portable-mayville",
+      "textSha256": "a6ff412b452be44fcfdc1b277fe2e4ebd2180b9930388133bf13b0745ef2fca5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "anderson-cleaners-jamestown",
+      "textSha256": "fa3611edd83cd43b16f506c511a7357fad244109590e141f4883dc7f8bb2e887",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "keywell-vac-air-frewsburg",
+      "textSha256": "1c1094fb440d44de3fa5fca22c368e898513eeb51e9db7db27040311b75726cd",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "machias-gravel-pit",
+      "textSha256": "1c21b403cbfdfd31ff9f4a3227e4f06bc0e97566ed3e72369d61bd26fe782333",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "ischua-landfill",
+      "textSha256": "70a05fdbec88afa7a35f0c47759e93ee24735b9151cbbf41776190ef10f1958b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "batavia-former-mgp",
+      "textSha256": "8705a9e4d5466bd8b9b7435bc333c86c6d85bdd8783f54bdfaffa580934749cb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lapp-insulator-company",
+      "textSha256": "163acd7a338fe275695b656465d2cc09a296bec4033ee71f1c1d40d2b1e68397",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "old-upper-mountain-road-landfill",
+      "textSha256": "142952ff1d20d4c97b83b9b6eadd220a4616c6d6e740adefff2f60b9cd36894b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "vanchlor-company-landfill",
+      "textSha256": "e4a07d9191038d391a24e479804e9bc1312839d7198ca54c4f38dc5b66f9adb2",
+      "matchedTerms": [
+        "consent order"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "olean-refinery-river-street",
+      "textSha256": "ad3e11ce082fb53820d0dd079f25245cc04e00a6b9f1cf2062f01d92e6ab15ed",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "olean-refinery-homer-street",
+      "textSha256": "cd8aa1c012b2599409e3501c51cf3786ee221c318ff90b343c19adef2fbf0b5d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-niagara-motors-dunkirk",
+      "textSha256": "8c719d77d361c1309ca06cbbd57bbf0ac4021db073e1aabef2f744bb813c8d4c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tennessee-gas-station-224",
+      "textSha256": "5becbf3ace1599c1c7602e822e1768c357ae4a0d00a81a9c0c2b594b7632c855",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "gateway-lofts-chautauqua-hardware",
+      "textSha256": "ac0dd2db32c7d61db8b53238ea3a5f045dc3e2e5ca7300f046e285d39c1b5611",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "jamestown-brewery-brownfield",
+      "textSha256": "74ed183833c891a15f3706bff486615de997785ec786c03747ed986d5f13f49e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "closed-alumax-extrusions",
+      "textSha256": "12b18615f11711cbf0e64271d5de80e5fa5fae037fec829a07c93b6abf9d6424",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "pelican-manufacturing-jamestown",
+      "textSha256": "33e6471cfb426ca7570b54744019e25037a4e70b5e9dc48f6f57eeec78aef22f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-dunkirk-steam-station",
+      "textSha256": "f9a09606c5eb2ee6d8d2cfc19825c733e847b6fd9230abb6d1c50f4a5d7388e2",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "dunkirk-fly-ash-landfill",
+      "textSha256": "5eaa13a93a44e6acc9c4f904bf1987bb64018b6064c1e2ae31ab8f632d358895",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "fmc-dublin-road-landfill",
+      "textSha256": "cfcba12cb28f52831746e192960ce15fe06abbf15306ace11f92fd64e2e0785c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lyndonville-west-avenue",
+      "textSha256": "acbd020acca22d11475077ab6202468559e4e00cdf994ebebe8887bb86f3e9ba",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "robert-moses-parkway-south",
+      "textSha256": "feafe4565d5da19e1ec466c325ce7bc7f5b6bb1866deb7a0037001bf805ed536",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "former-hooker-main-plant",
+      "textSha256": "b6ffe9be0b7abcb2429a48f9d5ea2f1255393ff0ae28bd28e06fc69ba992c782",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "olin-buffalo-avenue-plant",
+      "textSha256": "f0d96c4c6f1efef0656b2cba25e13e043d5d33de4befff7781b2a354599939bf",
+      "matchedTerms": [
+        "settlement",
+        "consent order",
+        "fines"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "cwm-model-city",
+      "textSha256": "2ee0eee9baac17b9fe5f3f7490f7ee67b4b91db10be436a41e0ec4efdfb4353d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "vanadium-corporation-of-america",
+      "textSha256": "e28ab352ab1ac74bfaa7c892c14091187137c4980721b3242d70dcb6491a42cb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lake-ontario-ordnance-works-loow",
+      "textSha256": "730f6552d935b67bdbff1561538b36abb06a1ebf2e8d0c25dce39ba52701e5da",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bengart-memel",
+      "textSha256": "83751e6c4afba6f9d649ba9cd5ed4644021a19aeadf2f25827706e700f8bd76d",
+      "matchedTerms": [
+        "consent order",
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "bestway-cleaners",
+      "textSha256": "2b924072587faa0d90ea68bea4a31c5626e9c21ab303d742f54a45bc0f4f5fee",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lackawanna-incinerator",
+      "textSha256": "871eaa021f65ac816ef38839556ddba5ac30b341d7bfde37a6e8f141da6a0166",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "morgan-materials",
+      "textSha256": "fe3634e5af6b087565bccd0e321fd771f27a37e316f3c97a7b97f09e1b77b6c6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "tonawanda-forge",
+      "textSha256": "51d18a95b8ed9f4e766f2c055d557c2edc6dfb94192b12f44919803d916e56f3",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "vibratech",
+      "textSha256": "57b9064d4b3d576dcb04a9ace68a68b1131603b8fdd73ed3f14171820232fe70",
+      "matchedTerms": [
+        "consent order"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "westinghouse-cheektowaga",
+      "textSha256": "59bd5d0c11cc23ad38df6775c1ba19fe95c57e0ccfe5238e9e87206110a9688f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "fisher-price-medina",
+      "textSha256": "a7ba957ec97d6f4cf54a9ec5d0ec690219b3e7e3e5659146d27ddb3994ab178d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "monroe-electronics",
+      "textSha256": "50e6aea0c78d162900d45bcc5e0f292f0352c475acf58ef5ba78e85ae6a9e9cb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "starlite-dry-cleaners",
+      "textSha256": "8b47445e50cec5ac818b896d42b65005323133d70d06ac789c99b99d067f964e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "byron-barrel-site",
+      "textSha256": "cf9b6fc799267b8f12ca4f98f04ec6ec808fa2eff55f5a6bdcfb04d2297e8b27",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "alcas-cutlery",
+      "textSha256": "146f3420130d9151f9ac63cf676b3beed8a05109b53189421c8c7d7b9054a99b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "oregon-road-site",
+      "textSha256": "9f424d552446ce11fcbd18fcdf190e4106fd67a036b516363b6082481c6f5e55",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "oak-orchard-pesticide-storage",
+      "textSha256": "7d9b961f1453659cebdc20453240d78572fc6087454a25ccb7b9c8a2b027f304",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "diaz-chemical",
+      "textSha256": "4cf2a28eb81c7756e22c24351aa31efdf039c3c1653d3addb566121bb2e51487",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "eighteenmile-creek-superfund",
+      "textSha256": "d28c1b995caabceaf0c52a5fee0a6c6f5f7bbb7a04afc08d846e4f6b8a46d8c4",
+      "matchedTerms": [
+        "advisory",
+        "warning"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "fmc-middleport",
+      "textSha256": "0d5f6d7008b67bfd6ec5651fe4e3224dd800ce29ad292c176030708f0e2d3946",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "olean-well-field-superfund",
+      "textSha256": "82b312f5c37dbb4ac9241fec7008136f41bc340f4e05de5d770fdfec48de9e44",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lehigh-valley-railroad-derailment",
+      "textSha256": "dbf210b0499176857655292b7495dc3e72dc927887c978c0a5c6cbfe26a64b97",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "lehigh-long-cleanup"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "remington-rand-north-tonawanda",
+      "textSha256": "da462b9917fb108ca947323b0d6ae9f8a881347792e0099deb9d91e833d7ece3",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "electro-metallurgical-company",
+      "textSha256": "81ab07d8bee0b76329ffbcbdc706c961c4c449a251387b30c775785874ce8c73",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "cecos-international",
+      "textSha256": "5956562f555bfe7552e314db96500a883b049cfcdc9cfd43a01c04e995816aab",
+      "matchedTerms": [
+        "court",
+        "lawsuit"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-falls-air-reserve-pfas",
+      "textSha256": "a707c867f84daf67260c508a62f818b3aefbaa9276643a095d311a0c3c93ecda",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "durez-occidental-north-tonawanda",
+      "textSha256": "43d3324d5eb83dfbb31c011e095c99b5d333d36d1081ff1e08a417d6425fc5d6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "west-valley",
+      "textSha256": "ffe7e0266d5987879cca2f69fdd00b2083a0efb974547645c3e1342c6ec9aae7",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lake-ontario-ordnance-works-loow",
+      "textSha256": "034ec54546876fbb66f842a5e6311d3aa44d02c48f641aa8a6ec0879ef8b3a1d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "buffalo-color",
+      "textSha256": "f71d2b4de6be8e0a8189b33647497d15a0f61ace4f9a056e42e107cf10dca9e9",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "huntley-generating-station",
+      "textSha256": "22f3cf44456d5f87087f68ff15f10909e678c5bbaf29a99f7a5d1ac87a2dc9bb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "linde-air-products",
+      "textSha256": "c40f3c28b863074ed97770c2a5110f5681ffe890d2413ca04fe713f3b4a1cc3d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "donovan-head-start-radiation-site",
+      "textSha256": "4b863bb8e61d644cda2f87258d661368ddc574832f1518588c8e91aef220ee25",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "union-ship-canal-hanna-furnace",
+      "textSha256": "686071513d143ee7c793f739d542a4a04c3aba6037de984bf778619db64ad037",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "tifft-nature-preserve",
+      "textSha256": "44fd3e369791719c5e8c63c476561705357f788d18595d7bdeb33098405bfec9",
+      "matchedTerms": [
+        "conceal"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "pierce-arrow-manufacturing-complex",
+      "textSha256": "652fd73901162054a9a0cd5f2e951baa26c65d2fcacb586f278f2263a93317a4",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-trico-plant",
+      "textSha256": "5a512fa34b67b36e038c893227d0ee7831c1d3191062e5079e2fa8e0119ed1c2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "polymer-applications",
+      "textSha256": "18fe55ace3fd9a1718673b9c65b86d11654f025275b704ba956afcfc4e332815",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "mayville-pfas-site",
+      "textSha256": "8993765f077ea47ba5dd7ee8b32c4d212f078a22417661b16d7ca902d1708596",
+      "matchedTerms": [
+        "advisory",
+        "notice"
+      ],
+      "linkedAccountability": [
+        "mayville-water-decision"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-roblin-steel-dunkirk",
+      "textSha256": "abf95d2742ae1bdd51adbd3ce9f84e196ef5a79f94d46c3885d8f995a4780904",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "closed-alumax-extrusions",
+      "textSha256": "ea03c55b279da3ec496e5ff80903f3fe37d7759ad2181e9d89bfa86932f9113c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "altech-specialty-steel",
+      "textSha256": "d9344783064ea114c68f5d3d6137d54a6eb630d4f270adcd7f393c8f97f2ee6b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-dunkirk-steam-station",
+      "textSha256": "e271ebe296a9345aa70d499fe23208610a2d7128acd3723f65fb7f72532251d8",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "guterl-specialty-steel",
+      "textSha256": "801329ca08e00b632b2a7b52d8fb3fabf3ca530e23baa03ba72c89b0dce37cd8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-mill-no-2",
+      "textSha256": "8c1f8955367df86276b6936cb9901f5073782f3475ff50a75d05cc74e05f0c05",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "times-beach-disposal-site",
+      "textSha256": "389a5707c07b488e3db26cfbf9284da7f9fe2b83a8d9768e09fc895947bcf68c",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "union-road-gardenville-yard",
+      "textSha256": "6fb63f915e9ec0df1238d12144d9cdf2ac19c481b508c07ff3480385c0b4a18e",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "olin-buffalo-avenue-plant",
+      "textSha256": "420338be067ed8f5f172c7be4841d4bc41f204021be2c48b0cdda57b1d122002",
+      "matchedTerms": [
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "cwm-model-city",
+      "textSha256": "a3cdd2a901a151757ae203ba9e9fc5bd2286466a7d1046093ceb1c3e5336f98e",
+      "matchedTerms": [
+        "hearing",
+        "settlement"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "dupont-yerkes",
+      "textSha256": "75d3ad78a083b65402fbd08a462a714657f07251fd5ab43d599451406e6fb6eb",
+      "matchedTerms": [
+        "penalty",
+        "settlement",
+        "violations"
+      ],
+      "linkedAccountability": [
+        "financial-dupont-yerkes-air-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "gratwick-riverside-park",
+      "textSha256": "64cc3304ad0de635d588676db0c615d1f1f5dfd99cca4ac5f7e0f8b87652d173",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "peter-cooper-markhams",
+      "textSha256": "e0cdd8af3eb50f7183b329c8db9f8607c38485a8bdfe61160465302a24339e04",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "robert-moses-parkway-south",
+      "textSha256": "d006d6273d5ae8edd9cc8f044156879f10602eb15f9744ee81b980b7ac3acb96",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "fmc-dublin-road-landfill",
+      "textSha256": "440250d92833808c26ebc806833b5e5962f8edf77a6126ce42c08563b460f72f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "motor-frog-islands-restoration",
+      "textSha256": "8a9ba6ec30c10d9053b8c1fab49234d12f3359bb3e3e87a72d9368b99316e4ad",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "gill-creek-chemical-corridor",
+      "textSha256": "6849bbb66fdbd5f26146c175c981aac9f9e77e23b362e70e57bd0e3bc8c300ec",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "pettit-flume-durez-outfall",
+      "textSha256": "466e45660ee436aa8a088e8895d18e825fa57430e292b1f93d5c0499f1f0359b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "jamestown-former-mgp",
+      "textSha256": "0b4773653579f18ba0c494d5bd179f4b62bf9336ad4c30602ec5f12e416e056f",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "ashland-1-refinery-site",
+      "textSha256": "ce5832c079fa479976a32c020531fd4814fc0d03d5bd413a5d9933620ea6eb1a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "ashland-2-fusrap-site",
+      "textSha256": "4c79a0764d21aac17898d8aa6a69d6e2e2f3dc79e2be9eabcdadfaf6acc5207c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "upper-mountain-road-radiation-site",
+      "textSha256": "1d774def00b2755d501a49c9eac42f9e66a13da109d5c248308cf1c5cc7f4bb0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "pvs-chemicals-buffalo",
+      "textSha256": "5c70e7467129f7c794189a93b09d31c6ea0b5eb1ee77466cd571a928d4d1769b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "smokes-creek-bethlehem-corridor",
+      "textSha256": "31578de91d10670007a3fcee7a7e33aef73803abd54661dff549f07ffe2e0dbc",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "buffalo-gas-light-tonawanda-street",
+      "textSha256": "52e734e66cd31468041e49924fa9dc469c8df62a6895409399ac4ba22b8710dd",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lockport-transit-street-former-mgp",
+      "textSha256": "9140210d6290039856a83327a8ba4e1a59612b3826f6fa454e7d1acc1dbed70d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "vanadium-corporation-of-america",
+      "textSha256": "effe9e4e04b3a7e28ca0d247b6ddfe07c65584484ea228d4787efd52bf19dc61",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "strawberry-island-restoration",
+      "textSha256": "922ef567d0c4b5d82fd3af99e12437be7926b1eab272806753ea4a451696b103",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-falls-boulevard-radiation-site",
+      "textSha256": "eaf10c6103b0b1f6e9b8f195f679b3404a390443090cab32c9de88dea5824b74",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "holy-trinity-radiation-site",
+      "textSha256": "2b148b5a67cccdb751624fdfdd856bfb75d9d89798c17c30ce8c973c9f4c4238",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "seaway-site",
+      "textSha256": "2fccc006228538e5b5cf9819c83d5a4a55e1900ff9ddb6188709d340b73f36cb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "tonawanda-landfill-fusrap-vicinity",
+      "textSha256": "5c464062e3e3d89ba25b92cc9b3f4c2df906625c556d36e89e4f35bcc462b08b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "cherry-farm",
+      "textSha256": "88380a0518313a36ff69bd5d140d8a74c641436591ae7db3504adb3830b3c951",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "cherry-maintenance-followthrough"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "jamestown-brewery-brownfield",
+      "textSha256": "6c10cfdd5b580d05cdbe614e3d1ebd07d3b7db097d41a6ab131baeb58719fdd8",
+      "matchedTerms": [
+        "concealed"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "katherine-street-peninsula",
+      "textSha256": "a64f1d5d1a7bbd0caafd807e86e8b4080ad457e6707b6da0de65940965ba3bf8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "standard-portable-mayville",
+      "textSha256": "c14f7775ab1225338e3499eb0c81c01eab3c33b529054f423ea5284a6d3230c6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "solvent-chemical-niagara-falls",
+      "textSha256": "7c7e727debb175f1e83e7099e9005fbc1c2746975b5651d86cffb8af30ab9a98",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "buffalo-harbor-cdf-4",
+      "textSha256": "ea79065ebc063ad4124715a5f51d2e2ec5ad650a4c5b6bf827e9430f2e4eff77",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "5565-river-road",
+      "textSha256": "c8837b3eb58a8bc4ea3d15de18f52d17f48b737bf953bd1eaea28aa5f633c95b",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lyndonville-west-avenue",
+      "textSha256": "0a5aed3308ca10d7e7cb23b11f920925d0e2ec9e2ee92175090fd74e9f62ac25",
+      "matchedTerms": [
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "carroll-landfill",
+      "textSha256": "509e2386bb38e6c54a0b68ddf1868d52dea30431a926faf89113f9865c357f89",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "1660-niagara-street-sediment",
+      "textSha256": "c6896433f175b6c2176faa67eb83e487117b5a3a42caab5ef7b125a04dbcef22",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lancaster-sanitary-landfill",
+      "textSha256": "680b237d61b205d70fdd96befa7df02bf2c9101a1c8662fe2cd2cca5ca8b22f0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "marsh-valve-dunkirk",
+      "textSha256": "e61a7c48fe0a61ec9c7e5d6e21f9b6cb409061764b9f226b580af0b602bdf941",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "pelican-manufacturing-jamestown",
+      "textSha256": "d1a072605dbabe3376eead85f793d86e84dce1ab9d85790192d6fbb533d2a0e7",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-randolph-foundry",
+      "textSha256": "d2f3e42983f3d90eac40ab6653ad8f4084eeef3969473a1bba4a9af7fb742653",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "frontier-chemical-pendleton",
+      "textSha256": "c2f9410a3909d61ec21dbdaaf12927a27338cb5ff8f7d563c471a7419d10e343",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "1827-fillmore-former-quarry",
+      "textSha256": "ad1248beb61d6e850a5d5b2b69ae1177bfaf89da0c5f367693faef2c484282be",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "kensington-asbestos"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "exxonmobil-former-buffalo-terminal",
+      "textSha256": "ddf0d299ba325f7a6b7e91d8fda83d421f2f278b457f1d3b278faa808a9edbf9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "olean-refinery-homer-street",
+      "textSha256": "a3d105792eac6c56f9b6f04e7f71957e62d535e810575be8b45f36f5d6528de0",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "batavia-landfill",
+      "textSha256": "24773ea8b1a8c1a9f3f189bc1e81a0c7692049e9eb49435b2a4ae867624780a8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "bliss-laughlin-steel",
+      "textSha256": "bf1ef4c8eac89fb0589f0f8b990474f1d9139cef40e384ca3731e0967fa9e4c1",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-sanitation-nash-road-landfill",
+      "textSha256": "3a3dbb15feffb89eb5b321d592e7356005515813b22fa1c14f00f3c9d4d30465",
+      "matchedTerms": [
+        "concealed",
+        "hearing"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "gateway-lofts-chautauqua-hardware",
+      "textSha256": "c286909cc27770b850241388e8c2eeb090e34736183c6c41dec3bd2c76956bfb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lasalle-reservoir-quarry-landfill",
+      "textSha256": "3e2206ad33561f9a5962563543ae59e81b280be1c865c3bf775afeffc0e641e4",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "tam-ceramics-niagara",
+      "textSha256": "53ccc491bd137cd43312fd1bb88e8e7274cc4ee2c213a3b466a8a5c447860963",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "bell-aerospace-impoundment",
+      "textSha256": "54b3a4f2da4a7dacb8a96b48ac769fae2c62cb0f4b11ed43661e2b525381deb3",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "witmer-road-disposal-site",
+      "textSha256": "3b90ba6387dc14e2a69d44d4f8a5f2a2f57dbbd8c83ffb7045a68ae42bf030a7",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "west-genesee-former-mgp",
+      "textSha256": "4a2b4e37064230af4e58f22049aa79660cfe5659a4c347bea364a3623e40ca66",
+      "matchedTerms": [
+        "conceals"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-county-refuse",
+      "textSha256": "3eb84ae02aa37a2c97cd4730980421c6dc8c8b34d29e6ef12e6634470c9626fe",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "peter-cooper-gowanda",
+      "textSha256": "132c3b632a364c85c466dce15b03f6caed310bee036d4c9e5f0d9855365bed52",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "chemical-leaman-tank-lines",
+      "textSha256": "8d6bb2850d00d59711a5727a2f71f4b55d8bd791e7a79dde1e8369d80975426e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "depew-village-landfill",
+      "textSha256": "41147c61e0a10cfe23ca8b6239e5ba61698c185761d95348819fc8f80c600cb8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "southtowns-awtf-ash-landfill",
+      "textSha256": "8b687d006f4449f832a4a754774bf031dbbf6d4107c4fe2f877561766e0bfacb",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "marine-drive-apartments-east-pfas",
+      "textSha256": "50cdc509df1c63741e2a7c70b18eeb8ff723c6242e998f077ad4739eb7a3f850",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-falls-storage-site-vicinity-properties",
+      "textSha256": "460051da73e91280b4f9d5e1fec3ec43aad6232bdc985096b488d5b3b9aa8f32",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "outer-harbor-greenbelt",
+      "textSha256": "c0249685dde4e68faae28fb3aa911568df2d2900e0583b1b763fa18343a0464e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "tennessee-gas-station-224",
+      "textSha256": "6c475f070974053b04e8eee6dcc025d410c07eee23e1759588b1f60b1444ce7c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "woodlawn-beach",
+      "textSha256": "0f56a1763db342a57646a123dcb1ce17b2e3ef5017c8280cf08f57ec33e1a682",
+      "matchedTerms": [
+        "advisory"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "byron-barrel-site",
+      "textSha256": "ce389c3f15b3b3d8b7018e49f155fcd8e0e814be28db6ec8e223b44e04772855",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "dunkirk-fly-ash-landfill",
+      "textSha256": "d2f00ba0a26f4406d2e9c8038e279480c2d496c8995c493bffc235b80bc065f5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "dunkirk-former-mgp",
+      "textSha256": "3886bd0d568bebc0a0a7728ac1fdcfa325928d048079bc2adf3dd9e80df93094",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "dupont-necco-park-landfill",
+      "textSha256": "1fe36057467cf7b9f278d910be8b1129f5a9e6a5d3187ff1f44bc0b99159838c",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "carborundum-globar-site",
+      "textSha256": "a26d834a47a7536a3cd9e8f6a984a11354df897c46df17dfbff47e71cd37e85d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "morgan-materials",
+      "textSha256": "37e46064ca1532121d321300ed1372c8a1e3c31a3e11b4df69462b28466afe52",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "michael-heyman-east-ferry",
+      "textSha256": "6d278cd61464559e908c841d894ba45ac618ce92353aa0c481ceebb3b5fbcac8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "pfohl-brothers-landfill",
+      "textSha256": "e0039d8419d7c3c44054e2135d1aab3a75bf75f8fd31e4ed5b19c0111cb0a391",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "old-upper-mountain-road-landfill",
+      "textSha256": "b7e48186ceeb273950a25bb6b02252d8fa0f832fc60e20b140e49108e956cad2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "machias-gravel-pit",
+      "textSha256": "f88449ad09b2c2e2c4fd275f8be5d527f81c5fd40a19b729461a9f0092fce5b6",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "buffalo-color-area-e-field",
+      "textSha256": "d689eb49caa0e58c99a3429c996d039c9d81c2727a23c1a90120204f1f555412",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "3m-o-cel-o-tonawanda",
+      "textSha256": "e41a370fafe1fa3a42065e76a83b3c20f2df60f62d67702a451f4f9cfa4aff05",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "iroquois-gas-westwood",
+      "textSha256": "7a2d4e03c2f0f5069d2510f23a9555e6f59edc4abc7464d2f9911b0e16160aa9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "moench-tanning-gowanda",
+      "textSha256": "4981adb2b5e6ef4319229929188a935c865bc02f6345178d68acc91cb6f28443",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "lapp-insulator-company",
+      "textSha256": "d3da5d514aadb2fc72f648abbb71226163725678e4fd1087cd4dcf40454403a4",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "forest-glen-mobile-home-subdivision",
+      "textSha256": "e3664af3706007a42678468ca391e3ccfd50725a53b01dbb5705de8f3f105deb",
+      "matchedTerms": [
+        "complaint"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "wide-beach-development",
+      "textSha256": "84c7a8e43099d0950f9063eba44105c7d1d52050b554dcfa8a70e58ce7c2a13a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-american-axle-east-delavan",
+      "textSha256": "bf1c6f790434acd7112c03c50501717f7489406777c2853d8bbf513b05aeddde",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "former-hooker-main-plant",
+      "textSha256": "e52e87ead86e50e3daa38fa11e9e4bebfe0c595bc265455fa7de729c1e2f5d68",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "niagara-falls-storage-site",
+      "textSha256": "aded2ada10ea3fc514bfdd1648d4467729342e3935cb7759a053b6f581103bca",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "tonawanda-coke",
+      "textSha256": "d9b09e2048914cd91e3d34afc50d685f0a7ea3e12acb2bc19762b051c1561716",
+      "matchedTerms": [
+        "concealed",
+        "violations",
+        "prosecutors",
+        "court",
+        "penalty",
+        "convicted",
+        "sentence",
+        "violation",
+        "convictions",
+        "sentencing",
+        "sentenced",
+        "violating",
+        "prosecution"
+      ],
+      "linkedAccountability": [
+        "tonawanda-coke-criminal",
+        "financial-tonawanda-coke-civil-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "republic-steel",
+      "textSha256": "44d0cf2e8411f2596d47884aed287a2f897604f35efabe00decd89f5150c83f5",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "hooker-hyde-park-landfill",
+      "textSha256": "41501ba90aa5a68d5bf7dc1e518b8a101cb39de721e62410b0f6497c4c3ae502",
+      "matchedTerms": [
+        "settlement",
+        "court",
+        "hearing"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "hooker-102nd-street-landfill",
+      "textSha256": "f1adaca7d152fb2f6292578ff9f21e7235ef2b0a25d626518f9419336ba209f3",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "financial-102nd-street-landfill-settlement"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Expanded history",
+      "id": "hooker-s-area-landfill",
+      "textSha256": "067fef123fc16e75bdbb7f56610eddf786304fe444eb3b2190c715646f6bc23e",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Trail",
+      "id": "dry-cleaning-chlorinated-solvents",
+      "textSha256": "be6a6ee383240aa894a77f4849fd31aa96af63a7b67061b7a0feba56b9128b4d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Trail",
+      "id": "hooker-chemical-landfill-network",
+      "textSha256": "1d00b184015baa9cfc194d1a968826360ff670ba4c42afc2ca57155d18c07e25",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Trail",
+      "id": "cayuga-island-little-niagara",
+      "textSha256": "6b5b0524bfb3d083232a25333a3b3588acd5eac2ac7c49a69733047caa6e8af1",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Trail",
+      "id": "steel-coke-lake-erie-shore",
+      "textSha256": "ebce53773a073bad9511c1423a56ef288d7e51a8b32be378b9d451747e8c93c9",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "0:/accountability",
+      "textSha256": "426af96407c27cfc1a00cb5e72b2b9c0e1f3a135c5528df8d4832e198bb6abe0",
+      "matchedTerms": [
+        "warnings",
+        "convictions"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "1:/sites/cherry-farm",
+      "textSha256": "15849e673955314041b1ceb8722c9255dc4ec20d25c609df339ee944f9f31e45",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "2:/sites/booth-oil-north-tonawanda",
+      "textSha256": "2999cd4f738b07322f90e0aa98cbc0d3148dd315bd78ad5a6ab4692e951df069",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "3:/sites/spaulding-fibre-tonawanda",
+      "textSha256": "221035dbf4420259497c6a1d9fc8c5d288ca058a83ba4b308725350db10d6f23",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "4:/sites/cherry-farm",
+      "textSha256": "bdb87fab1d01951b94e27eb5dbb0984a0f2929458ed47d27ae2023d6dafd1613",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "5:/sites/niacet-niagara-falls",
+      "textSha256": "57e5dec40fb3e5f81c85ad399a8878ee7a68690d5132db4d06812b289fe4bd65",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "6:/sites/prestolite-arcade",
+      "textSha256": "8e0218c9448e61662d1c66c0dbe532c305de7553717d0e5a6058e04b678abdda",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "7:/sites/837-bailey-jj-auto-parts",
+      "textSha256": "a83ae03eb2345a69368c7f34721a7a26830b54a44809ad56c52cea3bbf4a3f30",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "8:/research/canalside#mapped-evidence",
+      "textSha256": "b51e0ac0da673cf337da04ab958ef9411b3ee3f61af1590ad2bcc541772a6044",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "9:/research/canalside",
+      "textSha256": "868ec68e757cf996df77e88f2873d3e4878721061cb3491a47e14b3dd548d2ca",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "10:/research/waterfront-school-blue-cross",
+      "textSha256": "c6000835f4722d84ca86e135eda4934affab72ffe28c8dee13b48b255466764d",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "11:/sites/former-gleasons-nursery#nursery-application",
+      "textSha256": "6939a74616b6954de63eaf7d8cf29c8ad270ca22749e10d24bd58d942f23b941",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "12:/research/aro-corporation",
+      "textSha256": "774ec588866d9bbafd74e13ae5436b9b38f7ba64ac7d69afc5bb993d03e3f0a0",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "13:/research/ub-reactor",
+      "textSha256": "bd27efb2bda38fd4dc6ca62a5433ac8cea4ff8aa5fa448a1acd4c976c126667c",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "14:/research/waste-infrastructure#east-side-chaffee-2023",
+      "textSha256": "dc5b83f483616b1b937c426594eb5949f4bfc57cb838c4532571dec617c7d56f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "15:/research/schools-industrial-sites#waterfront",
+      "textSha256": "d5fac6226613779fcc2892749c0313be152c8103ed6b5722511532d4f18d286a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "16:/research/waste-infrastructure",
+      "textSha256": "e4794251cb91d21af879c212197f53b0d1d0fac8941517a748576b96cf203ae4",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "17:/research/burning-years#municipal-inventory",
+      "textSha256": "38df7856fefe486fa55d7473ca226b782ba846ee46ad8503023bf07646831991",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "18:/research/lead#east-side-soil",
+      "textSha256": "f83fe6388d96b486bfbad05bfa01703b92772e36d7a5852f6566dd2540e30d0f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "page.tsx",
+      "textSha256": "bf42c1127ffa0b3024a76ebf400b3817cb48be5535025b76ffcad7ca47a0ce0d",
+      "matchedTerms": [
+        "warnings",
+        "prosecutions",
+        "fines",
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "accountability/page.tsx",
+      "textSha256": "b4b4ab9851b65c88641a49980b9f8fdf924d8d1329b8f3167f1634906614afa1",
+      "matchedTerms": [
+        "warnings",
+        "prosecutions",
+        "fines",
+        "warning",
+        "convictions",
+        "settlement",
+        "penalties",
+        "violations",
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "chemicals/page.tsx",
+      "textSha256": "c27cf752a8649869017016df4ad718d3d5a20605dbd282f409c8c44402987d59",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "enforcement/page.tsx",
+      "textSha256": "650112aa88ae37b7f7a0dd836ec47ee09380c6b6930ebe12c6717487fe7987eb",
+      "matchedTerms": [
+        "penalties",
+        "fines",
+        "warnings",
+        "fine",
+        "penalty",
+        "violations"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/page.tsx",
+      "textSha256": "46b714e2759f3655ced6a15e45cda7c4d7ced9ede47e31c0a7661f6a9f2df693",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "methodology/page.tsx",
+      "textSha256": "76de1a2163136a4690627f2a4feff6cd6b048e3c5f03f1a8fa3026dff6c7cc6a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "places/page.tsx",
+      "textSha256": "8c06af40b5308865b3fae49aaf5a36173a07ef40d1f327f8c617c312698199bf",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research-status/page.tsx",
+      "textSha256": "696d1b223fcb91067a21185986183925ec2a8fa452af0066805e0efa65b300d1",
+      "matchedTerms": [
+        "withheld"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "trails/page.tsx",
+      "textSha256": "5ce8b8058a4a26a5f4dd14deccb1cc9c1cf408e6dc9ec9b7dff9c514aafaa372",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "updates/page.tsx",
+      "textSha256": "ab49c0c1fc1ae17d1c417a84be6d62a51e159a8613b3d0eb64c10d0955a99bdb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "accountability/[id]/page.tsx",
+      "textSha256": "11c54f8a17b0379de88179357cd7936cf5b802faac32c287631b6eae6d7ee4ec",
+      "matchedTerms": [
+        "deadline",
+        "notice",
+        "conviction",
+        "sentencing"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "chemicals/[id]/page.tsx",
+      "textSha256": "59c93da1ffd637ebfc256598753b38c7957280c51cdd7d2fc4ff963f077b45a4",
+      "matchedTerms": [
+        "warning"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/cancer/page.tsx",
+      "textSha256": "4d305d7361fc6888c522a2e987784d2d1052e0bfe3eab2f40a95ac61cdb438ec",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/explorer/page.tsx",
+      "textSha256": "c88a0586d62906dd3451514b76cfd5cd3e69cd70f181c60c9090093ab832ba6f",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/neurological/page.tsx",
+      "textSha256": "6cad40d58fe84c527845aec723630dc2dd40ee353ab856f265b06e03713c1969",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/[topic]/page.tsx",
+      "textSha256": "2a9f3b9153264d999866140a80d9f61117e78617290325081b42c0106bd296c2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/aro-corporation/page.tsx",
+      "textSha256": "a19b4660b559d8167d0e0b0df1251a000e201cec28c3b5a021e762ba2baad263",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/burning-years/page.tsx",
+      "textSha256": "64d80db8d01839d551dc218dc4d45447c9c602cfad483f994ba9f794483521bd",
+      "matchedTerms": [
+        "complaints",
+        "court",
+        "complaint"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/canalside/page.tsx",
+      "textSha256": "5c655b64a3296b6fe79abb85ffb236822dbaa0cbd859b4ef93b1a4841f46c2d4",
+      "matchedTerms": [
+        "warns",
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/early-industry/page.tsx",
+      "textSha256": "418388b9a46cfe41d7e21581b9680adfbd8b38e0f5020b34886b4111943091d7",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/former-waterways/page.tsx",
+      "textSha256": "31246e295275b0bf78a5477c1c611471afc6721b5611d684557d57814a219dbb",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/lead/page.tsx",
+      "textSha256": "e5d6c878e4bec6cca9ae0b7735528cef2dd2e91941dbd65955bd6ef0cb358c8b",
+      "matchedTerms": [
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/pollution-on-store-shelves/page.tsx",
+      "textSha256": "df174c1ae702917e6bb22cb74b8d098d63d5b078e5c18b4d24868c30bee4a5a5",
+      "matchedTerms": [
+        "court",
+        "warning",
+        "complaint",
+        "settlement",
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/priorities/page.tsx",
+      "textSha256": "022b3f18c902f847733408b34e58de89556ab19adaac80095bb003bac90f57e1",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological-industry-fill/page.tsx",
+      "textSha256": "ed31704091890f79891b3dccfa634d01306886b48a16a779efc3304c69155f7c",
+      "matchedTerms": [
+        "notice",
+        "court"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/schools-industrial-sites/page.tsx",
+      "textSha256": "fe161aa5ebf0f55a35b7d7c0447b978eb8706069735d517dd067f43bca9f7511",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/ub-reactor/page.tsx",
+      "textSha256": "b6905d384bd3187b5c158c26bc1fff3c421d464c8f3e8d2b83a4a38fffcb1653",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/waste-infrastructure/page.tsx",
+      "textSha256": "492ad2b39ad4dbce3ac9cf1ab4e55f34d1e5ce9fce1ad8b23f1922b32b34d3f2",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/waterfront-school-blue-cross/page.tsx",
+      "textSha256": "cd5836b913d1c71acb697eb4470702c0e639d1cc40e0fd43e06570530b640894",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "risks/airborne-exposure/page.tsx",
+      "textSha256": "4fe0204e89f09fb975225169e624ee4f3af8bc97f827c67ae71cc41ae6b42500",
+      "matchedTerms": [
+        "warning",
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "sites/[id]/page.tsx",
+      "textSha256": "967248ae4f6c8a9558a97c5368c9f6e4d37e60c5e42106d1531c3c9369dcb24a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "trails/[slug]/page.tsx",
+      "textSha256": "9a163fbb1f4dc3e3cec154d19e7ba13ec5e8f5077cf5ab47801b8ff9f1c79661",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "health/county/[county]/page.tsx",
+      "textSha256": "7697e36b0c941b4d0b63571a961b58df127205558f03470438b477eafa259e50",
+      "matchedTerms": [
+        "withheld"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/lead/buffalo-water-lines/page.tsx",
+      "textSha256": "e9523bb362d09a41e809872f75e9b74cb188975cd1ebeeaec2e0cdc556ba59b2",
+      "matchedTerms": [
+        "violation",
+        "hearing"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/pollution-on-store-shelves/teflon-legacy/page.tsx",
+      "textSha256": "30339bcf747749e4f94b4743f6a78a8385972b03d814502408f03f2ff033469b",
+      "matchedTerms": [
+        "penalty",
+        "violations",
+        "settlement",
+        "warns",
+        "complaints"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological/1979-pine-bowl-dossier/page.tsx",
+      "textSha256": "69aee100bdf2711c94cc9d0ddd40f538ae44e4b7cefb63f9379b7a68ddcc4914",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological/black-creek-village/page.tsx",
+      "textSha256": "ad887ca318a10e73d5058daee02ca8d41ab1b135270171487dacc50a271e907a",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological/carborundum-buffalo-avenue/page.tsx",
+      "textSha256": "a06d7c924df9686f6c4037cedf9303b10ab16b4d0da8d2e0cbe3b111fcaa723a",
+      "matchedTerms": [
+        "notice"
+      ],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological/news/page.tsx",
+      "textSha256": "9cf7320762709eb03f4bb83e2f74eb707a1fcfe1dc1e7752aa65593d9fd8aff8",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Route source",
+      "id": "research/radiological/southtowns-slag/page.tsx",
+      "textSha256": "adc690c34df71fcd779520cd34d97953d51aaf151a10a9b3174f07a81ed99a52",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    }
+  ]
+}

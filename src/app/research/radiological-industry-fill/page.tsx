@@ -1,3 +1,4 @@
+import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -51,7 +52,7 @@ export default function RadiologicalInvestigationPage() {
   ].sort((a, b) => a.name.localeCompare(b.name));
   return (
     <main className="radiological-page">
-      <SiteHeader />
+      <SiteHeader /><AccountabilityLinks siteIds={[]} storyIds={["niacet-waste-destinations", "black-creek-relocation-dispute", "witmer-assessment"]} />
       <RadiologicalDirectory entries={entries} />
       <details className="radiological-full-report" id="full-research">
       <summary>Full investigation, interactive map & source archive</summary>
@@ -68,7 +69,7 @@ export default function RadiologicalInvestigationPage() {
           { stage: "Data review", value: ">150", label: "results still under review", asOfDate: "October 23, 2026" },
           { stage: "Precautionary action", value: "4", label: "properties recommended for voluntary temporary relocation", asOfDate: "August 31, 2026" },
         ]} />
-        <p>These separately dated totals describe overlapping stages, not confirmed contamination counts. EPA's November 6 referral count replaces 37 from October 23. Screening, access, notification and review figures retain the <a href="https://content.govdelivery.com/accounts/NYSDEC/bulletins/42f64bd" target="_blank" rel="noreferrer">October 23 agency snapshot ↗</a>; newer screening totals have not been verified against a dated dashboard export. No-additional-investigation notices concern radiological findings and do not evaluate unrelated chemical contamination. Relocation remains the <a href="https://www.wnypapers.com/news/article/current/2026/09/01/166923/nysdec-epa-update-for-aug.-31" target="_blank" rel="noreferrer">August 31 snapshot ↗</a>.</p>
+        <p>These separately dated totals describe overlapping stages, not confirmed contamination counts. EPA&apos;s November 6 referral count replaces 37 from October 23. Screening, access, notification and review figures retain the <a href="https://content.govdelivery.com/accounts/NYSDEC/bulletins/42f64bd" target="_blank" rel="noreferrer">October 23 agency snapshot ↗</a>; newer screening totals have not been verified against a dated dashboard export. No-additional-investigation notices concern radiological findings and do not evaluate unrelated chemical contamination. Relocation remains the <a href="https://www.wnypapers.com/news/article/current/2026/09/01/166923/nysdec-epa-update-for-aug.-31" target="_blank" rel="noreferrer">August 31 snapshot ↗</a>.</p>
         <p><strong>November 2026 — residential cleanup announced.</strong> EPA scheduled work at two homes for the week of November 9, including excavation, screening and off-site disposal of radiologically contaminated soil. A subsequent field report is needed to verify work performed. Material origins remain under investigation. <a href="https://response.epa.gov/site/site_profile.aspx?site_id=17492" target="_blank" rel="noreferrer">November 6 EPA update ↗</a></p>
         <p><strong>November 11 — school follow-up sampling.</strong> Soil sampling and scoping surveys followed slightly elevated parking-area readings at Catholic Academy of Niagara Falls. Laboratory results remain pending in the reviewed reporting. <Link href="/sites/catholic-academy-niagara-falls-radiological-assessment">Read the separate school assessment →</Link></p>
         <p>Background soil sampling for radium-226, thorium-232, uranium-238 and decay products will inform cleanup levels. Laboratory activity in picocuries per gram identifies specific radionuclides; initial counts-per-minute screening does not. <a href="https://content.govdelivery.com/accounts/NYSDEC/bulletins/42f64bd" target="_blank" rel="noreferrer">Background-sampling explanation ↗</a></p>

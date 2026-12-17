@@ -1,3 +1,4 @@
+import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -52,7 +53,7 @@ export default function LeadResearchPage() {
     return site ? [{ id: facility.id, name: facility.name, location: facility.location, coordinates: site.coordinates, note: facility.now }] : [];
   });
   return <main>
-    <SiteHeader />
+    <SiteHeader /><AccountabilityLinks siteIds={[]} storyIds={["kensington-asbestos", "bailey-offsite-cleanup", "financial-buffalo-municipal-housing-authority"]} />
     <header className={`${styles.hero} ${styles.historyHero}`}>
       <p className="eyebrow">Western New York · An industrial and housing history</p>
       <h1>Lead: The Poison Western New York Inherited</h1>

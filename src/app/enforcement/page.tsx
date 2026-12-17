@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { SiteHeader } from "@/components/site-header";
+import { getEnforcementStoryId } from "@/data/accountability";
 import { enforcementActions } from "@/data/enforcement-actions";
 
 export const metadata: Metadata = {
   title: "Major Environmental Enforcement Actions",
   description:
-    "Ten major documented environmental penalties, settlements, and cost recoveries in Western New York.",
+    "Selected environmental penalties, settlements and cost recoveries in Western New York, with financial categories and outcome limits.",
   alternates: {
     canonical: "/enforcement",
   },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     url: "/enforcement",
     title: "Major Environmental Enforcement Actions | WNYAtlas",
     description:
-      "Ten major documented environmental penalties, settlements, and cost recoveries in Western New York.",
+      "Selected environmental penalties, settlements and cost recoveries in Western New York, with financial categories and outcome limits.",
   },
 };
 
@@ -29,10 +30,12 @@ export default function EnforcementPage() {
         <p className="eyebrow">Accountability in the public record</p>
         <h1>Major environmental enforcement actions</h1>
         <p className="dek">
-          Ten major financial enforcement actions documented in Western New
+          {enforcementActions.length} selected financial enforcement actions documented in Western New
           York—from criminal fines to cleanup-cost recoveries.
         </p>
       </section>
+
+      <section className="enforcement-method"><p><Link href="/accountability">Accountability: warnings, disclosure, public decisions and outcomes →</Link></p><p><Link href="/accountability?view=enforcement#records">Browse the enforcement view →</Link></p></section>
 
       <section className="enforcement-method" aria-label="How to read this ranking">
         <strong>Amounts are not interchangeable.</strong>
@@ -59,6 +62,7 @@ export default function EnforcementPage() {
                 <div><dt>Documented result</dt><dd>{action.result}</dd></div>
               </dl>
               <div className="enforcement-links">
+                <Link href={`/accountability/${getEnforcementStoryId(action)}`}>Read the accountability record →</Link>
                 <a href={action.source.url} target="_blank" rel="noreferrer">
                   {action.source.publisher}: {action.source.title} ↗
                 </a>

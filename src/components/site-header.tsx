@@ -5,6 +5,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useMemo, useState } from "react";
 
+import { accountabilityStories } from "@/data/accountability";
+import { matchesAccountability } from "@/lib/accountability-search";
+
 import { chemicalProfiles } from "@/data/chemicals";
 import { featuredSites } from "@/data/featured-sites";
 import { healthSearchCounties, healthSearchTopics } from "@/data/health-search-catalog";
@@ -28,7 +31,7 @@ const navigationItems = [
   { href: "/research/radiological-industry-fill", label: "Radiological", match: "/research/radiological-industry-fill" },
   { href: "/risks/airborne-exposure", label: "Airborne risks", match: "/risks/airborne-exposure" },
   { href: "/health", label: "Health", match: "/health" },
-  { href: "/enforcement", label: "Enforcement", match: "/enforcement" },
+  { href: "/accountability", label: "Accountability", match: "/accountability" },
   { href: "/#mission", label: "Mission", match: "" },
   { href: "/#about", label: "About", match: "" },
 ];
@@ -76,6 +79,10 @@ export function SiteHeader() {
         detail: `${site.municipality} · ${site.county} County`,
         image: site.image,
       }));
+    const accountabilityResults = accountabilityStories
+      .filter((story) => matchesAccountability(story, query))
+      .map((story) => ({ id: `accountability-${story.id}`, href: `/accountability/${story.id}`, name: story.title, detail: `Accountability · ${story.outcome}`, image: undefined }));
+    if (/^(accountability|cover[ -]?ups?|corruption|fines|penalties)$/i.test(query.trim())) accountabilityResults.unshift({ id: "accountability-index", href: "/accountability", name: "Accountability: warnings, decisions and consequences", detail: "Regional public record", image: undefined });
     const chemicalResults = chemicalProfiles
       .filter((chemical) =>
         [
@@ -98,7 +105,8 @@ export function SiteHeader() {
     const countyHealthResults = healthSearchCounties
       .filter((county) => `${county} county health`.toLowerCase().includes(normalizedQuery))
       .map((county) => ({ id: `health-county-${county}`, href: `/health/county/${county.toLowerCase()}`, name: `${county} County health profile`, detail: "Public Health Atlas · County profile", image: undefined }));
-    return [...healthResults, ...countyHealthResults, ...chemicalResults, ...placeResults].slice(0, MAX_RESULTS);
+    const prioritizeAccountability = /accountability|cover.?up|corrupt|withheld|withholding|obstruct|sentenc|penalt|fines?|false statement|kensington/i.test(query);
+    return [...healthResults, ...countyHealthResults, ...chemicalResults, ...(prioritizeAccountability ? [...accountabilityResults, ...placeResults] : [...placeResults, ...accountabilityResults])].slice(0, MAX_RESULTS);
   }, [query]);
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
@@ -117,6 +125,7 @@ export function SiteHeader() {
 
   function isCurrentSection(match: string) {
     if (match === "home") return pathname === "/";
+    if (match === "/accountability") return pathname.startsWith("/accountability") || pathname === "/enforcement";
     if (match === "places") return pathname === "/places" || pathname.startsWith("/sites/");
     return Boolean(match && (pathname === match || pathname.startsWith(`${match}/`)));
   }

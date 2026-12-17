@@ -1,3 +1,4 @@
+import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default function WasteInfrastructurePage() {
-  return <main><SiteHeader /><header className={styles.hero}>
+  return <main><SiteHeader /><AccountabilityLinks siteIds={[]} storyIds={["niacet-waste-destinations", "highland-false-statement", "tonawanda-coke-criminal"]} /><header className={styles.hero}>
     <p className="eyebrow">Erie and Niagara counties · December 14, 2026 review</p>
     <h1>Waste infrastructure and the unfinished record</h1>
     <p>Facility operations, preliminary findings and demonstrated contamination answer different questions. This register keeps the evidence and its limits together.</p>
