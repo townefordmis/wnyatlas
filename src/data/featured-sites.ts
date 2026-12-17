@@ -1412,7 +1412,7 @@ const featuredSiteRecords: AtlasSite[] = [
     name: "Niagara Mohawk–Cherry Farm",
     aliases: ["Cherry Farm", "Cherry Farms", "Niagara Mohawk Cherry Farm", "4100 River Road"],
     decSiteNumbers: ["915063"],
-    updateNote: "Added the 2026 shoreline design and Sump 4 replacement plan, dated monitoring and waste destinations, and corrected the marker to DEC’s site point.",
+    updateNote: "Checked Sump 4 completion records: confirmed the older 2019 line repair, distinguished the Sumps 1–3 completion report, and clarified the later pipe blockage. Completion of the 2026 Sump 4 work remains unverified.",
     municipality: "Town of Tonawanda",
     county: "Erie",
     category: "cleanup",
@@ -1421,6 +1421,8 @@ const featuredSiteRecords: AtlasSite[] = [
     evidenceStatus: "well-documented",
     coordinates: [-78.93745832256732, 42.99126430465206],
     sources: [
+      { title: "February 2020 review — September 2019 Sump 4 line replacement and reported return to operation, printed p. 20 / PDF p. 29", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2020-02-28.2019%20Periodic%20Review.pdf" },
+      { title: "May 2024 completion report — Sumps 1–3 line repair, not the 2026 Sump 4 project", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2024-05-16.Sump_Line_CCR.pdf" },
       { title: "April 2025 shoreline evaluation — inspection and recommended reinforcement", publisher: "CHA Consulting / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2025-04-10.Shoreline_Eval_Report.pdf" },
       { title: "March 2026 periodic review — 2025 monitoring, maintenance and waste, §§3.5–3.7 and 5.3", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Report.HW.915063.2026-03-25.PRR_and_IC-EC_Certification.pdf" },
       { title: "May 2026 work plan — Sump 4 conveyance line excavation and replacement", publisher: "GES / NYSDEC", url: "https://extapps.dec.ny.gov/data/DecDocs/915063/Work%20Plan.HW.915063.2026-05-05.Sump_Line_Replacement_WP.pdf" },
