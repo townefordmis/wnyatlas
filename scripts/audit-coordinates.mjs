@@ -2,6 +2,7 @@ import fs from "node:fs";
 
 const source = [
   "../src/data/featured-sites.ts",
+  "../src/data/gap-audit-sites.ts",
   "../src/data/research-candidate-additions.ts",
   "../src/data/paint-industry-sites.ts",
   "../src/data/pratt-letchworth-site.ts",

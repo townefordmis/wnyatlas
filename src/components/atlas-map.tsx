@@ -9,10 +9,10 @@ import type { Map as MapLibreMap, Marker } from "maplibre-gl";
 import { featuredSites } from "@/data/featured-sites";
 import { canalsideBoundaryUrl, canalsideOutfallUrl, canalsideOutfallCoordinates, canalsideBounds, canalsideSiteBounds, canalsideCodeToSite } from "@/data/canalside-geometry";
 import { getPublicSiteName } from "@/lib/site-name";
+import { matchesSiteSearch } from "@/lib/site-search";
 import {
   getPfasCompoundSummary,
   getPfasEvidenceLabel,
-  getPfasSearchText,
 } from "@/lib/pfas-evidence";
 import type { AtlasSite } from "@/types/site";
 
@@ -95,14 +95,8 @@ export function AtlasMap() {
   }, []);
 
   const filteredSites = useMemo(() => {
-    const normalizedQuery = query.trim().toLowerCase();
-
     return featuredSites.filter((site) => {
-      const matchesQuery =
-        !normalizedQuery ||
-        [site.name, site.municipality, site.county, site.category, categoryLabels[site.category], site.summary, getPfasSearchText(site)].some((value) =>
-          value.toLowerCase().includes(normalizedQuery),
-        );
+      const matchesQuery = matchesSiteSearch(site, query, [categoryLabels[site.category]]);
       const matchesCounty = county === "all" || site.county === county;
       const matchesCategory =
         category === "all" ||
@@ -403,7 +397,7 @@ export function AtlasMap() {
                 setQuery(event.target.value);
                 setVisibleSiteCount(SITE_LIST_PAGE_SIZE);
               }}
-              placeholder="Name, county, type, or keyword"
+              placeholder="Name, DEC number, county, or keyword"
             />
             <div>
               <label htmlFor="atlas-county">

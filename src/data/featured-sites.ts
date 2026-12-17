@@ -1,3 +1,4 @@
+import { gapAuditSites } from "@/data/gap-audit-sites";
 import { burningYearsSources } from "@/data/burning-years";
 import { decemberSources } from "@/data/december-2026-sources";
 import { buffaloAreaDRevised, niagaraElectrochemical1896, niagaraPlantCatalog, niagaraPlantCourt, neccoReview2024 } from "@/data/industrial-history-sources";
@@ -4542,6 +4543,7 @@ const featuredSiteRecords: AtlasSite[] = [
 
 export const featuredSites: AtlasSite[] = [
   ...featuredSiteRecords,
+  ...gapAuditSites,
   ...paintIndustrySites,
   prattLetchworthSite,
   ...dryCleaningSites,

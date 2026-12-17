@@ -40,6 +40,10 @@ export default function ResearchStatusPage() {
       featuredSites.filter((site) => site.county === county).length,
     ]),
   );
+  const coveredCounties = counties.filter((county) => countyCounts[county] > 0);
+  const uncoveredCounties = counties.filter((county) => countyCounts[county] === 0);
+  const histories = featuredSites.filter((site) => site.story).length;
+  const sourcedRecords = featuredSites.filter((site) => (site.sources?.length ?? 0) >= 2).length;
   const categoryCounts = Object.entries(categoryNames).map(([category, label]) => ({
     category,
     label,
@@ -57,7 +61,7 @@ export default function ResearchStatusPage() {
     <main className="research-status-page">
       <SiteHeader />
       <header className="research-status-hero">
-        <p className="eyebrow">Living research record · reviewed August 12, 2026</p>
+        <p className="eyebrow">Living research record · reviewed December 17, 2026</p>
         <h1>What is covered—and what still needs work</h1>
         <p>
           WNYAtlas publishes documented records in stages. A place appearing here does
@@ -83,12 +87,12 @@ export default function ResearchStatusPage() {
       <section className="research-status-section">
         <div>
           <p className="eyebrow">Geographic coverage</p>
-          <h2>Six counties currently have environmental place records.</h2>
+          <h2>{coveredCounties.length} of {counties.length} counties currently have environmental place records.</h2>
           <p>
-            Health reporting uses the eight-county Western New York region. The
-            environmental collection has not yet identified publishable place records
-            in Allegany or Wyoming counties. Those zeroes describe Atlas coverage—not
-            environmental conditions in those counties.
+            Health reporting and environmental place records use the same eight-county
+            Western New York region. {uncoveredCounties.length > 0
+              ? `The collection has no published place records in ${uncoveredCounties.join(" or ")} counties yet. Those gaps describe Atlas coverage, not environmental conditions.`
+              : "All eight counties now have published place records. Coverage remains uneven and is not a complete inventory of environmental conditions."}
           </p>
         </div>
         <div className="research-coverage-grid">
@@ -124,13 +128,13 @@ export default function ResearchStatusPage() {
       <section className="research-status-section">
         <div>
           <p className="eyebrow">Quality checks</p>
-          <h2>What was checked in this review</h2>
+          <h2>Current collection checks and dated audits</h2>
+          <p>Collection totals below follow the published records. The August 12 audit counts are retained as a historical snapshot, not a certification of later additions.</p>
         </div>
         <ul className="research-check-list">
-          <li><strong>175 coordinates:</strong> no duplicate or out-of-region coordinate problems found.</li>
-          <li><strong>120 DEC-linked places:</strong> no differences greater than 250 meters from official DEC coordinates.</li>
-          <li><strong>55 other places:</strong> require non-DEC or manual authority checks because no matching DEC site coordinate governs them.</li>
-          <li><strong>175 histories:</strong> every place has a story and at least two sources under the current depth audit.</li>
+          <li><strong>{histories} histories:</strong> published place records with a story.</li>
+          <li><strong>{sourcedRecords} source-supported records:</strong> published places with at least two linked sources.</li>
+          <li><strong>August 12, 2026 coordinate audit:</strong> checked 175 places; 120 were compared with DEC coordinates and 55 required other authorities. Later coordinate reviews are recorded with individual place histories.</li>
           <li><strong>School records:</strong> unavailable DEC document directories are withheld from public links; one American Brass collection was recovered under DEC record V00314.</li>
         </ul>
       </section>
@@ -141,7 +145,7 @@ export default function ResearchStatusPage() {
           <h2>Known gaps are kept visible.</h2>
         </div>
         <ol>
-          <li><strong>Allegany and Wyoming counties:</strong> screen official cleanup, landfill, industrial, radiological, and PFAS records before adding any place.</li>
+          <li><strong>Uneven county coverage:</strong> deepen Allegany and Wyoming research beyond their initial records, screening official cleanup, landfill, industrial, radiological and PFAS sources.</li>
           <li><strong>Airborne events:</strong> add only government-defined monitoring areas or documented event records; do not invent plume boundaries.</li>
           <li><strong>Source maintenance:</strong> recheck moved or unavailable government document collections and preserve the last review date.</li>
           <li><strong>Visual history:</strong> add aerial comparisons only where imagery dates, rights, alignment limits, and interpretation can be explained.</li>

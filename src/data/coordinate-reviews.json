@@ -143,5 +143,38 @@
     ],
     "reason": "Approximate public intersection of 99th Street and Black Creek Drive, not a private sample point or contamination boundary. DEC 932020 identifies Love Canal, whose file contains historical neighborhood records; moving this marker to Love Canal would conflate separate investigations.",
     "sourceUrl": "https://www.btpm.org/local/2026-11-30/niagara-falls-family-accuses-state-of-stalling-relocation-as-new-tests-begin-on-their-property"
+  },
+  "niacet-niagara-falls": {
+    "kind": "dec-site",
+    "siteCode": "C932172",
+    "reviewed": "2026-12-17",
+    "coordinates": [
+      -79.0079458241604,
+      43.090389566130646
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C932172",
+    "reason": "Official DEC C932172 representative site point, checked December 17, 2026. It is not a surveyed property or cleanup boundary, a sampling location or an off-site contamination extent."
+  },
+  "prestolite-arcade": {
+    "kind": "dec-site",
+    "siteCode": "961009",
+    "reviewed": "2026-12-17",
+    "coordinates": [
+      -78.4283404026656,
+      42.53317536680881
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=961009",
+    "reason": "Official DEC 961009 representative site point, checked December 17, 2026. It is not a surveyed property or cleanup boundary, a sampling location or an off-site contamination extent."
+  },
+  "837-bailey-jj-auto-parts": {
+    "kind": "dec-site",
+    "siteCode": "C915298",
+    "reviewed": "2026-12-17",
+    "coordinates": [
+      -78.81462112747009,
+      42.876539289970495
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915298",
+    "reason": "Official DEC C915298 representative site point, checked December 17, 2026. It is not a surveyed property or cleanup boundary, a sampling location or an off-site contamination extent."
   }
 }

@@ -9,7 +9,7 @@ import { chemicalProfiles } from "@/data/chemicals";
 import { featuredSites } from "@/data/featured-sites";
 import { healthSearchCounties, healthSearchTopics } from "@/data/health-search-catalog";
 import { getPublicSiteName } from "@/lib/site-name";
-import { getPfasSearchText } from "@/lib/pfas-evidence";
+import { matchesSiteSearch } from "@/lib/site-search";
 
 const MAX_RESULTS = 6;
 
@@ -68,11 +68,7 @@ export function SiteHeader() {
     if (!normalizedQuery) return [];
 
     const placeResults = featuredSites
-      .filter((site) =>
-        [site.name, site.municipality, site.county, site.summary, getPfasSearchText(site)].some((value) =>
-          value.toLowerCase().includes(normalizedQuery),
-        ),
-      )
+      .filter((site) => matchesSiteSearch(site, query))
       .map((site) => ({
         id: `place-${site.id}`,
         href: `/sites/${site.id}`,
@@ -176,7 +172,7 @@ export function SiteHeader() {
             onKeyDown={(event) => {
               if (event.key === "Escape") setIsFocused(false);
             }}
-            placeholder="Search the atlas"
+            placeholder="Place, DEC number, or topic"
             autoComplete="off"
           />
           <button type="submit" disabled={results.length === 0}>

@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "test:search": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/test-site-search.mjs",
     "audit:coordinates": "node scripts/audit-coordinates.mjs",
     "audit:coordinate-authorities": "node scripts/audit-coordinate-authorities.mjs",
     "audit:company-history": "node scripts/audit-company-history.mjs",

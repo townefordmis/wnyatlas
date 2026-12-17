@@ -59,6 +59,8 @@ export type PfasCompoundRecord = {
 export type AtlasSite = {
   id: string;
   name: string;
+  aliases?: string[];
+  decSiteNumbers?: string[];
   municipality: string;
   county:
     | "Erie"
