@@ -1,0 +1,2576 @@
+{
+  "checked": "2026-12-17",
+  "scope": "Ten representative map points, not surveyed removal or contamination boundaries. Leslie is a qualified historical street reference.",
+  "locations": [
+    {
+      "id": "niagara-highway-garage",
+      "name": "Niagara Highway Garage",
+      "address": "7105 Lockport Road",
+      "municipality": "Town of Niagara",
+      "coordinates": [
+        -78.98365143439673,
+        43.12098006960522
+      ],
+      "kind": "dec-site",
+      "siteCode": "932163",
+      "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=932163",
+      "reason": "Official DEC 932163 representative site point, matched to the 7105 Lockport Road municipal property and checked against Figure 2 in the 2023 feasibility study. The study distinguishes the rear highway yard, water-authority yard and adjoining parking. This marker locates the regulatory site; it does not draw an affected boundary or identify a particular waste deposit. EPA's conflicting point is not used.",
+      "corroboration": [
+        "https://gis.erie.gov/server/rest/services/OGIS/ENSSO/MapServer/8",
+        "https://extapps.dec.ny.gov/data/DecDocs/932163/Report.HW.932163.2023-10-26.Feasibility%20Study%20-%20Niagara%20Highway%20Garage.pdf#page=70"
+      ],
+      "addressMatch": null
+    },
+    {
+      "id": "hazsorb",
+      "name": "Hazsorb",
+      "address": "1731 College Avenue",
+      "municipality": "Niagara Falls",
+      "coordinates": [
+        -79.03926169455,
+        43.121253840216
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1731%20College%20Avenue%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match, corroborated inside Niagara parcel 130.18-2-15 at 1731 College Avenue. EPA's listed point is about 130 metres west of this address reference and outside that parcel. The marker locates the documented property, not the historical drum or pallet positions.",
+      "corroboration": [
+        "https://gis.erie.gov/server/rest/services/OGIS/ENSSO/MapServer/8"
+      ],
+      "addressMatch": {
+        "address": "1731 College Ave, Niagara Falls, New York, 14305",
+        "location": {
+          "x": -79.03926169455,
+          "y": 43.121253840216
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "1731 College Ave, Niagara Falls, New York, 14305",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -79.04026169455,
+          "ymin": 43.120253840216,
+          "xmax": -79.03826169455,
+          "ymax": 43.122253840216
+        }
+      }
+    },
+    {
+      "id": "lorrain-buffalo-pesticide",
+      "name": "Lorrain Buffalo Pesticide",
+      "address": "667 Norfolk Avenue",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.819258277686,
+        42.933224282662
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=667%20Norfolk%20Avenue%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Erie parcel 90.48-1-57 at 667 Norfolk. EPA's profile supplies the same address but no coordinate. This is an address reference, not a measured pesticide-release location.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0"
+      ],
+      "addressMatch": {
+        "address": "667 Norfolk Ave, Buffalo, New York, 14215",
+        "location": {
+          "x": -78.819258277686,
+          "y": 42.933224282662
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "667 Norfolk Ave, Buffalo, New York, 14215",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -78.820258277686,
+          "ymin": 42.932224282662,
+          "xmax": -78.818258277686,
+          "ymax": 42.934224282662
+        }
+      }
+    },
+    {
+      "id": "stollberg-aluminum",
+      "name": "Stollberg Aluminum",
+      "address": "4111 Witmer Road",
+      "municipality": "Town of Niagara",
+      "coordinates": [
+        -79.032378140386,
+        43.123609406465
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4111%20Witmer%20Road%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Niagara parcel 130.15-4-10.2 and EPA's nearby point for 4111 Witmer Road. The marker identifies the facility address; the exact railcar position and any affected footprint are unverified.",
+      "corroboration": [
+        "https://gis.erie.gov/server/rest/services/OGIS/ENSSO/MapServer/8"
+      ],
+      "addressMatch": {
+        "address": "4111 Witmer Rd, Niagara Falls, New York, 14305",
+        "location": {
+          "x": -79.032378140386,
+          "y": 43.123609406465
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "4111 Witmer Rd, Niagara Falls, New York, 14305",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -79.033378140386,
+          "ymin": 43.122609406465,
+          "xmax": -79.031378140386,
+          "ymax": 43.124609406465
+        }
+      }
+    },
+    {
+      "id": "buffalo-weaving-belting",
+      "name": "Buffalo Weaving & Belting",
+      "address": "260 Chandler Street",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.883102479802,
+        42.943622578375
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=260%20Chandler%20Street%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Erie parcel 77.84-4-6 at 260 Chandler. EPA's point is roughly 180 metres east. The marker identifies this address, separate from Universal Precision Machine at 215 Chandler; it is not a fire or excavation boundary.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0"
+      ],
+      "addressMatch": {
+        "address": "260 Chandler St, Buffalo, New York, 14207",
+        "location": {
+          "x": -78.883102479802,
+          "y": 42.943622578375
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "260 Chandler St, Buffalo, New York, 14207",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -78.884102479802,
+          "ymin": 42.942622578375,
+          "xmax": -78.882102479802,
+          "ymax": 42.944622578375
+        }
+      }
+    },
+    {
+      "id": "hopkins-avenue-abandoned-trailer",
+      "name": "Hopkins Avenue Abandoned Trailer",
+      "address": "666 Tifft Street",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.834504624286,
+        42.847407466195
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=666%20Tifft%20Street%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match inside Erie parcel 133.09-1-3. The 2004 investigation's Figure 2 identifies the 666 Tifft building and property, and DEC 915131's representative point is nearby. EPA's point outside Buffalo is rejected. The exact 1997 trailer position is not known; this is the documented property reference, separate from Tifft Nature Preserve.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0",
+        "https://extapps.dec.ny.gov/data/DecDocs/915131/Report.HW.915131.2004-04-01.SI-Rpt.pdf#page=23",
+        "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915131"
+      ],
+      "addressMatch": {
+        "address": "666 Tifft St, Buffalo, New York, 14220",
+        "location": {
+          "x": -78.834504624286,
+          "y": 42.847407466195
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "666 Tifft St, Buffalo, New York, 14220",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -78.835504624286,
+          "ymin": 42.846407466195,
+          "xmax": -78.833504624286,
+          "ymax": 42.848407466195
+        }
+      }
+    },
+    {
+      "id": "leslie-street-asbestos-dump",
+      "name": "Leslie Street Asbestos Dump",
+      "address": "50 Leslie Street (historical EPA address)",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.817798963241,
+        42.912451077914
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=50%20Leslie%20Street%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 StreetAddress match, not a rooftop or parcel match. EPA identifies 50 Leslie Street and supplies a point about 20 metres north on the same street. County parcels show 52 Leslie alongside this street segment but no separate current 50 Leslie parcel. This approximate historical street-address marker must not be interpreted as assigning asbestos to 52 Leslie or another current parcel. The 1698 Genesee alias remains a cross-reference, not a second marker.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0",
+        "https://cumulis.epa.gov/supercpad/CurSites/csitinfo.cfm?id=0206271"
+      ],
+      "addressMatch": {
+        "address": "50 Leslie St, Buffalo, New York, 14211",
+        "location": {
+          "x": -78.817798963241,
+          "y": 42.912451077914
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "50 Leslie St, Buffalo, New York, 14211",
+          "Addr_type": "StreetAddress"
+        },
+        "extent": {
+          "xmin": -78.818798963241,
+          "ymin": 42.911451077914,
+          "xmax": -78.816798963241,
+          "ymax": 42.913451077914
+        }
+      }
+    },
+    {
+      "id": "21st-street-asbestos",
+      "name": "21st Street Asbestos",
+      "address": "2101 North Avenue",
+      "municipality": "Niagara Falls",
+      "coordinates": [
+        -79.037035125791,
+        43.109365409757
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2101%20North%20Avenue%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Niagara parcel 144.41-4-1 and EPA's nearby point. The marker locates the worksite address, not the extent of asbestos in soil or the area covered by settlement terms.",
+      "corroboration": [
+        "https://gis.erie.gov/server/rest/services/OGIS/ENSSO/MapServer/8"
+      ],
+      "addressMatch": {
+        "address": "2101 North Ave, Niagara Falls, New York, 14305",
+        "location": {
+          "x": -79.037035125791,
+          "y": 43.109365409757
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "2101 North Ave, Niagara Falls, New York, 14305",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -79.038035125791,
+          "ymin": 43.108365409757,
+          "xmax": -79.036035125791,
+          "ymax": 43.110365409757
+        }
+      }
+    },
+    {
+      "id": "59-memorial-drive",
+      "name": "59 Memorial Drive",
+      "address": "59 Memorial Drive",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.834377554634,
+        42.886835226271
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=59%20Memorial%20Drive%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Erie parcel 112.13-1-1.2 and EPA's nearby point. This address marker is separate from the neighboring assessment property and does not map a plume or the precise drum position.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0"
+      ],
+      "addressMatch": {
+        "address": "59 Memorial Dr, Buffalo, New York, 14206",
+        "location": {
+          "x": -78.834377554634,
+          "y": 42.886835226271
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "59 Memorial Dr, Buffalo, New York, 14206",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -78.835377554634,
+          "ymin": 42.885835226271,
+          "xmax": -78.833377554634,
+          "ymax": 42.887835226271
+        }
+      }
+    },
+    {
+      "id": "379-genesee-street",
+      "name": "379 Genesee Street",
+      "address": "379 Genesee Street",
+      "municipality": "Buffalo",
+      "coordinates": [
+        -78.8609706512,
+        42.892765003672
+      ],
+      "kind": "address",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=379%20Genesee%20Street%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
+      "reason": "Score-100 PointAddress match corroborated by Erie parcel 111.40-4-8.1. EPA's published coordinate is about 490 metres southwest and is not used. This marker identifies the documented street address, not a measured release or the original source of the shipped waste.",
+      "corroboration": [
+        "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0"
+      ],
+      "addressMatch": {
+        "address": "379 Genesee St, Buffalo, New York, 14204",
+        "location": {
+          "x": -78.8609706512,
+          "y": 42.892765003672
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "379 Genesee St, Buffalo, New York, 14204",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -78.8619706512,
+          "ymin": 42.891765003672,
+          "xmax": -78.8599706512,
+          "ymax": 42.893765003672
+        }
+      }
+    }
+  ],
+  "countyChecks": [
+    {
+      "queryUrl": "https://gis.erie.gov/server/rest/services/OGIS/ENSSO/MapServer/8/query?f=json&where=%28PRCLNUMB%3D%277105%27+AND+UPPER%28PRCLSTREET%29+LIKE+%27%25LOCKPORT%25%27%29+OR+%28PRCLNUMB%3D%271731%27+AND+UPPER%28PRCLSTREET%29+LIKE+%27%25COLLEGE%25%27%29+OR+%28PRCLNUMB%3D%274111%27+AND+UPPER%28PRCLSTREET%29+LIKE+%27%25WITMER%25%27%29+OR+%28PRCLNUMB%3D%272101%27+AND+UPPER%28PRCLSTREET%29+LIKE+%27%25NORTH%25%27%29&outFields=%2A&returnGeometry=true&outSR=4326",
+      "features": [
+        {
+          "attributes": {
+            "PIN": "130.18-2-15",
+            "PRCLSTREET": "College Ave",
+            "PRCLNUMB": "1731",
+            "PRCLMUNI": "Niagara Falls",
+            "SBL": "1300180002015000"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -79.03986065290431,
+                  43.12167469807923
+                ],
+                [
+                  -79.03986779444486,
+                  43.12118083544619
+                ],
+                [
+                  -79.03940772237331,
+                  43.1211768204172
+                ],
+                [
+                  -79.03940415377964,
+                  43.12139630581689
+                ],
+                [
+                  -79.03903880159616,
+                  43.12139311624782
+                ],
+                [
+                  -79.03905759998852,
+                  43.12011017106015
+                ],
+                [
+                  -79.0392213704544,
+                  43.12004568493645
+                ],
+                [
+                  -79.0394581421521,
+                  43.12004792138035
+                ],
+                [
+                  -79.03944771579764,
+                  43.12049029118054
+                ],
+                [
+                  -79.03969045454437,
+                  43.12049184210893
+                ],
+                [
+                  -79.03970089208553,
+                  43.12005020482904
+                ],
+                [
+                  -79.03994325254963,
+                  43.12005249480445
+                ],
+                [
+                  -79.04009635977347,
+                  43.12016467315455
+                ],
+                [
+                  -79.0400832504966,
+                  43.12101488589223
+                ],
+                [
+                  -79.04007438217867,
+                  43.12144607134698
+                ],
+                [
+                  -79.040069642728,
+                  43.12167652003386
+                ],
+                [
+                  -79.03986065290431,
+                  43.12167469807923
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "PIN": "131.19-1-17",
+            "PRCLSTREET": "Lockport Rd",
+            "PRCLNUMB": "7105",
+            "PRCLMUNI": "Niagara",
+            "SBL": "1310190001017000"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.98539383225236,
+                  43.12070135795877
+                ],
+                [
+                  -78.98539388187558,
+                  43.12070135709849
+                ],
+                [
+                  -78.98540901425217,
+                  43.12122877145637
+                ],
+                [
+                  -78.98540731578761,
+                  43.12156712794644
+                ],
+                [
+                  -78.98344349376637,
+                  43.12188825820058
+                ],
+                [
+                  -78.98348366605086,
+                  43.1210043472288
+                ],
+                [
+                  -78.98527303022608,
+                  43.1207035376877
+                ],
+                [
+                  -78.98539383225236,
+                  43.12070135795877
+                ]
+              ],
+              [
+                [
+                  -78.98542369588172,
+                  43.12174207683432
+                ],
+                [
+                  -78.98542374359705,
+                  43.12174207049319
+                ],
+                [
+                  -78.98542565067525,
+                  43.121808501391
+                ],
+                [
+                  -78.98343754892156,
+                  43.12212039901468
+                ],
+                [
+                  -78.98343835022716,
+                  43.12206517788313
+                ],
+                [
+                  -78.98542369588172,
+                  43.12174207683432
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "PIN": "131.19-1-17./CT1",
+            "PRCLSTREET": "Lockport Rd",
+            "PRCLNUMB": "7105",
+            "PRCLMUNI": "Niagara",
+            "SBL": "1310190001017000 CT1"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.98513045946056,
+                  43.121019040175256
+                ],
+                [
+                  -78.9851295901611,
+                  43.12101898753787
+                ],
+                [
+                  -78.98512874654602,
+                  43.1210188251228
+                ],
+                [
+                  -78.98512795424813,
+                  43.121018557864836
+                ],
+                [
+                  -78.98512723734106,
+                  43.12101819388452
+                ],
+                [
+                  -78.98512661760762,
+                  43.121017744241236
+                ],
+                [
+                  -78.98512611387814,
+                  43.1210172225971
+                ],
+                [
+                  -78.98512574145813,
+                  43.12101664480206
+                ],
+                [
+                  -78.98512551166345,
+                  43.12101602841213
+                ],
+                [
+                  -78.98512543147626,
+                  43.121015392156
+                ],
+                [
+                  -78.98512550333298,
+                  43.12101475536596
+                ],
+                [
+                  -78.98512572505028,
+                  43.121014137390574
+                ],
+                [
+                  -78.98512608989142,
+                  43.12101355700675
+                ],
+                [
+                  -78.98512658677086,
+                  43.12101303184909
+                ],
+                [
+                  -78.9851272005912,
+                  43.121012577874254
+                ],
+                [
+                  -78.98512791270174,
+                  43.12101220887604
+                ],
+                [
+                  -78.98512870146546,
+                  43.12101193606634
+                ],
+                [
+                  -78.98512954291608,
+                  43.12101176773424
+                ],
+                [
+                  -78.98513041148664,
+                  43.1210117089945
+                ],
+                [
+                  -78.98513128078602,
+                  43.12101176163184
+                ],
+                [
+                  -78.985132124401,
+                  43.12101192404691
+                ],
+                [
+                  -78.98513291669882,
+                  43.121012191304814
+                ],
+                [
+                  -78.98513363360587,
+                  43.12101255528511
+                ],
+                [
+                  -78.98513425333927,
+                  43.12101300492841
+                ],
+                [
+                  -78.98513475706879,
+                  43.121013526572476
+                ],
+                [
+                  -78.98513512948885,
+                  43.12101410436746
+                ],
+                [
+                  -78.98513535928365,
+                  43.1210147207574
+                ],
+                [
+                  -78.98513543947094,
+                  43.12101535701354
+                ],
+                [
+                  -78.98513536761432,
+                  43.12101599380357
+                ],
+                [
+                  -78.9851351458971,
+                  43.12101661177897
+                ],
+                [
+                  -78.98513478105602,
+                  43.1210171921628
+                ],
+                [
+                  -78.98513428417662,
+                  43.121017717320534
+                ],
+                [
+                  -78.98513367035633,
+                  43.12101817129537
+                ],
+                [
+                  -78.98513295824573,
+                  43.121018540293605
+                ],
+                [
+                  -78.98513216948194,
+                  43.12101881310337
+                ],
+                [
+                  -78.98513132803123,
+                  43.12101898143547
+                ],
+                [
+                  -78.98513045946056,
+                  43.121019040175256
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "PIN": "144.41-4-1",
+            "PRCLSTREET": "North Ave",
+            "PRCLNUMB": "2101",
+            "PRCLMUNI": "Niagara Falls",
+            "SBL": "1440410004001000"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -79.03701911510694,
+                  43.10943936871741
+                ],
+                [
+                  -79.03694767616983,
+                  43.10915214022122
+                ],
+                [
+                  -79.03705765325495,
+                  43.10915336417973
+                ],
+                [
+                  -79.03712630538807,
+                  43.109441454228254
+                ],
+                [
+                  -79.03701911510694,
+                  43.10943936871741
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "PIN": "24.00-1-22.12",
+            "PRCLSTREET": "North Beebe Rd",
+            "PRCLNUMB": "2101",
+            "PRCLMUNI": "Burt",
+            "SBL": "0240000001022012"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.76020579872089,
+                  43.31763874055077
+                ],
+                [
+                  -78.76018642376037,
+                  43.317067185634315
+                ],
+                [
+                  -78.76131335926536,
+                  43.3170477244419
+                ],
+                [
+                  -78.76133350102538,
+                  43.317641490787004
+                ],
+                [
+                  -78.76020579872089,
+                  43.31763874055077
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "PIN": "130.15-4-10.2",
+            "PRCLSTREET": "Witmer Rd",
+            "PRCLNUMB": "4111",
+            "PRCLMUNI": "Niagara",
+            "SBL": "1300150004010002"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -79.03149197329384,
+                  43.12437409230094
+                ],
+                [
+                  -79.03152486813656,
+                  43.12274435572584
+                ],
+                [
+                  -79.03434929284431,
+                  43.12279084397807
+                ],
+                [
+                  -79.03436092135274,
+                  43.122951711806934
+                ],
+                [
+                  -79.03263148228237,
+                  43.1243746391721
+                ],
+                [
+                  -79.03149197329384,
+                  43.12437409230094
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queryUrl": "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0/query?where=%28ADDNUM%3D667+AND+UPPER%28ADDNAME%29+LIKE+%27%25NORFOLK%25%27%29+OR+%28ADDNUM%3D260+AND+UPPER%28ADDNAME%29+LIKE+%27%25CHANDLER%25%27%29+OR+%28ADDNUM%3D666+AND+UPPER%28ADDNAME%29+LIKE+%27%25TIFFT%25%27%29+OR+%28ADDNUM%3D50+AND+UPPER%28ADDNAME%29+LIKE+%27%25LESLIE%25%27%29+OR+%28ADDNUM%3D59+AND+UPPER%28ADDNAME%29+LIKE+%27%25MEMORIAL%25%27%29+OR+%28ADDNUM%3D379+AND+UPPER%28ADDNAME%29+LIKE+%27%25GENESEE%25%27%29&outFields=FID%2CPIN%2CSBL%2CADDRESS%2CADDNUM%2CADDNAME%2CCITYTOWN&returnGeometry=true&outSR=4326&f=json",
+      "features": [
+        {
+          "attributes": {
+            "FID": 232723,
+            "PIN": "1402001330900001003000",
+            "SBL": "133.09-1-3",
+            "ADDRESS": "666 TIFFT"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8343488634998,
+                  42.8478085948623
+                ],
+                [
+                  -78.8342672860994,
+                  42.8478077456133
+                ],
+                [
+                  -78.8342381512371,
+                  42.8478074664738
+                ],
+                [
+                  -78.8341246427547,
+                  42.8478061730595
+                ],
+                [
+                  -78.8340127657967,
+                  42.8478050470042
+                ],
+                [
+                  -78.8338990241762,
+                  42.847803581933
+                ],
+                [
+                  -78.8337914591087,
+                  42.8478022733815
+                ],
+                [
+                  -78.8336807468649,
+                  42.8478011444539
+                ],
+                [
+                  -78.8336446199597,
+                  42.8478005374639
+                ],
+                [
+                  -78.833570851874,
+                  42.8478000136333
+                ],
+                [
+                  -78.8334530315253,
+                  42.8477989000202
+                ],
+                [
+                  -78.8333416238555,
+                  42.8477979442275
+                ],
+                [
+                  -78.833243263502,
+                  42.847797129993
+                ],
+                [
+                  -78.8332496109982,
+                  42.8474645878685
+                ],
+                [
+                  -78.833255859655,
+                  42.8471366767167
+                ],
+                [
+                  -78.8333564296665,
+                  42.8471374852156
+                ],
+                [
+                  -78.8334690053642,
+                  42.8471389533736
+                ],
+                [
+                  -78.8335789004052,
+                  42.8471400842924
+                ],
+                [
+                  -78.8336323901483,
+                  42.8471404814054
+                ],
+                [
+                  -78.8336884443335,
+                  42.8471412167737
+                ],
+                [
+                  -78.8338033511735,
+                  42.8471425066619
+                ],
+                [
+                  -78.8339100997705,
+                  42.8471439880331
+                ],
+                [
+                  -78.8340240724661,
+                  42.8471451096008
+                ],
+                [
+                  -78.8341374635158,
+                  42.8471464042728
+                ],
+                [
+                  -78.8342506228132,
+                  42.8471478703839
+                ],
+                [
+                  -78.8343570227551,
+                  42.8471493521024
+                ],
+                [
+                  -78.8345508239115,
+                  42.8471516691539
+                ],
+                [
+                  -78.8348202581146,
+                  42.8471545057561
+                ],
+                [
+                  -78.8348191775073,
+                  42.8472325381562
+                ],
+                [
+                  -78.8348180057171,
+                  42.8473167445242
+                ],
+                [
+                  -78.8348169292828,
+                  42.8473958067746
+                ],
+                [
+                  -78.8348156442095,
+                  42.8474810414501
+                ],
+                [
+                  -78.8348145782034,
+                  42.8475626756287
+                ],
+                [
+                  -78.8348132910394,
+                  42.8476473962757
+                ],
+                [
+                  -78.8348122244988,
+                  42.8477292014965
+                ],
+                [
+                  -78.8348109411747,
+                  42.8478142669202
+                ],
+                [
+                  -78.8343488634998,
+                  42.8478085948623
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 248824,
+            "PIN": "1402001121300001001200",
+            "SBL": "112.13-1-1.2",
+            "ADDRESS": "59 MEMORIAL"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8317413343337,
+                  42.8887520125404
+                ],
+                [
+                  -78.8317536761792,
+                  42.8887471839759
+                ],
+                [
+                  -78.8316479419279,
+                  42.8886102194873
+                ],
+                [
+                  -78.8315770685765,
+                  42.8885297717858
+                ],
+                [
+                  -78.8315281986848,
+                  42.8884691694521
+                ],
+                [
+                  -78.8314438205898,
+                  42.8883650840984
+                ],
+                [
+                  -78.8321925674853,
+                  42.8877278993562
+                ],
+                [
+                  -78.8323739705288,
+                  42.8875735020588
+                ],
+                [
+                  -78.8323994206788,
+                  42.8875518386572
+                ],
+                [
+                  -78.8326353258087,
+                  42.887352047474
+                ],
+                [
+                  -78.8330499629845,
+                  42.8870009510001
+                ],
+                [
+                  -78.833567610872,
+                  42.886777905111
+                ],
+                [
+                  -78.8338007736815,
+                  42.8866792989072
+                ],
+                [
+                  -78.8337807562893,
+                  42.88666013555
+                ],
+                [
+                  -78.8337037264327,
+                  42.8865858763313
+                ],
+                [
+                  -78.833683710325,
+                  42.886566712954
+                ],
+                [
+                  -78.8340822268872,
+                  42.8863549006781
+                ],
+                [
+                  -78.83649001259,
+                  42.8850736722059
+                ],
+                [
+                  -78.8367933162225,
+                  42.8850778011287
+                ],
+                [
+                  -78.8369562595285,
+                  42.8852883759741
+                ],
+                [
+                  -78.837241825368,
+                  42.8856571385944
+                ],
+                [
+                  -78.837217147986,
+                  42.8856678258503
+                ],
+                [
+                  -78.8359690051307,
+                  42.8867767308656
+                ],
+                [
+                  -78.8354538420001,
+                  42.8872347275934
+                ],
+                [
+                  -78.8341131178041,
+                  42.8878159579856
+                ],
+                [
+                  -78.8340696988176,
+                  42.8878345751591
+                ],
+                [
+                  -78.8317888244744,
+                  42.8888170765748
+                ],
+                [
+                  -78.8317413343337,
+                  42.8887520125404
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 252537,
+            "PIN": "1402001114000004008100",
+            "SBL": "111.40-4-8.1",
+            "ADDRESS": "379 GENESEE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8607949452553,
+                  42.8928225336216
+                ],
+                [
+                  -78.8607067204417,
+                  42.8927051028674
+                ],
+                [
+                  -78.8606619027908,
+                  42.8926455321614
+                ],
+                [
+                  -78.8609396494456,
+                  42.8925333872983
+                ],
+                [
+                  -78.8609203005396,
+                  42.8925094244073
+                ],
+                [
+                  -78.8611205097688,
+                  42.8924269637329
+                ],
+                [
+                  -78.8611454073624,
+                  42.8924656605542
+                ],
+                [
+                  -78.8611680705157,
+                  42.8925002469797
+                ],
+                [
+                  -78.8611767622442,
+                  42.8925139452614
+                ],
+                [
+                  -78.8612548556749,
+                  42.8926344871114
+                ],
+                [
+                  -78.8612271510615,
+                  42.8926455298621
+                ],
+                [
+                  -78.8611183122242,
+                  42.8926896968947
+                ],
+                [
+                  -78.8610386902293,
+                  42.8927217885044
+                ],
+                [
+                  -78.8609586020026,
+                  42.8927542241736
+                ],
+                [
+                  -78.8612301936349,
+                  42.8931140418035
+                ],
+                [
+                  -78.8610645451448,
+                  42.8931806415459
+                ],
+                [
+                  -78.8607949452553,
+                  42.8928225336216
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 293313,
+            "PIN": "1402000904800001057000",
+            "SBL": "90.48-1-57",
+            "ADDRESS": "667 NORFOLK"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8189849501256,
+                  42.9332056736289
+                ],
+                [
+                  -78.8189849842114,
+                  42.9331844086736
+                ],
+                [
+                  -78.8189850639864,
+                  42.9331748059131
+                ],
+                [
+                  -78.8192168195377,
+                  42.9331750127645
+                ],
+                [
+                  -78.8193915101081,
+                  42.9331743078879
+                ],
+                [
+                  -78.8193913628741,
+                  42.9332576528214
+                ],
+                [
+                  -78.8192075694362,
+                  42.9332583764545
+                ],
+                [
+                  -78.8189859687429,
+                  42.9332588337445
+                ],
+                [
+                  -78.8189849501256,
+                  42.9332056736289
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 303325,
+            "PIN": "1402000778400004006000",
+            "SBL": "77.84-4-6",
+            "ADDRESS": "260 CHANDLER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8808513458891,
+                  42.9435074112519
+                ],
+                [
+                  -78.8808556060291,
+                  42.9434470345752
+                ],
+                [
+                  -78.8809573761209,
+                  42.9434460831589
+                ],
+                [
+                  -78.8819383187884,
+                  42.9434387195987
+                ],
+                [
+                  -78.883432206894,
+                  42.9434289715066
+                ],
+                [
+                  -78.8835825299654,
+                  42.9434278904603
+                ],
+                [
+                  -78.8847740195322,
+                  42.9434196053815
+                ],
+                [
+                  -78.8848281734903,
+                  42.9434194627647
+                ],
+                [
+                  -78.8848299606642,
+                  42.94383241019
+                ],
+                [
+                  -78.8847601692359,
+                  42.9438329369666
+                ],
+                [
+                  -78.883708604594,
+                  42.9438398249821
+                ],
+                [
+                  -78.883439470065,
+                  42.9438415616196
+                ],
+                [
+                  -78.8825025163705,
+                  42.9438477941469
+                ],
+                [
+                  -78.8815491001707,
+                  42.9438530329496
+                ],
+                [
+                  -78.8809654355293,
+                  42.9438579854018
+                ],
+                [
+                  -78.8808505930165,
+                  42.943858970802
+                ],
+                [
+                  -78.8808513458891,
+                  42.9435074112519
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queryUrl": "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0/query?geometry=-78.8182%2C42.9121%2C-78.8172%2C42.91295&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=FID%2CPIN%2CSBL%2CADDRESS%2CADDNUM%2CADDNAME%2CCITYTOWN&outSR=4326&returnGeometry=true&f=json",
+      "features": [
+        {
+          "attributes": {
+            "FID": 272486,
+            "PIN": "1402001014000002052000",
+            "SBL": "101.40-2-52",
+            "ADDRESS": "47 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172243132858,
+                  42.9123801572095
+                ],
+                [
+                  -78.8172243708915,
+                  42.9123338543501
+                ],
+                [
+                  -78.8176269538294,
+                  42.9123357723089
+                ],
+                [
+                  -78.817627032865,
+                  42.9124177451487
+                ],
+                [
+                  -78.8172243422008,
+                  42.9124185721769
+                ],
+                [
+                  -78.8172243132858,
+                  42.9123801572095
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272586,
+            "PIN": "1402001014000002053000",
+            "SBL": "101.40-2-53",
+            "ADDRESS": "51 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172243117624,
+                  42.9124717355457
+                ],
+                [
+                  -78.8172243422008,
+                  42.9124185721769
+                ],
+                [
+                  -78.817627032865,
+                  42.9124177451487
+                ],
+                [
+                  -78.8176271106799,
+                  42.9124997188901
+                ],
+                [
+                  -78.8172243057253,
+                  42.9125012312185
+                ],
+                [
+                  -78.8172243117624,
+                  42.9124717355457
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272706,
+            "PIN": "1402001014000002029000",
+            "SBL": "101.40-2-29",
+            "ADDRESS": "40 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168231116304,
+                  42.9125586460163
+                ],
+                [
+                  -78.8172242922199,
+                  42.9125591963176
+                ],
+                [
+                  -78.8172242704783,
+                  42.9125838911567
+                ],
+                [
+                  -78.8172242362907,
+                  42.9126367106482
+                ],
+                [
+                  -78.8168231792477,
+                  42.9126378759113
+                ],
+                [
+                  -78.8168231116304,
+                  42.9125586460163
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272669,
+            "PIN": "1402001014000002054000",
+            "SBL": "101.40-2-54",
+            "ADDRESS": "53 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172242704783,
+                  42.9125838911567
+                ],
+                [
+                  -78.8172242922199,
+                  42.9125591963176
+                ],
+                [
+                  -78.8172242559051,
+                  42.9125495928605
+                ],
+                [
+                  -78.8172243057253,
+                  42.9125012312185
+                ],
+                [
+                  -78.8176271106799,
+                  42.9124997188901
+                ],
+                [
+                  -78.8176270812425,
+                  42.9125840937327
+                ],
+                [
+                  -78.8172242704783,
+                  42.9125838911567
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272738,
+            "PIN": "1402001014000002055000",
+            "SBL": "101.40-2-55",
+            "ADDRESS": "55 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172242185157,
+                  42.912662778312
+                ],
+                [
+                  -78.8172242362907,
+                  42.9126367106482
+                ],
+                [
+                  -78.8172242704783,
+                  42.9125838911567
+                ],
+                [
+                  -78.8176270812425,
+                  42.9125840937327
+                ],
+                [
+                  -78.8176271233223,
+                  42.9126255946206
+                ],
+                [
+                  -78.8176271563824,
+                  42.9126650376272
+                ],
+                [
+                  -78.8172242185157,
+                  42.912662778312
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273144,
+            "PIN": "1402001014000002034000",
+            "SBL": "101.40-2-34",
+            "ADDRESS": "24 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168228382533,
+                  42.9122094842022
+                ],
+                [
+                  -78.8168228716628,
+                  42.9121271681459
+                ],
+                [
+                  -78.8172246216811,
+                  42.9121232603034
+                ],
+                [
+                  -78.8172244529919,
+                  42.9121712792081
+                ],
+                [
+                  -78.8172244801554,
+                  42.9121781388183
+                ],
+                [
+                  -78.8172244170557,
+                  42.912192544245
+                ],
+                [
+                  -78.8172243590714,
+                  42.9122079786112
+                ],
+                [
+                  -78.817224391495,
+                  42.912216553127
+                ],
+                [
+                  -78.8168228619783,
+                  42.9122177157526
+                ],
+                [
+                  -78.8168228382533,
+                  42.9122094842022
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273039,
+            "PIN": "1402001014000002050000",
+            "SBL": "101.40-2-50",
+            "ADDRESS": "39 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172244529919,
+                  42.9121712792081
+                ],
+                [
+                  -78.8172246216811,
+                  42.9121232603034
+                ],
+                [
+                  -78.817224852699,
+                  42.9120920483522
+                ],
+                [
+                  -78.8172249440254,
+                  42.9120546629871
+                ],
+                [
+                  -78.8176268154497,
+                  42.9120538385344
+                ],
+                [
+                  -78.8176268485077,
+                  42.912093281545
+                ],
+                [
+                  -78.8176269144786,
+                  42.9121714824991
+                ],
+                [
+                  -78.8176269300687,
+                  42.9121755982666
+                ],
+                [
+                  -78.8172244801554,
+                  42.9121781388183
+                ],
+                [
+                  -78.8172244529919,
+                  42.9121712792081
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273780,
+            "PIN": "1402001014800001003000",
+            "SBL": "101.48-1-3",
+            "ADDRESS": "1698 GENESEE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.818344544758,
+                  42.9124090673106
+                ],
+                [
+                  -78.8183087332159,
+                  42.9124094838036
+                ],
+                [
+                  -78.8178179873357,
+                  42.9124152953875
+                ],
+                [
+                  -78.8178184629971,
+                  42.9123563003907
+                ],
+                [
+                  -78.8178133445473,
+                  42.9111026987785
+                ],
+                [
+                  -78.8184786508318,
+                  42.9108368868024
+                ],
+                [
+                  -78.8184381024742,
+                  42.9124088743132
+                ],
+                [
+                  -78.8184075400218,
+                  42.9124092800572
+                ],
+                [
+                  -78.8184027575459,
+                  42.9124092898773
+                ],
+                [
+                  -78.8183990458704,
+                  42.9129656208317
+                ],
+                [
+                  -78.8183429354726,
+                  42.9129657360305
+                ],
+                [
+                  -78.818344544758,
+                  42.9124090673106
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273394,
+            "PIN": "1402001014000002051100",
+            "SBL": "101.40-2-51.1",
+            "ADDRESS": "41 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172243933215,
+                  42.9122542821842
+                ],
+                [
+                  -78.8172243982858,
+                  42.9122487935414
+                ],
+                [
+                  -78.817224391495,
+                  42.912216553127
+                ],
+                [
+                  -78.8172243590714,
+                  42.9122079786112
+                ],
+                [
+                  -78.8172244170557,
+                  42.912192544245
+                ],
+                [
+                  -78.8172244801554,
+                  42.9121781388183
+                ],
+                [
+                  -78.8176269300687,
+                  42.9121755982666
+                ],
+                [
+                  -78.8176269793709,
+                  42.9122503685208
+                ],
+                [
+                  -78.8176269769663,
+                  42.9122562001417
+                ],
+                [
+                  -78.8172243933215,
+                  42.9122542821842
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273786,
+            "PIN": "1402001014000001006000",
+            "SBL": "101.40-1-6",
+            "ADDRESS": "52 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.817815814402,
+                  42.9128865624295
+                ],
+                [
+                  -78.8178158513062,
+                  42.9128039024924
+                ],
+                [
+                  -78.8178156641695,
+                  42.9126938043529
+                ],
+                [
+                  -78.8178179873357,
+                  42.9124152953875
+                ],
+                [
+                  -78.8183087332159,
+                  42.9124094838036
+                ],
+                [
+                  -78.818344544758,
+                  42.9124090673106
+                ],
+                [
+                  -78.8183429354726,
+                  42.9129657360305
+                ],
+                [
+                  -78.8183285866912,
+                  42.9129657654852
+                ],
+                [
+                  -78.8183038560639,
+                  42.9129661592304
+                ],
+                [
+                  -78.8182714267921,
+                  42.9129662266867
+                ],
+                [
+                  -78.8178158950675,
+                  42.9129692212243
+                ],
+                [
+                  -78.817815814402,
+                  42.9128865624295
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272552,
+            "PIN": "1402001014000002032000",
+            "SBL": "101.40-2-32",
+            "ADDRESS": "34 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168230141683,
+                  42.9124711854828
+                ],
+                [
+                  -78.8168229090053,
+                  42.9123820091472
+                ],
+                [
+                  -78.8168228427929,
+                  42.9123336477405
+                ],
+                [
+                  -78.8168228297974,
+                  42.9123000327054
+                ],
+                [
+                  -78.8172243549497,
+                  42.9122988700886
+                ],
+                [
+                  -78.8172243708915,
+                  42.9123338543501
+                ],
+                [
+                  -78.8172243132858,
+                  42.9123801572095
+                ],
+                [
+                  -78.8172243422008,
+                  42.9124185721769
+                ],
+                [
+                  -78.8172243117624,
+                  42.9124717355457
+                ],
+                [
+                  -78.8168230141683,
+                  42.9124711854828
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273617,
+            "PIN": "1402001014000002058000",
+            "SBL": "101.40-2-58",
+            "ADDRESS": "65 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.817224375066,
+                  42.9128884627693
+                ],
+                [
+                  -78.8172241562538,
+                  42.91286136664
+                ],
+                [
+                  -78.8172241558743,
+                  42.9128304981489
+                ],
+                [
+                  -78.817627319812,
+                  42.9128310429852
+                ],
+                [
+                  -78.8176275178013,
+                  42.9129137024412
+                ],
+                [
+                  -78.8172244761577,
+                  42.9129148722722
+                ],
+                [
+                  -78.817224375066,
+                  42.9128884627693
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273783,
+            "PIN": "1402001014000002025000",
+            "SBL": "101.40-2-25",
+            "ADDRESS": "52 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168236218788,
+                  42.9129702275745
+                ],
+                [
+                  -78.8168235348409,
+                  42.9128858538753
+                ],
+                [
+                  -78.817224375066,
+                  42.9128884627693
+                ],
+                [
+                  -78.8172244761577,
+                  42.9129148722722
+                ],
+                [
+                  -78.8172246849711,
+                  42.9129700921467
+                ],
+                [
+                  -78.8168236218788,
+                  42.9129702275745
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273895,
+            "PIN": "1402001014000002051200",
+            "SBL": "101.40-2-51.2",
+            "ADDRESS": "45 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172243708915,
+                  42.9123338543501
+                ],
+                [
+                  -78.8172243549497,
+                  42.9122988700886
+                ],
+                [
+                  -78.8172243933215,
+                  42.9122542821842
+                ],
+                [
+                  -78.8176269769663,
+                  42.9122562001417
+                ],
+                [
+                  -78.8176269538294,
+                  42.9123357723089
+                ],
+                [
+                  -78.8172243708915,
+                  42.9123338543501
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273858,
+            "PIN": "1402001014000002059000",
+            "SBL": "101.40-2-59",
+            "ADDRESS": "67 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172247666809,
+                  42.9129916999236
+                ],
+                [
+                  -78.8172246849711,
+                  42.9129700921467
+                ],
+                [
+                  -78.8172244761577,
+                  42.9129148722722
+                ],
+                [
+                  -78.8176275178013,
+                  42.9129137024412
+                ],
+                [
+                  -78.8176275903456,
+                  42.9129939603699
+                ],
+                [
+                  -78.8172247666809,
+                  42.9129916999236
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272645,
+            "PIN": "1402001014000002030000",
+            "SBL": "101.40-2-30",
+            "ADDRESS": "39 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168231116304,
+                  42.9125586460163
+                ],
+                [
+                  -78.8168230753779,
+                  42.9125490425589
+                ],
+                [
+                  -78.8172242559051,
+                  42.9125495928605
+                ],
+                [
+                  -78.8172242922199,
+                  42.9125591963176
+                ],
+                [
+                  -78.8168231116304,
+                  42.9125586460163
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273678,
+            "PIN": "1402001014000002033000",
+            "SBL": "101.40-2-33",
+            "ADDRESS": "28 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168228619783,
+                  42.9122177157526
+                ],
+                [
+                  -78.817224391495,
+                  42.912216553127
+                ],
+                [
+                  -78.8172243982858,
+                  42.9122487935414
+                ],
+                [
+                  -78.8172243933215,
+                  42.9122542821842
+                ],
+                [
+                  -78.8172243549497,
+                  42.9122988700886
+                ],
+                [
+                  -78.8168228297974,
+                  42.9123000327054
+                ],
+                [
+                  -78.8168228619783,
+                  42.9122177157526
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273518,
+            "PIN": "1402001014000002026000",
+            "SBL": "101.40-2-26",
+            "ADDRESS": "50 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168235348409,
+                  42.9128858538753
+                ],
+                [
+                  -78.8168233378562,
+                  42.9128028514318
+                ],
+                [
+                  -78.8172241658706,
+                  42.9128023735024
+                ],
+                [
+                  -78.8172241558743,
+                  42.9128304981489
+                ],
+                [
+                  -78.8172241562538,
+                  42.91286136664
+                ],
+                [
+                  -78.817224375066,
+                  42.9128884627693
+                ],
+                [
+                  -78.8168235348409,
+                  42.9128858538753
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272925,
+            "PIN": "1402001014000002035000",
+            "SBL": "101.40-2-35",
+            "ADDRESS": "22 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168227780885,
+                  42.9120407365478
+                ],
+                [
+                  -78.8172249954525,
+                  42.9120371707342
+                ],
+                [
+                  -78.8172249440254,
+                  42.9120546629871
+                ],
+                [
+                  -78.817224852699,
+                  42.9120920483522
+                ],
+                [
+                  -78.8172246216811,
+                  42.9121232603034
+                ],
+                [
+                  -78.8168228716628,
+                  42.9121271681459
+                ],
+                [
+                  -78.8168227780885,
+                  42.9120407365478
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272634,
+            "PIN": "1402001014000002031000",
+            "SBL": "101.40-2-31",
+            "ADDRESS": "38 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168230753779,
+                  42.9125490425589
+                ],
+                [
+                  -78.8168230141683,
+                  42.9124711854828
+                ],
+                [
+                  -78.8172243117624,
+                  42.9124717355457
+                ],
+                [
+                  -78.8172243057253,
+                  42.9125012312185
+                ],
+                [
+                  -78.8172242559051,
+                  42.9125495928605
+                ],
+                [
+                  -78.8168230753779,
+                  42.9125490425589
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273055,
+            "PIN": "1402001014000002027000",
+            "SBL": "101.40-2-27",
+            "ADDRESS": "48 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168233378562,
+                  42.9128028514318
+                ],
+                [
+                  -78.8168232547007,
+                  42.9127195057718
+                ],
+                [
+                  -78.8172241920378,
+                  42.9127173127033
+                ],
+                [
+                  -78.8172241911201,
+                  42.9127478382143
+                ],
+                [
+                  -78.8172241658706,
+                  42.9128023735024
+                ],
+                [
+                  -78.8168233378562,
+                  42.9128028514318
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 273218,
+            "PIN": "1402001014000002057000",
+            "SBL": "101.40-2-57",
+            "ADDRESS": "63 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172241558743,
+                  42.9128304981489
+                ],
+                [
+                  -78.8172241658706,
+                  42.9128023735024
+                ],
+                [
+                  -78.8172241911201,
+                  42.9127478382143
+                ],
+                [
+                  -78.8176272355729,
+                  42.9127476973287
+                ],
+                [
+                  -78.817627319812,
+                  42.9128310429852
+                ],
+                [
+                  -78.8172241558743,
+                  42.9128304981489
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272777,
+            "PIN": "1402001014000002028000",
+            "SBL": "101.40-2-28",
+            "ADDRESS": "44 KILHOFFER"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8168231792477,
+                  42.9126378759113
+                ],
+                [
+                  -78.8172242362907,
+                  42.9126367106482
+                ],
+                [
+                  -78.8172242185157,
+                  42.912662778312
+                ],
+                [
+                  -78.8172241920378,
+                  42.9127173127033
+                ],
+                [
+                  -78.8168232547007,
+                  42.9127195057718
+                ],
+                [
+                  -78.8168231792477,
+                  42.9126378759113
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attributes": {
+            "FID": 272001,
+            "PIN": "1402001014000002056000",
+            "SBL": "101.40-2-56",
+            "ADDRESS": "59 LESLIE"
+          },
+          "geometry": {
+            "rings": [
+              [
+                [
+                  -78.8172241911201,
+                  42.9127478382143
+                ],
+                [
+                  -78.8172241920378,
+                  42.9127173127033
+                ],
+                [
+                  -78.8172242185157,
+                  42.912662778312
+                ],
+                [
+                  -78.8176271563824,
+                  42.9126650376272
+                ],
+                [
+                  -78.8176272355729,
+                  42.9127476973287
+                ],
+                [
+                  -78.8172241911201,
+                  42.9127478382143
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "dec": {
+    "url": "https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Remediation_Sites/FeatureServer/1/query?f=json&where=SITECODE+IN+%28%27932163%27%2C%27915131%27%29&outFields=%2A&returnGeometry=true&outSR=4326",
+    "data": {
+      "objectIdFieldName": "OBJECTID",
+      "uniqueIdField": {
+        "name": "OBJECTID",
+        "isSystemMaintained": true
+      },
+      "globalIdFieldName": "",
+      "geometryType": "esriGeometryPoint",
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SITECODE",
+          "type": "esriFieldTypeString",
+          "alias": "SITECODE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SITENAME",
+          "type": "esriFieldTypeString",
+          "alias": "SITENAME",
+          "sqlType": "sqlTypeOther",
+          "length": 80,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "PROGRAM",
+          "type": "esriFieldTypeString",
+          "alias": "PROGRAM",
+          "sqlType": "sqlTypeOther",
+          "length": 35,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SITECLASS",
+          "type": "esriFieldTypeString",
+          "alias": "SITECLASS",
+          "sqlType": "sqlTypeOther",
+          "length": 2,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ADDRESS1",
+          "type": "esriFieldTypeString",
+          "alias": "ADDRESS1",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LOCALITY",
+          "type": "esriFieldTypeString",
+          "alias": "LOCALITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ZIPCODE",
+          "type": "esriFieldTypeString",
+          "alias": "ZIPCODE",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "COUNTY",
+          "type": "esriFieldTypeString",
+          "alias": "COUNTY",
+          "sqlType": "sqlTypeOther",
+          "length": 26,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "TOWN",
+          "type": "esriFieldTypeString",
+          "alias": "TOWN",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "REGION",
+          "type": "esriFieldTypeString",
+          "alias": "REGION",
+          "sqlType": "sqlTypeOther",
+          "length": 1,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UTMX",
+          "type": "esriFieldTypeDouble",
+          "alias": "UTMX",
+          "sqlType": "sqlTypeOther",
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UTMY",
+          "type": "esriFieldTypeDouble",
+          "alias": "UTMY",
+          "sqlType": "sqlTypeOther",
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "METHOD",
+          "type": "esriFieldTypeString",
+          "alias": "METHOD",
+          "sqlType": "sqlTypeOther",
+          "length": 60,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DETAIL_URL",
+          "type": "esriFieldTypeString",
+          "alias": "DETAIL_URL",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DOC_URL",
+          "type": "esriFieldTypeString",
+          "alias": "DOC_URL",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "BROWN_URL",
+          "type": "esriFieldTypeString",
+          "alias": "BROWNFIELD_URL",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GISFLAG",
+          "type": "esriFieldTypeString",
+          "alias": "GISFLAG",
+          "sqlType": "sqlTypeOther",
+          "length": 1,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "CLASS_URL",
+          "type": "esriFieldTypeString",
+          "alias": "CLASS_URL",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "attributes": {
+            "OBJECTID": 10982967,
+            "SITECODE": "915131",
+            "SITENAME": "Tifft and Hopkins",
+            "PROGRAM": "State Superfund Program            ",
+            "SITECLASS": "N",
+            "ADDRESS1": "360, 380 Hopkins St & 666 Tifft St",
+            "LOCALITY": "Buffalo",
+            "ZIPCODE": "14220     ",
+            "COUNTY": "Erie",
+            "TOWN": "Buffalo (c)",
+            "REGION": "9",
+            "UTMX": 186669.99988,
+            "UTMY": 4751010.99989,
+            "METHOD": "4.3",
+            "DETAIL_URL": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915131",
+            "DOC_URL": "https://extapps.dec.ny.gov/data/DecDocs/915131",
+            "BROWN_URL": "https://dec.ny.gov/environmental-protection/site-cleanup",
+            "GISFLAG": "1",
+            "CLASS_URL": "https://dec.ny.gov/environmental-protection/site-cleanup/database-search/site-classifications"
+          },
+          "geometry": {
+            "x": -78.8344580018258,
+            "y": 42.84746544100465
+          }
+        },
+        {
+          "attributes": {
+            "OBJECTID": 10984406,
+            "SITECODE": "932163",
+            "SITENAME": "Niagara Highway Garage",
+            "PROGRAM": "State Superfund Program            ",
+            "SITECLASS": "02",
+            "ADDRESS1": "7105 Lockport Road",
+            "LOCALITY": "Niagara Falls",
+            "ZIPCODE": "14305     ",
+            "COUNTY": "Niagara",
+            "TOWN": "Niagara",
+            "REGION": "9",
+            "UTMX": 175919.69423,
+            "UTMY": 4781956.05168,
+            "METHOD": "4.2",
+            "DETAIL_URL": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=932163",
+            "DOC_URL": "https://extapps.dec.ny.gov/data/DecDocs/932163",
+            "BROWN_URL": "https://dec.ny.gov/environmental-protection/site-cleanup",
+            "GISFLAG": "1",
+            "CLASS_URL": "https://dec.ny.gov/environmental-protection/site-cleanup/database-search/site-classifications"
+          },
+          "geometry": {
+            "x": -78.98365143439673,
+            "y": 43.12098006960522
+          }
+        }
+      ]
+    }
+  }
+}

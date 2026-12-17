@@ -2,10 +2,10 @@
   "checked": "2026-12-17",
   "method": "Automated existing-text and news screening, followed by targeted external verification; not an exhaustive investigation of all regional events",
   "counts": {
-    "places": 225,
+    "places": 235,
     "expandedHistories": 116,
     "trails": 4,
-    "updates": 20,
+    "updates": 21,
     "routeSources": 40,
     "accountabilityStories": 35
   },
@@ -2018,6 +2018,112 @@
       "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
     },
     {
+      "kind": "Place",
+      "id": "niagara-highway-garage",
+      "textSha256": "bf1c77bd15a608cdaf12fe78e3f3af830b4eb68351cb4f52e94310049c450d62",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "niagara-highway-garage"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hazsorb",
+      "textSha256": "3b7432787d11b56868c8227c8b34033bae654d63a1ef8a10f22dbffca05cb2bb",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "hazsorb"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "lorrain-buffalo-pesticide",
+      "textSha256": "8d053068a0f37050d57b873f6e4acdde467dd9925ac4e9cc26a90a8975dbdf04",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "lorrain-buffalo-pesticide"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "stollberg-aluminum",
+      "textSha256": "93dffa0adfd32e30316a06718974bc20ea46da4e6da73530d7ccc3a9dd38597d",
+      "matchedTerms": [
+        "warning"
+      ],
+      "linkedAccountability": [
+        "stollberg-aluminum"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "buffalo-weaving-belting",
+      "textSha256": "60fbe55a36a5b28437b47371af30203c8132566908429c424f7ddf71054379e4",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "buffalo-weaving-belting"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "hopkins-avenue-abandoned-trailer",
+      "textSha256": "3344857b6466ea899b78270d2e5f6b9119cb1c6e8c669aa021182231d963af16",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "hopkins-avenue-abandoned-trailer"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "leslie-street-asbestos-dump",
+      "textSha256": "2fd231f44aca8da03d7212b81749d4006103184b97052fd0845b990d79012de0",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "leslie-street-asbestos-dump"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "21st-street-asbestos",
+      "textSha256": "c56ab490bc39b824ac73d17c1e250b38219225bc60147b35b0b975865ec0988a",
+      "matchedTerms": [
+        "settlement",
+        "fine",
+        "penalty"
+      ],
+      "linkedAccountability": [
+        "21st-street-asbestos"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "59-memorial-drive",
+      "textSha256": "06b8b991c717b49a7aa628c49a8a7769d707e4513a213de9530a07827a717e50",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "59-memorial-drive"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Place",
+      "id": "379-genesee-street",
+      "textSha256": "160bef39a647841a6368cfc475a5040a3ab24f49a5aee8dd0fa58f9d565a1853",
+      "matchedTerms": [],
+      "linkedAccountability": [
+        "379-genesee-street"
+      ],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
       "kind": "Expanded history",
       "id": "diaz-chemical",
       "textSha256": "4cf2a28eb81c7756e22c24351aa31efdf039c3c1653d3addb566121bb2e51487",
@@ -3070,6 +3176,14 @@
     {
       "kind": "Update",
       "id": "0:/accountability?topic=EPA+removal+records#records",
+      "textSha256": "6d72bc03743b7d6e8eb4a26c4cee5ba4993eb226fc4faa80d66f6e63a906e7fa",
+      "matchedTerms": [],
+      "linkedAccountability": [],
+      "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
+    },
+    {
+      "kind": "Update",
+      "id": "1:/accountability?topic=EPA+removal+records#records",
       "textSha256": "7f89f0759292c043685e5e6c0a3d7a071b10f3c1ac01a0beb69065232b70ff44",
       "matchedTerms": [
         "fines"
@@ -3079,7 +3193,7 @@
     },
     {
       "kind": "Update",
-      "id": "1:/accountability",
+      "id": "2:/accountability",
       "textSha256": "426af96407c27cfc1a00cb5e72b2b9c0e1f3a135c5528df8d4832e198bb6abe0",
       "matchedTerms": [
         "warnings",
@@ -3090,7 +3204,7 @@
     },
     {
       "kind": "Update",
-      "id": "2:/sites/cherry-farm",
+      "id": "3:/sites/cherry-farm",
       "textSha256": "15849e673955314041b1ceb8722c9255dc4ec20d25c609df339ee944f9f31e45",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3098,7 +3212,7 @@
     },
     {
       "kind": "Update",
-      "id": "3:/sites/booth-oil-north-tonawanda",
+      "id": "4:/sites/booth-oil-north-tonawanda",
       "textSha256": "2999cd4f738b07322f90e0aa98cbc0d3148dd315bd78ad5a6ab4692e951df069",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3106,7 +3220,7 @@
     },
     {
       "kind": "Update",
-      "id": "4:/sites/spaulding-fibre-tonawanda",
+      "id": "5:/sites/spaulding-fibre-tonawanda",
       "textSha256": "221035dbf4420259497c6a1d9fc8c5d288ca058a83ba4b308725350db10d6f23",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3114,7 +3228,7 @@
     },
     {
       "kind": "Update",
-      "id": "5:/sites/cherry-farm",
+      "id": "6:/sites/cherry-farm",
       "textSha256": "bdb87fab1d01951b94e27eb5dbb0984a0f2929458ed47d27ae2023d6dafd1613",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3122,7 +3236,7 @@
     },
     {
       "kind": "Update",
-      "id": "6:/sites/niacet-niagara-falls",
+      "id": "7:/sites/niacet-niagara-falls",
       "textSha256": "57e5dec40fb3e5f81c85ad399a8878ee7a68690d5132db4d06812b289fe4bd65",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3130,7 +3244,7 @@
     },
     {
       "kind": "Update",
-      "id": "7:/sites/prestolite-arcade",
+      "id": "8:/sites/prestolite-arcade",
       "textSha256": "8e0218c9448e61662d1c66c0dbe532c305de7553717d0e5a6058e04b678abdda",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3138,7 +3252,7 @@
     },
     {
       "kind": "Update",
-      "id": "8:/sites/837-bailey-jj-auto-parts",
+      "id": "9:/sites/837-bailey-jj-auto-parts",
       "textSha256": "a83ae03eb2345a69368c7f34721a7a26830b54a44809ad56c52cea3bbf4a3f30",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3146,7 +3260,7 @@
     },
     {
       "kind": "Update",
-      "id": "9:/research/canalside#mapped-evidence",
+      "id": "10:/research/canalside#mapped-evidence",
       "textSha256": "b51e0ac0da673cf337da04ab958ef9411b3ee3f61af1590ad2bcc541772a6044",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3154,7 +3268,7 @@
     },
     {
       "kind": "Update",
-      "id": "10:/research/canalside",
+      "id": "11:/research/canalside",
       "textSha256": "868ec68e757cf996df77e88f2873d3e4878721061cb3491a47e14b3dd548d2ca",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3162,7 +3276,7 @@
     },
     {
       "kind": "Update",
-      "id": "11:/research/waterfront-school-blue-cross",
+      "id": "12:/research/waterfront-school-blue-cross",
       "textSha256": "c6000835f4722d84ca86e135eda4934affab72ffe28c8dee13b48b255466764d",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3170,7 +3284,7 @@
     },
     {
       "kind": "Update",
-      "id": "12:/sites/former-gleasons-nursery#nursery-application",
+      "id": "13:/sites/former-gleasons-nursery#nursery-application",
       "textSha256": "6939a74616b6954de63eaf7d8cf29c8ad270ca22749e10d24bd58d942f23b941",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3178,7 +3292,7 @@
     },
     {
       "kind": "Update",
-      "id": "13:/research/aro-corporation",
+      "id": "14:/research/aro-corporation",
       "textSha256": "774ec588866d9bbafd74e13ae5436b9b38f7ba64ac7d69afc5bb993d03e3f0a0",
       "matchedTerms": [
         "notice"
@@ -3188,7 +3302,7 @@
     },
     {
       "kind": "Update",
-      "id": "14:/research/ub-reactor",
+      "id": "15:/research/ub-reactor",
       "textSha256": "bd27efb2bda38fd4dc6ca62a5433ac8cea4ff8aa5fa448a1acd4c976c126667c",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3196,7 +3310,7 @@
     },
     {
       "kind": "Update",
-      "id": "15:/research/waste-infrastructure#east-side-chaffee-2023",
+      "id": "16:/research/waste-infrastructure#east-side-chaffee-2023",
       "textSha256": "dc5b83f483616b1b937c426594eb5949f4bfc57cb838c4532571dec617c7d56f",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3204,7 +3318,7 @@
     },
     {
       "kind": "Update",
-      "id": "16:/research/schools-industrial-sites#waterfront",
+      "id": "17:/research/schools-industrial-sites#waterfront",
       "textSha256": "d5fac6226613779fcc2892749c0313be152c8103ed6b5722511532d4f18d286a",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3212,7 +3326,7 @@
     },
     {
       "kind": "Update",
-      "id": "17:/research/waste-infrastructure",
+      "id": "18:/research/waste-infrastructure",
       "textSha256": "e4794251cb91d21af879c212197f53b0d1d0fac8941517a748576b96cf203ae4",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3220,7 +3334,7 @@
     },
     {
       "kind": "Update",
-      "id": "18:/research/burning-years#municipal-inventory",
+      "id": "19:/research/burning-years#municipal-inventory",
       "textSha256": "38df7856fefe486fa55d7473ca226b782ba846ee46ad8503023bf07646831991",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3228,7 +3342,7 @@
     },
     {
       "kind": "Update",
-      "id": "19:/research/lead#east-side-soil",
+      "id": "20:/research/lead#east-side-soil",
       "textSha256": "f83fe6388d96b486bfbad05bfa01703b92772e36d7a5852f6566dd2540e30d0f",
       "matchedTerms": [],
       "linkedAccountability": [],
@@ -3307,7 +3421,7 @@
     {
       "kind": "Route source",
       "id": "places/page.tsx",
-      "textSha256": "9c17709c601572c238d1b64e25f9ec314577b05bcab85625ba985ea9e4448dbb",
+      "textSha256": "f80c067a655a0876bf8c07c7662c06408b9eec6d0538d92274839f555eb3c81d",
       "matchedTerms": [],
       "linkedAccountability": [],
       "review": "Existing Atlas text screened for leads. External primary-source review is documented for linked accountability stories only; no clean bill is inferred for other records."
@@ -3502,7 +3616,7 @@
     {
       "kind": "Route source",
       "id": "research/waste-infrastructure/page.tsx",
-      "textSha256": "36479e5414fe03f43f879134327f4da14103f992af30fff2f394d3f17042d539",
+      "textSha256": "272dd46eb84eac184caa8b0278989cabe5c0782cae39b7e271794eb4dd2d3fdf",
       "matchedTerms": [
         "settlement"
       ],

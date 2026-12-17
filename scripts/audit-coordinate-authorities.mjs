@@ -4,6 +4,7 @@ import { extractCoordinateRecords } from "./lib/coordinate-records.mjs";
 const coordinateReviews = JSON.parse(fs.readFileSync(new URL("../src/data/coordinate-reviews.json", import.meta.url), "utf8"));
 
 const sourceFiles = [
+  "../src/data/epa-removal-locations.ts",
   "../src/data/featured-sites.ts",
   "../src/data/gap-audit-sites.ts",
   "../src/data/research-candidate-additions.ts",

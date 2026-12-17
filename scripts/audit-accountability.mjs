@@ -13,6 +13,7 @@ registerHooks({ resolve(specifier, context, nextResolve) {
 const require = createRequire(import.meta.url);
 const { accountabilityStories: stories } = require("../src/data/accountability.ts");
 const { epaRemovalStories } = require("../src/data/epa-removal-accountability.ts");
+const { epaRemovalLocations } = require("../src/data/epa-removal-locations.ts");
 const { enforcementActions } = require("../src/data/enforcement-actions.ts");
 const { featuredSites } = require("../src/data/featured-sites.ts");
 const { deepHistoryFeatures } = require("../src/data/deep-history-features.ts");
@@ -44,6 +45,13 @@ assert(matchesAccountability(love, "Love Canal withheld"));
 assert(matchesAccountability(stories.find((story) => story.id === "kensington-asbestos"), "Henry Hawkins"));
 assert(!matchesAccountability(love, "zzqwrongname"));
 assert.equal(epaRemovalStories.length, 10);
+assert.equal(epaRemovalLocations.length, 10);
+for (const location of epaRemovalLocations) {
+  const site = featuredSites.find((site) => site.id === location.id);
+  assert(site, `Missing mapped removal site: ${location.id}`);
+  assert.deepEqual(site.coordinates, location.coordinates);
+  assert(epaRemovalStories.find((story) => story.id === location.id).siteIds.includes(location.id));
+}
 assert.equal(new Set(epaRemovalStories.map((story) => story.sources[0].url)).size, 10, "EPA profiles must be unique");
 for (const query of ["932163", "NYN000201735", "Oxidental", "Hazorb", "NYB5059683", "NYC200400091", "1698 Genesee", "MID096963194"]) assert(epaRemovalStories.some((story) => matchesAccountability(story, query)), `Missing EPA record search: ${query}`);
 assert.equal(epaRemovalStories.find((story) => story.id === "21st-street-asbestos").money.length, 1, "Do not double count the settlement");

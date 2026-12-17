@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function WasteInfrastructurePage() {
   return <main><SiteHeader /><AccountabilityLinks siteIds={[]} storyIds={["niacet-waste-destinations", "highland-false-statement", "tonawanda-coke-criminal"]} /><header className={styles.hero}>
     <p className="eyebrow">Erie and Niagara counties · December 14, 2026 review</p>
-    <p><Link href="/accountability?topic=EPA+removal+records#records">Ten additional EPA removal histories →</Link> Follow buried pesticides at Niagara Highway Garage, Hazsorb’s two removals, waste shipments and the 21st Street response-cost settlement. Article records are searchable while map locations await verification.</p>
+    <p><Link href="/accountability?topic=EPA+removal+records#records">Ten EPA removal histories →</Link> Follow buried pesticides at Niagara Highway Garage, Hazsorb’s two removals, waste shipments and the 21st Street response-cost settlement. All ten now have representative map locations linked to their evidence; Leslie Street uses an approximate historical street-address reference.</p>
     <h1>Waste infrastructure and the unfinished record</h1>
     <p>Facility operations, preliminary findings and demonstrated contamination answer different questions. This register keeps the evidence and its limits together.</p>
     <p><Link href="/research/burning-years#municipal-inventory">Historical municipal incinerators and ash destinations</Link> · <Link href="/research/lead#east-side-soil">East Side residential soil findings</Link></p>

@@ -1,4 +1,5 @@
 import type { AccountabilityStory } from "@/types/accountability";
+import { epaRemovalLocations } from "@/data/epa-removal-locations";
 
 const dec = "https://extapps.dec.ny.gov/data/DecDocs/";
 const documents = {
@@ -18,15 +19,17 @@ type Input = Pick<AccountabilityStory, "id" | "title" | "place" | "counties" | "
 const citation = (title: string, url: string, publisher = "NYSDEC-hosted environmental assessment") => ({ title, url, publisher });
 function removal(input: Input): AccountabilityStory {
   const { epaId, profileId, aliases = [], ...content } = input;
+  const location = epaRemovalLocations.find((record) => record.id === input.id);
+  if (!location) throw new Error(`Missing verified location: ${input.id}`);
   return {
-    siteIds: [], topics: ["EPA removal records", "Incidents and waste movements"], checkedDate: "2026-12-17",
+    siteIds: [input.id], topics: ["EPA removal records", "Incidents and waste movements"], checkedDate: "2026-12-17",
     evidence: "Primary records reviewed", outcome: "Removal record; follow-up unresolved", enforcement: false,
     significance: "Removal records document specific actions and decisions. They do not by themselves establish unrestricted use, current exposure, a violation or a completed parcel-wide remedy.",
     actors: ["U.S. EPA — federal removal record"],
     response: "EPA classifies this record as removal-only and outside the National Priorities List. That administrative status is not a finding about present-day exposure or a determination of who caused the waste.",
     ...content,
-    sources: [citation(`EPA profile — ${epaId}`, `https://cumulis.epa.gov/supercpad/CurSites/csitinfo.cfm?id=${profileId}`, "U.S. EPA"), ...(input.sources ?? [])],
-    sections: [{ heading: "Record identity and scope", paragraphs: [`EPA ID ${epaId}; federal site number ${profileId}. ${input.place}.${aliases.length ? ` Also indexed here as ${aliases.join("; ")}.` : ""} The profile lists a removal-only site outside the National Priorities List. Map location and affected footprint are not established by this article.`], sourceIndexes: [0] }, ...input.sections],
+    sources: [citation(`EPA profile — ${epaId}`, `https://cumulis.epa.gov/supercpad/CurSites/csitinfo.cfm?id=${profileId}`, "U.S. EPA"), ...(input.sources ?? []), citation("Verified map-location reference", location.sourceUrl, location.kind === "dec-site" ? "NYSDEC" : "Esri address locator"), ...location.corroboration.map((url) => citation("Location corroboration: parcel or agency site plan", url, "County GIS / NYSDEC / EPA"))],
+    sections: [{ heading: "Record identity and scope", paragraphs: [`EPA ID ${epaId}; federal site number ${profileId}. ${input.place}.${aliases.length ? ` Also indexed here as ${aliases.join("; ")}.` : ""} The profile lists a removal-only site outside the National Priorities List. The mapped location is a representative reference, not an affected-area boundary.`], sourceIndexes: [0] }, ...input.sections, { heading: "Verified map location and precision", paragraphs: [location.reason], sourceIndexes: Array.from({ length: 1 + location.corroboration.length }, (_, index) => 1 + (input.sources?.length ?? 0) + index) }],
     timeline: input.timeline ?? [{ date: input.eventDate, event: input.summary, sourceIndexes: input.sources?.length ? [1] : [0] }],
   };
 }
@@ -46,7 +49,7 @@ export const epaRemovalStories: AccountabilityStory[] = [
       { heading: "Ditch findings do not establish household exposure", sourceIndexes: [2], paragraphs: ["The investigation reports June 2020 alpha-BHC exceedances in ditch samples SS-1, SS-2 and SS-3 at 0.018, 0.058 and 0.077 µg/L; beta-BHC at 0.3, 1.5 and 2.9 µg/L; and gamma-BHC (lindane) at SS-3 at 0.052 µg/L. These are dated surface-water measurements compared with state guidance, not personal exposure estimates.", "Later investigators found inconsistent water levels and described possible northeast flow; a definitive groundwater-flow arrow is not supported. The 2015 health assessment says groundwater was not used for drinking and public water came from a separate source. The buried mixture, overlying road stone and protective cover are different layers; the reviewed evidence does not establish crews spread the buried material on roads."] },
     ],
     timeline: [{ date: "2013-08", event: "Odor and test pits led to discovery of buried material.", sourceIndexes: [2] }, { date: "2015-11-12", event: "DEC record documents four disposal-history inquiries and an interim cover installed that year.", sourceIndexes: [1] }, { date: "2020-06", event: "South ditch sampled during later investigation.", sourceIndexes: [2] }, { date: "2023-10-26", event: "Feasibility study posted with later investigation and alternative-specific soil estimates.", sourceIndexes: [2] }],
-    unresolved: ["Waste origin, hauler, placement date and inquiry replies remain unverified. No reviewed evidence connects a Hooker or school-site shipment to this yard.", "Final remedy selection, completed construction and current cover inspection remain unverified.", "EPA and historical DEC points differ by roughly 400 metres. No map pin or contaminated-parcel boundary is assigned here."],
+    unresolved: ["Waste origin, hauler, placement date and inquiry replies remain unverified. No reviewed evidence connects a Hooker or school-site shipment to this yard.", "Final remedy selection, completed construction and current cover inspection remain unverified.", "The mapped DEC reference does not delineate contaminated material or the historical cover."],
   }),
   removal({
     id: "hazsorb", title: "Hazsorb: two federally funded removals at one address", place: "1731 College Avenue · Niagara Falls", counties: ["Niagara"],
@@ -88,7 +91,7 @@ export const epaRemovalStories: AccountabilityStory[] = [
     summary: "A state investigation chronology records discovery in 1997 of a trailer containing thousands of deteriorating waste containers, mostly paints and solvents.",
     sources: [citation("April 2004 site investigation, chronology, PDF p. 57", documents.hopkins)],
     sections: [{ heading: "Keep the trailer separate from older fill", sourceIndexes: [1], paragraphs: ["The chronology says DEC discovered the abandoned tractor-trailer at 666 Tifft Street in 1997. Containers ranged from one quart to five gallons. The record separately describes historical granular fill; it does not establish a connection between that material and the trailer. This industrial address is not Tifft Nature Preserve."] }],
-    unresolved: ["Trailer identity, waste origin, inventory, shipment paperwork and final responder report remain unverified.", "EPA's listed point is outside Buffalo and is rejected for mapping. The historical incident location needs a site-plan match."],
+    unresolved: ["Trailer identity, waste origin, inventory, shipment paperwork and final responder report remain unverified.", "The documented 666 Tifft property is mapped; the precise 1997 trailer position remains unverified."],
   }),
   removal({
     id: "leslie-street-asbestos-dump", title: "Leslie Street asbestos: two addresses in one federal file", place: "50 Leslie Street · Buffalo", counties: ["Erie"],

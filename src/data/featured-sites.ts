@@ -1,4 +1,5 @@
 import { gapAuditSites } from "@/data/gap-audit-sites";
+import { epaRemovalSites } from "@/data/epa-removal-sites";
 import { burningYearsSources } from "@/data/burning-years";
 import { decemberSources } from "@/data/december-2026-sources";
 import { buffaloAreaDRevised, niagaraElectrochemical1896, niagaraPlantCatalog, niagaraPlantCourt, neccoReview2024 } from "@/data/industrial-history-sources";
@@ -4569,6 +4570,7 @@ export const featuredSites: AtlasSite[] = [
   ...waterwayHubSites,
   ...historicCleanupExpansion,
   ...countyExpansion2026,
+  ...epaRemovalSites,
 ].map((site) => ({
   ...site,
   featuredOrder: ({

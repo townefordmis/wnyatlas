@@ -18,6 +18,11 @@ const { matchesSiteSearch } = require("../src/lib/site-search.ts");
 const matches = (query) => featuredSites.filter((site) => matchesSiteSearch(site, query)).map((site) => site.id);
 
 for (const [id, queries] of [
+  ["niagara-highway-garage", ["932163", "NYN000201735", "Niagara Town Garage", "7105 Lockport Road"]],
+  ["hazsorb", ["Hazorb", "NYSFN0204191", "1731 College Avenue"]],
+  ["lorrain-buffalo-pesticide", ["NY0001249986", "667 Norfolk Avenue"]],
+  ["hopkins-avenue-abandoned-trailer", ["915131", "NY0002021889", "666 Tifft Street"]],
+  ["leslie-street-asbestos-dump", ["NYC200400091", "Buffalo Plate Glass", "1698 Genesee Street"]],
   ["booth-oil-north-tonawanda", ["932100", "Booth Oil Company", "75 Robinson Street", "76 Robinson Street"]],
   ["spaulding-fibre-tonawanda", ["E915050", "915050", "Spaulding Fiber", "Spaulding Fibre", "Spaulding Composites", "Spauldite"]],
   ["cherry-farm", ["915063", "Niagara Mohawk Cherry Farm"]],
