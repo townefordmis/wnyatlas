@@ -29,3 +29,7 @@ Public stories retain direct source links beside supporting paragraphs, source p
 7. Add future official hearing/comment deadlines only after checking that the window is open. The only scheduled event shown here is explicitly dated as of the last verification.
 
 No records requests or messages to third parties were sent. Deployment is authorized by the user's ongoing request, independently of the attached handoff.
+
+## Focused follow-up
+
+Exact-title/author searches again located the 1982 inventory, not the two complete memoranda. Verified a separate February 18, 1987 discovery order (114 F.R.D. 100; docket Civ-79-990C, date/citation cross-checked in CourtListener reporter index). Added its limited procedural result, distinguishing state deliberative-privilege records from the federal memoranda. Public release and item-specific access remain unverified. Sources: https://app.midpage.ai/document/united-states-v-hooker-chemicals-9025124 and https://www.courtlistener.com/c/frd/114/.

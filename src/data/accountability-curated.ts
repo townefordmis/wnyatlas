@@ -31,6 +31,7 @@ export const curatedAccountability: AccountabilityStory[] = [
       source("March 9, 1983 broader access agreement", archive + "archives/speech/statement-release-enforcement-sensitive-documents-environmental-protection-agency", "Reagan Presidential Library"),
       source("House precedent: contempt and subsequent agreement, PDF p. 17", "https://www.govinfo.gov/content/pkg/HMAN-106/pdf/HMAN-106-jeffersonman.pdf", "U.S. House of Representatives"),
       source("United States v. Hooker, 850 F. Supp. 993, 1063–1069 (1994)", dec + "932054/Report.HW.932054.1994-03-17.CaseSummaryAndCourtDecisionPg41.pdf", "U.S. District Court / NYSDEC archive"),
+      source("February 18, 1987 document-discovery order, 114 F.R.D. 100", "https://app.midpage.ai/document/united-states-v-hooker-chemicals-9025124", "U.S. District Court opinion / Midpage reproduction"),
     ],
     sections: [
       { heading: "The inventory is evidence; the complete memoranda remain unverified", sourceIndexes: [0], paragraphs: [
@@ -40,6 +41,9 @@ export const curatedAccountability: AccountabilityStory[] = [
       { heading: "Who restricted access, and why", sourceIndexes: [0, 1, 2, 3], paragraphs: [
         "Reagan’s November 30, 1982 directive instructed the EPA administrator to withhold sensitive enforcement material covered by congressional demands. The administration cited protection of active litigation. The House cited Gorsuch for contempt on December 16. A House contempt citation is distinct from a court conviction or prison sentence.",
         "The February 18, 1983 statement announced an agreement on congressional access. The March 9 statement announced broader arrangements and acknowledged that prolonging the dispute fostered suspicion that privilege shielded possible wrongdoing. Congressional access did not automatically make every underlying document public.",
+      ] },
+      { heading: "A later, separate dispute over state records", sourceIndexes: [5], paragraphs: [
+        "A February 18, 1987 discovery order addressed Occidental’s request for state records withheld under deliberative privilege. The court directed the parties to discuss candidates for a private judicial review of documents and reconsider disputed records in light of its order. This establishes another contested-access proceeding, not public release of the documents. It does not identify the two federal memoranda from the 1982 inventory or establish that either was disclosed.",
       ] },
       { heading: "A separate court finding about local warnings", sourceIndexes: [4], paragraphs: [
         "The March 17, 1994 opinion examined Hooker’s conduct and the school board’s decisions. The court found that general awareness of buried chemicals did not convey Hooker’s superior knowledge of specific hazards associated with substances such as lindane wastes. It also addressed warnings about excavation and maintaining the cover.",
@@ -55,6 +59,7 @@ export const curatedAccountability: AccountabilityStory[] = [
       { date: "1982-12-16", event: "House contempt citation.", sourceIndexes: [3] },
       { date: "1983-02-18", event: "Congressional access agreement announced.", sourceIndexes: [1] },
       { date: "1983-03-09", event: "Broader access arrangements announced.", sourceIndexes: [2] },
+      { date: "1987-02-18", event: "Separate state-records discovery order directs further review of disputed documents; it does not establish release of the two federal memos.", sourceIndexes: [5] },
       { date: "1994-03-17", event: "Separate disclosure/negligence opinion; punitive damages denied.", sourceIndexes: [4] },
     ],
     unresolved: ["The complete memoranda and their item-by-item access history remain unverified.", "The reviewed records do not establish that the 1982 withholding concealed medical findings or a coordinated regional cover-up."],
