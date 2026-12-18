@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./globals.css";
+import "./redesign.css";
+import { AnchorNavigation } from "@/components/anchor-navigation";
 
 import { SiteContactFooter } from "@/components/site-contact-footer";
 import { BackToTop } from "@/components/back-to-top";
@@ -46,10 +48,10 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"],
   },
   robots: {
-    index: true,
+    index: process.env.WNYATLAS_REDESIGN_PREVIEW !== "1",
     follow: true,
     googleBot: {
-      index: true,
+      index: process.env.WNYATLAS_REDESIGN_PREVIEW !== "1",
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,
@@ -70,11 +72,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        {process.env.WNYATLAS_REDESIGN_PREVIEW === "1" && <aside className="preview-banner">DESIGN PREVIEW · For Scott’s review · The live Atlas is unchanged</aside>}
         <a className="skip-link" href="#main-content">
           Skip to main content
         </a>
         <div id="main-content">{children}</div>
         <BackToTop />
+        <AnchorNavigation />
         <SiteContactFooter />
         {analyticsEnabled && <SiteAnalytics measurementId={measurementId} />}
       </body>

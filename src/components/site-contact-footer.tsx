@@ -5,7 +5,7 @@ import { MaskedContactEmail } from "@/components/masked-contact-email";
 const exploreLinks = [
   { href: "/#map", title: "Regional map", description: "Explore documented places across Western New York." },
   { href: "/places", title: "All places", description: "Browse the complete A–Z research collection." },
-  { href: "/trails", title: "Curated trails", description: "Follow connected places through a guided regional story." },
+  { href: "/trails", title: "Connected Stories (Trails)", description: "Follow connected places through a guided regional story." },
   { href: "/chemicals", title: "Chemical guide", description: "Separate hazard, detection, exposure, and risk." },
   { href: "/research/schools-industrial-sites", title: "Schools", description: "Review documented property and nearby-site connections." },
   { href: "/research/former-waterways", title: "Changed waters", description: "Follow filled wetlands, altered channels, and reclaimed shores." },
@@ -18,6 +18,7 @@ const exploreLinks = [
 export function SiteContactFooter() {
   return (
     <>
+      <nav className="discovery-footer-links" aria-label="About the Atlas and its evidence"><Link href="/#mission">Mission</Link><Link href="/#about">About</Link><Link href="/methodology">Evidence standards</Link><Link href="/methodology#research-transparency">Review process</Link><Link href="/research-status">Coverage</Link><a href="#corrections">Corrections</a><Link href="/places">Complete place index</Link><Link href="/accountability">Accountability</Link></nav>
       <section className="atlas-explore-footer" aria-labelledby="atlas-explore-title">
         <div>
           <p className="eyebrow">Continue exploring</p>
@@ -35,7 +36,7 @@ export function SiteContactFooter() {
         </nav>
       </section>
 
-      <footer className="site-contact-footer" aria-label="Contact WNYAtlas">
+      <footer className="site-contact-footer" aria-label="Contact WNYAtlas" id="corrections">
         <div>
           <p className="eyebrow">Help strengthen the record</p>
           <strong>Have a correction, document, photograph, or place we should research?</strong>

@@ -1,0 +1,59 @@
+{
+  "baseline": "96622fe",
+  "productionChanged": false,
+  "places": {
+    "before": 235,
+    "after": 235
+  },
+  "accountabilityStories": {
+    "before": 35,
+    "after": 35
+  },
+  "originalContentAssetConfigHashes": 124,
+  "headerDestinationsPreserved": 17,
+  "beforeCount": 495,
+  "afterCount": 497,
+  "addedUrls": [
+    "/accountability?topic=Disclosure+and+oversight",
+    "/accountability?topic=Government+decisions"
+  ],
+  "preExistingFailures": [
+    {
+      "url": "/health/county",
+      "status": 404
+    },
+    {
+      "url": "/research",
+      "status": 404
+    },
+    {
+      "url": "/research/radiological",
+      "status": 404
+    },
+    {
+      "url": "/risks",
+      "status": 404
+    },
+    {
+      "url": "/sites",
+      "status": 404
+    },
+    {
+      "url": "/sites/diaz-chemical",
+      "status": 404
+    }
+  ],
+  "issues": [],
+  "browserWidths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "originalResearchExpanded": true,
+  "notes": [
+    "New introductions are separate presentation data.",
+    "Original external citations retained; not exhaustively revalidated.",
+    "Physical-device, native zoom, human screen-reader and first-time-reader tests remain outstanding."
+  ]
+}

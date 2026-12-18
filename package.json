@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "preview:build": "next build --webpack",
+    "preview:start": "next start -p 3130 --hostname 127.0.0.1",
+    "test:preservation": "node scripts/redesign-preservation.mjs compare",
+    "test:preview": "node scripts/redesign-browser-check.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

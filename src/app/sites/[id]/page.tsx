@@ -1,3 +1,5 @@
+import { PilotIntroduction } from "@/components/pilot-introduction";
+import { pilotPresentations } from "@/data/pilot-presentations";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -106,6 +108,8 @@ export default async function SitePage({ params }: SitePageProps) {
   }
 
   const publicName = getPublicSiteName(site.name);
+  const pilot = pilotPresentations[site.id];
+  const OriginalHeading = pilot ? "h2" : "h1";
   const story = getSiteStory(site);
   const deepHistory = deepHistoryFeatures[site.id];
   const streamlinedStoryTitle =
@@ -227,13 +231,14 @@ export default async function SitePage({ params }: SitePageProps) {
       <StructuredData data={structuredData} />
       <SiteHeader />
 
-      <article>
+      {pilot && <><PilotIntroduction site={site} /><div className="pilot-full-heading" id="full-research-record"><p className="eyebrow">The complete archive</p><h2>Full research record</h2><p>The original research, citations, technical findings and qualifications remain here in full.</p></div></>}
+      <article className={pilot ? "pilot-original" : undefined}>
         <section className="story-hero">
           <div>
             <p className="eyebrow">
               {site.category} · {site.county} County
             </p>
-            <h1>{publicName}</h1>
+            <OriginalHeading>{publicName}</OriginalHeading>
             <p className="story-location">{site.municipality}</p>
             <p className="story-summary">{site.summary}</p>
             {site.image && (

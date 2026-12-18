@@ -60,14 +60,14 @@ function getMarkerColor(site: AtlasSite) {
   return markerColors[site.category];
 }
 
-export function AtlasMap() {
+export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string } = {}) {
   const mapContainer = useRef<HTMLDivElement>(null);
   const detailPanel = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
   const markers = useRef<Map<string, Marker>>(new Map());
   const [selectedSite, setSelectedSite] = useState<AtlasSite>(featuredSites[0]);
   const [highlightedSiteId, setHighlightedSiteId] = useState<string | null>(null);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(initialCommunity);
   const [county, setCounty] = useState("all");
   const [category, setCategory] = useState("all");
   const [evidence, setEvidence] = useState("all");
@@ -216,6 +216,10 @@ export function AtlasMap() {
       mapInstance.fitBounds(canalsideBounds, { padding: 40, maxZoom: 16, duration: 0 });
     }
 
+    if (initialCommunity) {
+      const matches = featuredSites.filter((site) => site.municipality === initialCommunity);
+      if (matches.length) mapInstance.fitBounds([[Math.min(...matches.map((site) => site.coordinates[0])) - .005, Math.min(...matches.map((site) => site.coordinates[1])) - .005], [Math.max(...matches.map((site) => site.coordinates[0])) + .005, Math.max(...matches.map((site) => site.coordinates[1])) + .005]], { padding: 50, maxZoom: 13, duration: 0 });
+    }
     const markerStore = markers.current;
     featuredSites.forEach((site) => {
       const marker = new maplibregl.Marker({
@@ -242,7 +246,7 @@ export function AtlasMap() {
       mapInstance.remove();
       map.current = null;
     };
-  }, [selectSite, showCanalsideOutfall]);
+  }, [selectSite, showCanalsideOutfall, initialCommunity]);
 
   useEffect(() => {
     const instance = map.current;

@@ -1,0 +1,139 @@
+{
+  "baseline": "96622fe",
+  "destinations": [
+    {
+      "oldLabel": "Map",
+      "url": "/#map",
+      "newGroups": [
+        "Explore the Map"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Places",
+      "url": "/places",
+      "newGroups": [
+        "Explore the Map",
+        "What We’ve Found"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Trails",
+      "url": "/trails",
+      "newGroups": [
+        "Our History"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Updates",
+      "url": "/updates",
+      "newGroups": [
+        "Latest Discoveries"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Chemicals",
+      "url": "/chemicals",
+      "newGroups": [
+        "What We’ve Found"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Lead",
+      "url": "/research/lead",
+      "newGroups": [
+        "Health & Exposure"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Burning years",
+      "url": "/research/burning-years",
+      "newGroups": [
+        "Our History"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Early industry",
+      "url": "/research/early-industry",
+      "newGroups": [
+        "Our History"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Store shelves",
+      "url": "/research/pollution-on-store-shelves",
+      "newGroups": [
+        "What We’ve Found"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Schools",
+      "url": "/research/schools-industrial-sites",
+      "newGroups": [
+        "What We’ve Found"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Waterways",
+      "url": "/research/former-waterways",
+      "newGroups": [
+        "What We’ve Found"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Radiological",
+      "url": "/research/radiological-industry-fill",
+      "newGroups": [
+        "Our History",
+        "Health & Exposure"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Airborne risks",
+      "url": "/risks/airborne-exposure",
+      "newGroups": [
+        "Health & Exposure"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Health",
+      "url": "/health",
+      "newGroups": [
+        "Health & Exposure"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Accountability",
+      "url": "/accountability",
+      "newGroups": [
+        "Accountability"
+      ],
+      "footer": false
+    },
+    {
+      "oldLabel": "Mission",
+      "url": "/#mission",
+      "newGroups": [],
+      "footer": true
+    },
+    {
+      "oldLabel": "About",
+      "url": "/#about",
+      "newGroups": [],
+      "footer": true
+    }
+  ]
+}
