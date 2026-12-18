@@ -10,6 +10,8 @@ import { featuredSites } from "@/data/featured-sites";
 import { canalsideBoundaryUrl, canalsideOutfallUrl, canalsideOutfallCoordinates, canalsideBounds, canalsideSiteBounds, canalsideCodeToSite } from "@/data/canalside-geometry";
 import { getPublicSiteName } from "@/lib/site-name";
 import { matchesSiteSearch } from "@/lib/site-search";
+import { distanceMiles, formatNearbyDistance, nearbyCircle, nearbyRadii, nearbySites, validNearbyPoint, type NearbyOrigin, type NearbyRadius } from "@/lib/nearby-search";
+import { useNearbySearch } from "@/components/nearby-search-context";
 import {
   getPfasCompoundSummary,
   getPfasEvidenceLabel,
@@ -18,6 +20,7 @@ import type { AtlasSite } from "@/types/site";
 
 const regionCenter: [number, number] = [-78.84, 42.8];
 const SITE_LIST_PAGE_SIZE = 30;
+const nearbyPlaceOptions = [...featuredSites].sort((a, b) => getPublicSiteName(a.name).localeCompare(getPublicSiteName(b.name)));
 const countyOptions = [...new Set(featuredSites.map((site) => site.county))].sort(
   (a, b) => a.localeCompare(b),
 );
@@ -65,9 +68,15 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   const detailPanel = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
   const markers = useRef<Map<string, Marker>>(new Map());
+  const { origin: nearbyOrigin, setOrigin: setNearbyOrigin, radius: nearbyRadius, setRadius: setNearbyRadius } = useNearbySearch();
+  const [pickingNearby, setPickingNearby] = useState(false);
+  const [locationPending, setLocationPending] = useState(false);
+  const [nearbyMessage, setNearbyMessage] = useState("");
+  const pickingNearbyRef = useRef(false), locationRequest = useRef(0);
+  const nearbyMarker = useRef<Marker | null>(null);
   const [selectedSite, setSelectedSite] = useState<AtlasSite>(featuredSites[0]);
   const [highlightedSiteId, setHighlightedSiteId] = useState<string | null>(null);
-  const [query, setQuery] = useState(initialCommunity);
+  const [query, setQuery] = useState(nearbyOrigin ? "" : initialCommunity);
   const [county, setCounty] = useState("all");
   const [category, setCategory] = useState("all");
   const [evidence, setEvidence] = useState("all");
@@ -78,6 +87,45 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   const [showSewerOutfalls, setShowSewerOutfalls] = useState(true);
   const [agencyLayerUnavailable, setAgencyLayerUnavailable] = useState(false);
   const agencyPopup = useRef<maplibregl.Popup | null>(null);
+
+  const beginNearby = useCallback((origin: NearbyOrigin) => {
+    if (!validNearbyPoint(origin.coordinates)) return;
+    locationRequest.current++; pickingNearbyRef.current = false;
+    setPickingNearby(false); setLocationPending(false); setNearbyMessage(""); setNearbyOrigin(origin);
+    setQuery(""); setCounty("all"); setCategory("all"); setEvidence("all"); setVisibleSiteCount(SITE_LIST_PAGE_SIZE);
+    const url = new URL(window.location.href);
+    url.searchParams.delete("community");
+    if (url.searchParams.get("map") === "canalside") url.searchParams.delete("map");
+    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+  }, [setNearbyOrigin]);
+
+  function clearNearby() {
+    locationRequest.current++; pickingNearbyRef.current = false;
+    setPickingNearby(false); setLocationPending(false); setNearbyMessage(""); setNearbyOrigin(null);
+    map.current?.jumpTo({ center: regionCenter, zoom: window.matchMedia("(max-width: 620px)").matches ? 7.15 : 7.8 });
+  }
+
+  function useDeviceLocation() {
+    if (!navigator.geolocation) { setNearbyMessage("Device location is unavailable. Choose an Atlas place or a point on the map instead."); return; }
+    const request = ++locationRequest.current;
+    pickingNearbyRef.current = false; setPickingNearby(false); setLocationPending(true); setNearbyMessage("Requesting device location…");
+    navigator.geolocation.getCurrentPosition((position) => {
+      if (locationRequest.current !== request) return;
+      const coordinates: [number, number] = [position.coords.longitude, position.coords.latitude];
+      if (!validNearbyPoint(coordinates)) { setLocationPending(false); setNearbyMessage("The device returned an invalid location. Choose an Atlas place or map point instead."); return; }
+      beginNearby({ coordinates, label: "Your device location", kind: "device", ...(Number.isFinite(position.coords.accuracy) && position.coords.accuracy >= 0 ? { accuracyMeters: position.coords.accuracy } : {}) });
+    }, (error) => {
+      if (locationRequest.current !== request) return;
+      setLocationPending(false);
+      setNearbyMessage(error.code === 1 ? "Location access was not allowed. You can still choose an Atlas place or a point on the map." : "Your location could not be found. Choose an Atlas place or a point on the map instead.");
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 60000 });
+  }
+
+  useEffect(() => () => { locationRequest.current++; }, []);
+  useEffect(() => { if (mapContainer.current) mapContainer.current.style.cursor = pickingNearby ? "crosshair" : ""; if (map.current) map.current.getCanvas().style.cursor = pickingNearby ? "crosshair" : ""; }, [pickingNearby]);
+  useEffect(() => { if (location.hash === "#nearby") requestAnimationFrame(() => { document.getElementById("nearby")?.scrollIntoView({ block: "start" }); document.getElementById("nearby-place")?.focus({ preventScroll: true }); }); }, []);
+
+  const nearbyDistances = useMemo(() => new Map(nearbyOrigin ? featuredSites.map((site) => [site.id, distanceMiles(nearbyOrigin.coordinates, site.coordinates)] as const) : []), [nearbyOrigin]);
 
   const showCanalsideOutfall = useCallback(() => {
     if (!map.current) return;
@@ -95,7 +143,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   }, []);
 
   const filteredSites = useMemo(() => {
-    return featuredSites.filter((site) => {
+    const matches = featuredSites.filter((site) => {
       const matchesQuery = matchesSiteSearch(site, query, [categoryLabels[site.category]]);
       const matchesCounty = county === "all" || site.county === county;
       const matchesCategory =
@@ -107,7 +155,8 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
 
       return matchesQuery && matchesCounty && matchesCategory && matchesEvidence;
     });
-  }, [category, county, evidence, query]);
+    return nearbyOrigin ? nearbySites(matches, nearbyOrigin.coordinates, nearbyRadius).map((record) => record.site) : matches;
+  }, [category, county, evidence, query, nearbyOrigin, nearbyRadius]);
   const listedSites = filteredSites.slice(0, visibleSiteCount);
   const displayedSite =
     filteredSites.find((site) => site.id === selectedSite.id) ??
@@ -161,6 +210,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
             attribution:
               '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
           },
+          "nearby-search-area": { type: "geojson", data: nearbyCircle(null, 5) },
           "canalside-cleanup-boundaries": { type: "geojson", data: canalsideBoundaryUrl },
           "canalside-sewer-outfalls": { type: "geojson", data: canalsideOutfallUrl },
         },
@@ -171,6 +221,8 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
             source: "openStreetMap",
           },
           { id: "canalside-boundary-fill", type: "fill", source: "canalside-cleanup-boundaries", paint: { "fill-color": ["match", ["get", "SITECODE"], "C915406", "#dc6b23", "#277db3"], "fill-opacity": 0.2 } },
+          { id: "nearby-radius-fill", type: "fill", source: "nearby-search-area", paint: { "fill-color": "#62a8c0", "fill-opacity": .1 } },
+          { id: "nearby-radius-outline", type: "line", source: "nearby-search-area", paint: { "line-color": "#176c94", "line-width": 2, "line-dasharray": [3, 2] } },
           { id: "canalside-boundary-outline", type: "line", source: "canalside-cleanup-boundaries", paint: { "line-color": ["match", ["get", "SITECODE"], "C915406", "#a4400c", "#075b92"], "line-width": 3 } },
           { id: "canalside-outfall-point", type: "circle", source: "canalside-sewer-outfalls", paint: { "circle-radius": 8, "circle-color": "#7a2ba2", "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 } },
         ],
@@ -200,6 +252,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
       else setMapUnavailable(true);
     });
     mapInstance.on("click", "canalside-boundary-fill", (event) => {
+      if (pickingNearbyRef.current || event.originalEvent.defaultPrevented) return;
       const code = event.features?.[0]?.properties?.SITECODE;
       const site = featuredSites.find((record) => record.id === canalsideCodeToSite[code]);
       if (site) {
@@ -207,10 +260,15 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
         mapInstance.fitBounds(canalsideSiteBounds[site.id], { padding: 45, maxZoom: 16, duration: 600 });
       }
     });
-    mapInstance.on("click", "canalside-outfall-point", showCanalsideOutfall);
+    mapInstance.on("click", "canalside-outfall-point", (event) => { if (!pickingNearbyRef.current && !event.originalEvent.defaultPrevented) showCanalsideOutfall(); });
+    mapInstance.on("click", (event) => {
+      if (!pickingNearbyRef.current) return;
+      event.originalEvent.preventDefault();
+      beginNearby({ coordinates: [event.lngLat.lng, event.lngLat.lat], kind: "map", label: "Chosen map point" });
+    });
     for (const id of ["canalside-boundary-fill", "canalside-outfall-point"]) {
-      mapInstance.on("mouseenter", id, () => { mapInstance.getCanvas().style.cursor = "pointer"; });
-      mapInstance.on("mouseleave", id, () => { mapInstance.getCanvas().style.cursor = ""; });
+      mapInstance.on("mouseenter", id, () => { mapInstance.getCanvas().style.cursor = pickingNearbyRef.current ? "crosshair" : "pointer"; });
+      mapInstance.on("mouseleave", id, () => { mapInstance.getCanvas().style.cursor = pickingNearbyRef.current ? "crosshair" : ""; });
     }
     if (new URLSearchParams(window.location.search).get("map") === "canalside") {
       mapInstance.fitBounds(canalsideBounds, { padding: 40, maxZoom: 16, duration: 0 });
@@ -232,7 +290,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
       const element = marker.getElement();
       element.classList.add("atlas-native-marker");
       element.setAttribute("aria-label", `Show ${getPublicSiteName(site.name)}, ${site.municipality}`);
-      element.addEventListener("click", () => selectSite(site));
+      element.addEventListener("click", () => { if (!pickingNearbyRef.current) selectSite(site); });
       markerStore.set(site.id, marker);
     });
 
@@ -243,10 +301,29 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
       markerStore.forEach((marker) => marker.remove());
       markerStore.clear();
       agencyPopup.current?.remove();
+      nearbyMarker.current?.remove(); nearbyMarker.current = null;
       mapInstance.remove();
       map.current = null;
     };
-  }, [selectSite, showCanalsideOutfall, initialCommunity]);
+  }, [selectSite, showCanalsideOutfall, initialCommunity, beginNearby]);
+
+  useEffect(() => {
+    const instance = map.current;
+    if (!instance) return;
+    const draw = () => {
+      const area = nearbyCircle(nearbyOrigin?.coordinates ?? null, nearbyRadius);
+      (instance.getSource("nearby-search-area") as maplibregl.GeoJSONSource | undefined)?.setData(area);
+      nearbyMarker.current?.remove(); nearbyMarker.current = null;
+      if (!nearbyOrigin) return;
+      const element = document.createElement("div"); element.className = "nearby-origin-marker";
+      element.setAttribute("role", "img"); element.setAttribute("aria-label", "Nearby search starting point");
+      nearbyMarker.current = new maplibregl.Marker({ element }).setLngLat(nearbyOrigin.coordinates).addTo(instance);
+      const ring = area.features[0].geometry.coordinates[0];
+      instance.fitBounds([[Math.min(...ring.map((point) => point[0])), Math.min(...ring.map((point) => point[1]))], [Math.max(...ring.map((point) => point[0])), Math.max(...ring.map((point) => point[1]))]], { padding: 45, maxZoom: 14, duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650 });
+    };
+    if (instance.getSource("nearby-search-area")) draw(); else instance.once("load", draw);
+    return () => { instance.off("load", draw); };
+  }, [nearbyOrigin, nearbyRadius, initialCommunity]);
 
   useEffect(() => {
     const instance = map.current;
@@ -321,6 +398,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   }
 
   function clearFilters() {
+    clearNearby();
     setQuery("");
     setCounty("all");
     setCategory("all");
@@ -373,6 +451,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
             aria-label={`Interactive map of ${featuredSites.length} featured Western New York sites`}
           />
           <div className="atlas-map-legend" aria-label="Map pin colors">
+            {nearbyOrigin && <span><i style={{ background: "#176c94" }} /> Nearby search radius</span>}
             <span><i style={{ background: markerColors.cleanup }} /> Cleanup</span>
             <span><i style={{ background: markerColors.industry }} /> Industry</span>
             <span><i style={{ background: markerColors.waterway }} /> Waterway</span>
@@ -391,6 +470,21 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
         </div>
 
         <aside className="map-sidebar" aria-label="Featured places">
+          <fieldset className="nearby-controls" id="nearby">
+            <legend>Find nearby sites</legend>
+            <label htmlFor="nearby-place">Start from an Atlas place</label>
+            <select id="nearby-place" value={nearbyOrigin?.kind === "place" ? nearbyOrigin.label : ""} onChange={(event) => { const site = featuredSites.find((site) => site.id === event.target.value); if (site) beginNearby({ coordinates: site.coordinates, kind: "place", label: site.id }); else clearNearby(); }}>
+              <option value="">Choose a place or use the options below</option>
+              {nearbyPlaceOptions.map((site) => <option value={site.id} key={site.id}>{getPublicSiteName(site.name)} · {site.municipality}</option>)}
+            </select>
+            <div className="nearby-actions"><button type="button" onClick={useDeviceLocation} disabled={locationPending}>{locationPending ? "Finding location…" : "Use my location"}</button><button type="button" aria-pressed={pickingNearby} onClick={() => { locationRequest.current++; setLocationPending(false); const next = !pickingNearby; pickingNearbyRef.current = next; setPickingNearby(next); setNearbyMessage(next ? "Select a point on the map to start your nearby search." : ""); }}>Choose a point on map</button></div>
+            <label htmlFor="nearby-radius">Search radius</label>
+            <select id="nearby-radius" value={nearbyRadius} onChange={(event) => { const radius = Number(event.target.value); if (nearbyRadii.includes(radius as NearbyRadius)) { setNearbyRadius(radius as NearbyRadius); setVisibleSiteCount(SITE_LIST_PAGE_SIZE); } }}>{nearbyRadii.map((radius) => <option key={radius} value={radius}>{radius} {radius === 1 ? "mile" : "miles"}</option>)}</select>
+            {nearbyMessage && <p role="status">{nearbyMessage}</p>}
+            {nearbyOrigin && <div className="nearby-active" role="status"><strong>Within {nearbyRadius} {nearbyRadius === 1 ? "mile" : "miles"} of {nearbyOrigin.kind === "place" ? getPublicSiteName(featuredSites.find((site) => site.id === nearbyOrigin.label)?.name ?? "selected place") : nearbyOrigin.label}</strong><p>{filteredSites.length} matching records · nearest first</p>{nearbyOrigin.kind === "device" && nearbyOrigin.accuracyMeters !== undefined && <p>Device accuracy reported as about {Math.max(1, Math.round(nearbyOrigin.accuracyMeters))} metres.</p>}<button type="button" onClick={clearNearby}>Clear nearby search</button></div>}
+            <p className="nearby-explanation">Distances are straight-line estimates to map markers, not property edges or contamination boundaries. Some markers are approximate. The blue circle is a search area, not an exposure or safety zone. Filters below narrow these results.</p>
+            <details className="nearby-privacy"><summary>Location privacy</summary><p>Choose device location only if you want to share it with this open tab. Distance calculations run in your browser. The Atlas does not put your point in the URL, save it to browser storage or send it to analytics. It stays in this tab’s memory so you can return from a story; reload or clear the search to remove it. The basemap provider receives tile requests for the area you view. No address is sent to a geocoder.</p></details>
+          </fieldset>
           <div className="atlas-filters">
             <label htmlFor="atlas-search">Search places</label>
             <input
@@ -461,7 +555,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
               {(query ||
                 county !== "all" ||
                 category !== "all" ||
-                evidence !== "all") && (
+                evidence !== "all" || nearbyOrigin) && (
                 <button type="button" onClick={clearFilters}>
                   Clear filters
                 </button>
@@ -469,7 +563,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
             </p>
           </div>
           <p className="field-label">Choose a place</p>
-          <div className="map-site-list">
+          <div className={`map-site-list${nearbyOrigin ? " is-nearby" : ""}`}>
             {listedSites.map((site) => {
               const index = featuredSites.findIndex((record) => record.id === site.id);
 
@@ -485,16 +579,16 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
                   onMouseLeave={() => setHighlightedSiteId(null)}
                   aria-pressed={displayedSite.id === site.id}
                 >
-                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <span>{nearbyOrigin ? formatNearbyDistance(nearbyDistances.get(site.id) ?? 0) : String(index + 1).padStart(2, "0")}</span>
                   <span>
                     <strong>{getPublicSiteName(site.name)}</strong>
-                    <small>{site.municipality}</small>
+                    <small>{site.municipality}{nearbyOrigin && site.id === "leslie-street-asbestos-dump" ? " · approximate street reference" : ""}</small>
                   </span>
                 </button>
               );
             })}
             {filteredSites.length === 0 && (
-              <p className="map-empty">No places match these filters.</p>
+              <p className="map-empty">{nearbyOrigin ? "No Atlas records match this radius and these filters. Try a wider radius or clear a filter. Missing records do not establish the absence of contamination or exposure." : "No places match these filters."}</p>
             )}
             {listedSites.length < filteredSites.length && (
               <p className="map-result-count">Showing {listedSites.length} of {filteredSites.length} places</p>

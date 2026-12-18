@@ -3,6 +3,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import "./globals.css";
 import "./redesign.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
+import { NearbySearchProvider } from "@/components/nearby-search-context";
 
 import { SiteContactFooter } from "@/components/site-contact-footer";
 import { BackToTop } from "@/components/back-to-top";
@@ -76,7 +77,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">
           Skip to main content
         </a>
-        <div id="main-content">{children}</div>
+        <div id="main-content"><NearbySearchProvider>{children}</NearbySearchProvider></div>
         <BackToTop />
         <AnchorNavigation />
         <SiteContactFooter />

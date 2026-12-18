@@ -68,6 +68,6 @@ This snapshot covers Git-controlled material, not live external databases or age
 
 Scott should review navigation wording, homepage emphasis and the four summaries. No first-time reader or screen-reader user participated in this work, and no physical phone browser was tested. A full WCAG 2.2 AA audit, native browser zoom, broader remote-link review and real-device testing remain outstanding.
 
-Community pages, stable jurisdiction IDs, nearby-distance tools, geolocation, a glossary, full map-state persistence, additional imagery and template rollout beyond the four pilots are deferred. The original map's research controls remain available; no promise of new saved-state behavior is implied.
+Community pages, stable jurisdiction IDs, a glossary, full map-state persistence, additional imagery and template rollout beyond the four pilots are deferred. Nearby-distance tools and optional geolocation were subsequently added to the local preview; see `nearby-search-preview-review.md`. The original map's research controls remain available; no promise of full saved-state behavior is implied.
 
 Release still requires explicit owner approval. Before release, compare against the then-current production commit and incorporate newer research. Roll back presentation changes through this branch or rebuild the original commit; do not replace newer research with this baseline snapshot.
