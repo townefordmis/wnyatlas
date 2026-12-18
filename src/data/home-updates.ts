@@ -1,0 +1,7 @@
+import { researchUpdates } from "@/data/research-updates";
+export const updateAnchor=(update:{date:string;title:string})=>`${update.date}-${update.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/g,"")}`;
+export const homeUpdates=[
+ {title:"Cherry Farm — Is water reaching treatment again?",summary:"A blockage kept Sump 4 water from reaching treatment in late 2025. The records reviewed for the Atlas do not confirm restored flow after the May 2026 replacement plan.",href:"/sites/cherry-farm",originalTitles:["Cherry Farm: Sump 4 completion checked"]},
+ {title:"Where did the waste at ten Western New York sites come from?",summary:"Ten EPA response locations are now linked to map records. The cleanup records leave some waste origins unresolved; the Leslie Street marker remains an approximate historical street reference.",href:"/accountability?topic=EPA+removal+records#records",originalTitles:["Ten EPA removal locations verified and mapped","Ten EPA removal histories and unresolved waste origins"]},
+ {title:"Who raised the alarm, and what happened next?",summary:"Follow the warnings, government decisions and court cases behind regional pollution stories. The collection distinguishes allegations, findings, penalties, settlements and cleanup costs.",href:"/accountability",originalTitles:["Accountability: warnings, disclosure and consequences"]},
+].map(story=>({...story,originals:researchUpdates.filter(u=>story.originalTitles.includes(u.title))}));
