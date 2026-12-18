@@ -1,0 +1,28 @@
+{
+  "baselineCommit": "f28f2568583a3914720bee80aa70e658d9d35446",
+  "branch": "codex/community-pages",
+  "previewOnly": true,
+  "originalUrls": 497,
+  "previewUrls": 505,
+  "addedGuides": 7,
+  "addedDirectories": 1,
+  "originalProtectedFiles": 129,
+  "originalPlaceRecords": 235,
+  "preservationIssues": [],
+  "viewportWidths": [320, 390, 768, 1440],
+  "layoutsChecked": 36,
+  "browserJavaScriptErrors": [],
+  "geometryAndJurisdictionTestsPassed": true,
+  "interactiveMapTestsPassed": true,
+  "noJavaScriptMapsListsSourcesPassed": true,
+  "pointCounts": {
+    "buffalo": { "within": 47, "nearby": 49, "shared": 3, "review": 1 },
+    "hamburg": { "within": 3, "nearby": 26, "shared": 0, "review": 0 },
+    "lackawanna": { "within": 3, "nearby": 35, "shared": 0, "review": 0 },
+    "town-of-tonawanda": { "within": 20, "nearby": 52, "shared": 1, "review": 1 },
+    "city-of-tonawanda": { "within": 2, "nearby": 47, "shared": 1, "review": 2 },
+    "niagara-falls": { "within": 24, "nearby": 34, "shared": 2, "review": 0 },
+    "cheektowaga": { "within": 7, "nearby": 56, "shared": 2, "review": 0 }
+  },
+  "limitations": ["Administrative outlines are not parcel surveys", "Point counts do not represent full property or waterway footprints", "Near-edge and source-conflicting markers excluded from local totals", "No physical-phone, screen-reader or full accessibility audit", "No comprehensive revalidation of existing external citations"]
+}

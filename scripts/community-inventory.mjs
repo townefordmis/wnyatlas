@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import { createHash } from 'node:crypto';
+import path from 'node:path';
+import { registerHooks, createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+registerHooks({ resolve(specifier, context, next) { return next(specifier.startsWith('@/') ? pathToFileURL(path.resolve('src', specifier.slice(2) + '.ts')).href : specifier, context); } });
+const require = createRequire(import.meta.url), { featuredSites } = require('../src/data/featured-sites.ts');
+const { pointInCommunity, communityBoundaryMiles } = await import('../src/lib/community-geography.ts');
+const features = JSON.parse(fs.readFileSync('tmp/communities/census-boundaries.geojson', 'utf8')).features.filter((feature) => ['3602911000','3602931654','3602940189','3602975000','3602974166','3606351055','3602915011'].includes(feature.properties.GEOID));
+fs.writeFileSync('src/data/community-boundaries.json', JSON.stringify({ type: 'FeatureCollection', features: features.map((feature) => ({ ...feature, properties: { geoid: feature.properties.GEOID, name: feature.properties.NAME, center: [Number(feature.properties.INTPTLON), Number(feature.properties.INTPTLAT)] } })) }));
+const inventory = features.map((feature) => ({ name: feature.properties.NAME, id: feature.properties.GEOID, sites: featuredSites.filter((site) => pointInCommunity(site.coordinates, feature.geometry)).map((site) => ({ id: site.id, name: site.name, municipality: site.municipality, edgeMiles: communityBoundaryMiles(site.coordinates, feature.geometry), summary: site.summary })) }));
+fs.writeFileSync('research/community-boundary-provenance.json', JSON.stringify({ source: 'U.S. Census Bureau TIGERweb current county subdivisions', retrieved: '2026-12-18', sourceQuery: fs.readFileSync('tmp/communities/census-query-url.txt', 'utf8').trim(), coordinateSystem: 'EPSG:4326', geometrySimplified: false, originalResponseSha256: createHash('sha256').update(fs.readFileSync('tmp/communities/census-boundaries.geojson')).digest('hex'), features: features.map((feature) => ({ geoid: feature.properties.GEOID, name: feature.properties.NAME, geometrySha256: createHash('sha256').update(JSON.stringify(feature.geometry)).digest('hex') })) }, null, 2));
+fs.writeFileSync('tmp/communities/inventory.json', JSON.stringify(inventory, null, 2));
+for (const item of inventory) console.log(item.name, item.sites.length, JSON.stringify(item.sites.map(({id, municipality, edgeMiles}) => ({id,municipality,edgeMiles:Number(edgeMiles.toFixed(3))}))));
+for (const id of ['5565-river-road', 'chemical-leaman-tank-lines', 'mineral-springs-road-former-mgp']) console.log('Review source', JSON.stringify(featuredSites.find((site) => site.id === id)));

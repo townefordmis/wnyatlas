@@ -4,12 +4,15 @@ import { accountabilityStories } from "@/data/accountability";
 import { chemicalProfiles } from "@/data/chemicals";
 import { featuredSites } from "@/data/featured-sites";
 import { healthTopics, wnyCountyNames } from "@/data/health-platform";
+import { communities } from "@/data/communities";
 import { trails } from "@/data/trails";
 
 const BASE_URL = "https://www.wnyatlas.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const publicPages: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/communities`, changeFrequency: "monthly", priority: 0.85 },
+    ...communities.map((community) => ({ url: `${BASE_URL}/communities/${community.slug}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${BASE_URL}/accountability`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.9 },
     ...accountabilityStories.map((story) => ({ url: `${BASE_URL}/accountability/${story.id}`, lastModified: story.checkedDate, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${BASE_URL}/research/canalside`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },

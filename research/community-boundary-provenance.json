@@ -1,0 +1,45 @@
+{
+  "source": "U.S. Census Bureau TIGERweb current county subdivisions",
+  "retrieved": "2026-12-18",
+  "sourceQuery": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=STATE%3D%2736%27%20AND%20COUNTY%20IN%20%28%27029%27%2C%27063%27%29%20AND%20BASENAME%20IN%20%28%27Buffalo%27%2C%27Hamburg%27%2C%27Lackawanna%27%2C%27Tonawanda%27%2C%27Niagara%20Falls%27%2C%27Cheektowaga%27%29&outFields=*&returnGeometry=true&outSR=4326&f=geojson",
+  "coordinateSystem": "EPSG:4326",
+  "geometrySimplified": false,
+  "originalResponseSha256": "8f08772df279f1771ee67e3109a546b120557aa062f8ff44fb0cb64d7d373130",
+  "features": [
+    {
+      "geoid": "3602940189",
+      "name": "Lackawanna city",
+      "geometrySha256": "161c3eea01a6e25de35a2e18c3538df9768ea00aef9d66b8a9b2a07d582a1a24"
+    },
+    {
+      "geoid": "3602931654",
+      "name": "Hamburg town",
+      "geometrySha256": "20f948e9b83ea83609c49a0592069bafd76662da15b577994774dc5c69874f95"
+    },
+    {
+      "geoid": "3602911000",
+      "name": "Buffalo city",
+      "geometrySha256": "a5d2963176613e5d0f0fcbe66c2026622f517662ab1e70c3f30aa68a3b708082"
+    },
+    {
+      "geoid": "3602915011",
+      "name": "Cheektowaga town",
+      "geometrySha256": "e2e03c1b2338b310139d5c0176bc0e7bbc933de8a82f6b6a523b1385d7cabc14"
+    },
+    {
+      "geoid": "3602975000",
+      "name": "Tonawanda town",
+      "geometrySha256": "bd34d7496d9731591f272d930c9c458a6c1f966e102748adacbe882bafd8854c"
+    },
+    {
+      "geoid": "3602974166",
+      "name": "Tonawanda city",
+      "geometrySha256": "d1558d31785105d4351d555be28d6efae8c775df3c8a07e6023f53c90c0ea878"
+    },
+    {
+      "geoid": "3606351055",
+      "name": "Niagara Falls city",
+      "geometrySha256": "2bb74ff5e8b1cdaf3255f5d26c437c0a0693b79b7148bfda9b1b365bcfcdcd81"
+    }
+  ]
+}

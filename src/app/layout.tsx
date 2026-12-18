@@ -3,6 +3,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import "./globals.css";
 import "./redesign.css";
 import "./reading-layout.css";
+import "./communities.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
 import { NearbySearchProvider } from "@/components/nearby-search-context";
 
