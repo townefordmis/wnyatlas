@@ -1,0 +1,5464 @@
+{
+  "reviewed": "2026-12-18",
+  "baseline": "3f97614ec91fab1b3595c57fe39f68fa052a696e",
+  "method": "Inside means a mapped point within the cited administrative boundary, not an entire property. Seven existing guides retain their own county/Census boundary rules, five-mile nearby lists and review queue. Explicit multi-place wording supports wider-area context only. Unresolved legacy labels remain available verbatim. Point geometry does not prove contamination or jurisdiction of a whole waterway.",
+  "communities": [
+    {
+      "id": "3600379103",
+      "name": "Wellsville (town)",
+      "baseName": "Wellsville",
+      "kind": "Town",
+      "county": "Allegany",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Wellsville"
+      ],
+      "associations": [
+        {
+          "id": "sinclair-refinery-wellsville",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600902759",
+      "name": "Ashford (town)",
+      "baseName": "Ashford",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Ashford"
+      ],
+      "associations": [
+        {
+          "id": "west-valley",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3613024",
+      "name": "Cattaraugus (village)",
+      "baseName": "Cattaraugus",
+      "kind": "Village",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Village of Cattaraugus"
+      ],
+      "associations": [
+        {
+          "id": "bush-industries-cattaraugus",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600919840",
+      "name": "Dayton (town)",
+      "baseName": "Dayton",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Dayton / Markhams"
+      ],
+      "associations": [
+        {
+          "id": "peter-cooper-markhams",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3600924031",
+      "name": "Ellicottville (town)",
+      "baseName": "Ellicottville",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Ellicottville"
+      ],
+      "associations": [
+        {
+          "id": "former-signore",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3624020",
+      "name": "Ellicottville (village)",
+      "baseName": "Ellicottville",
+      "kind": "Village",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Ellicottville"
+      ],
+      "associations": [
+        {
+          "id": "former-signore",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3629630",
+      "name": "Gowanda (village)",
+      "baseName": "Gowanda",
+      "kind": "Village",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Gowanda"
+      ],
+      "associations": [
+        {
+          "id": "peter-cooper-gowanda",
+          "status": "inside"
+        },
+        {
+          "id": "moench-tanning-gowanda",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600937825",
+      "name": "Ischua (town)",
+      "baseName": "Ischua",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Town of Ischua"
+      ],
+      "associations": [
+        {
+          "id": "farwell-road-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "ischua-landfill",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600942840",
+      "name": "Little Valley (town)",
+      "baseName": "Little Valley",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Little Valley–Salamanca corridor"
+      ],
+      "associations": [
+        {
+          "id": "little-valley-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3642829",
+      "name": "Little Valley (village)",
+      "baseName": "Little Valley",
+      "kind": "Village",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Little Valley–Salamanca corridor"
+      ],
+      "associations": [
+        {
+          "id": "little-valley-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3600944237",
+      "name": "Machias (town)",
+      "baseName": "Machias",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Machias"
+      ],
+      "associations": [
+        {
+          "id": "machias-gravel-pit",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600954716",
+      "name": "Olean (city)",
+      "baseName": "Olean",
+      "kind": "City",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Olean",
+        "Olean / Portville"
+      ],
+      "associations": [
+        {
+          "id": "olean-well-field-superfund",
+          "status": "wider area"
+        },
+        {
+          "id": "olean-refinery-river-street",
+          "status": "inside"
+        },
+        {
+          "id": "olean-refinery-homer-street",
+          "status": "inside"
+        },
+        {
+          "id": "alcas-cutlery",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600954727",
+      "name": "Olean (town)",
+      "baseName": "Olean",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Olean",
+        "Olean / Portville"
+      ],
+      "associations": [
+        {
+          "id": "olean-well-field-superfund",
+          "status": "wider area"
+        },
+        {
+          "id": "oregon-road-site",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600959509",
+      "name": "Portville (town)",
+      "baseName": "Portville",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Olean / Portville"
+      ],
+      "associations": [
+        {
+          "id": "olean-well-field-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3600960587",
+      "name": "Randolph (town)",
+      "baseName": "Randolph",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Randolph"
+      ],
+      "associations": [
+        {
+          "id": "former-randolph-foundry",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600964749",
+      "name": "Salamanca (city)",
+      "baseName": "Salamanca",
+      "kind": "City",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Little Valley–Salamanca corridor",
+        "Salamanca"
+      ],
+      "associations": [
+        {
+          "id": "salamanca-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "little-valley-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3600964760",
+      "name": "Salamanca (town)",
+      "baseName": "Salamanca",
+      "kind": "Town",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Little Valley–Salamanca corridor",
+        "Salamanca"
+      ],
+      "associations": [
+        {
+          "id": "little-valley-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3601312639",
+      "name": "Carroll (town)",
+      "baseName": "Carroll",
+      "kind": "Town",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Frewsburg / Town of Carroll"
+      ],
+      "associations": [
+        {
+          "id": "carroll-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "keywell-vac-air-frewsburg",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3601316595",
+      "name": "Clymer (town)",
+      "baseName": "Clymer",
+      "kind": "Town",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "French Creek / Clymer"
+      ],
+      "associations": [
+        {
+          "id": "tennessee-gas-station-224",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3601321105",
+      "name": "Dunkirk (city)",
+      "baseName": "Dunkirk",
+      "kind": "City",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Dunkirk"
+      ],
+      "associations": [
+        {
+          "id": "dunkirk-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "altech-specialty-steel",
+          "status": "inside"
+        },
+        {
+          "id": "former-roblin-steel-dunkirk",
+          "status": "inside"
+        },
+        {
+          "id": "special-metals-dunkirk",
+          "status": "inside"
+        },
+        {
+          "id": "marsh-valve-dunkirk",
+          "status": "inside"
+        },
+        {
+          "id": "former-niagara-motors-dunkirk",
+          "status": "inside"
+        },
+        {
+          "id": "closed-alumax-extrusions",
+          "status": "inside"
+        },
+        {
+          "id": "former-dunkirk-steam-station",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3625164",
+      "name": "Falconer (village)",
+      "baseName": "Falconer",
+      "kind": "Village",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Falconer"
+      ],
+      "associations": [
+        {
+          "id": "dowcraft-south-dow-street",
+          "status": "inside"
+        },
+        {
+          "id": "ellison-bronze-company",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3601327606",
+      "name": "French Creek (town)",
+      "baseName": "French Creek",
+      "kind": "Town",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "French Creek / Clymer"
+      ],
+      "associations": [
+        {
+          "id": "tennessee-gas-station-224",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3601338264",
+      "name": "Jamestown (city)",
+      "baseName": "Jamestown",
+      "kind": "City",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Jamestown"
+      ],
+      "associations": [
+        {
+          "id": "jamestown-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "weber-knapp-company",
+          "status": "inside"
+        },
+        {
+          "id": "dc-rollforms-proto-tool",
+          "status": "inside"
+        },
+        {
+          "id": "former-cb-dry-cleaners",
+          "status": "inside"
+        },
+        {
+          "id": "essex-hope-site",
+          "status": "inside"
+        },
+        {
+          "id": "former-jamestown-city-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "gateway-lofts-chautauqua-hardware",
+          "status": "inside"
+        },
+        {
+          "id": "jamestown-brewery-brownfield",
+          "status": "inside"
+        },
+        {
+          "id": "pelican-manufacturing-jamestown",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3641069",
+      "name": "Lakewood (village)",
+      "baseName": "Lakewood",
+      "kind": "Village",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lakewood"
+      ],
+      "associations": [
+        {
+          "id": "lexington-machining",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3646239",
+      "name": "Mayville (village)",
+      "baseName": "Mayville",
+      "kind": "Village",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Mayville"
+      ],
+      "associations": [
+        {
+          "id": "mayville-pfas-site",
+          "status": "inside"
+        },
+        {
+          "id": "standard-portable-mayville",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3601358981",
+      "name": "Pomfret (town)",
+      "baseName": "Pomfret",
+      "kind": "Town",
+      "county": "Chautauqua",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Pomfret"
+      ],
+      "associations": [
+        {
+          "id": "dunkirk-fly-ash-landfill",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3600441",
+      "name": "Akron (village)",
+      "baseName": "Akron",
+      "kind": "Village",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Akron / Town of Newstead"
+      ],
+      "associations": [
+        {
+          "id": "houdaille-strippit-landfill",
+          "status": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "3602902000",
+      "name": "Amherst (town)",
+      "baseName": "Amherst",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Amherst",
+        "Williamsville / Town of Amherst"
+      ],
+      "associations": [
+        {
+          "id": "williamsville-water-mills",
+          "status": "wider area"
+        },
+        {
+          "id": "billy-wilson-park-hopkins-road-dump",
+          "status": "inside"
+        },
+        {
+          "id": "amherst-central-park-westwood-country-club",
+          "status": "inside"
+        },
+        {
+          "id": "330-maple-road-buffalo-shooting-club",
+          "status": "inside"
+        },
+        {
+          "id": "former-gleasons-nursery",
+          "status": "inside"
+        },
+        {
+          "id": "northtown-plaza-former-dry-cleaner",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606849",
+      "name": "Blasdell (village)",
+      "baseName": "Blasdell",
+      "kind": "Village",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Blasdell"
+      ],
+      "associations": [
+        {
+          "id": "jonnies-porta-signs",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3602907894",
+      "name": "Brant (town)",
+      "baseName": "Brant",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Brant"
+      ],
+      "associations": [
+        {
+          "id": "wide-beach-development",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3602911000",
+      "name": "Buffalo (city)",
+      "baseName": "Buffalo",
+      "kind": "City",
+      "county": "Erie",
+      "guide": "/communities/buffalo",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Buffalo",
+        "Buffalo and Tonawanda"
+      ],
+      "associations": [
+        {
+          "id": "1440-main-street",
+          "status": "inside"
+        },
+        {
+          "id": "1660-niagara-street-sediment",
+          "status": "inside"
+        },
+        {
+          "id": "1827-fillmore-former-quarry",
+          "status": "inside"
+        },
+        {
+          "id": "379-genesee-street",
+          "status": "inside"
+        },
+        {
+          "id": "59-memorial-drive",
+          "status": "inside"
+        },
+        {
+          "id": "619-exchange-street",
+          "status": "inside"
+        },
+        {
+          "id": "837-bailey-jj-auto-parts",
+          "status": "inside"
+        },
+        {
+          "id": "alltift-landfill-ramco-steel",
+          "status": "inside"
+        },
+        {
+          "id": "bengart-memel",
+          "status": "inside"
+        },
+        {
+          "id": "bestway-cleaners",
+          "status": "inside"
+        },
+        {
+          "id": "black-rock-canal",
+          "status": "inside"
+        },
+        {
+          "id": "bliss-laughlin-steel",
+          "status": "inside"
+        },
+        {
+          "id": "buffalo-color",
+          "status": "inside"
+        },
+        {
+          "id": "buffalo-color-area-e-field",
+          "status": "inside"
+        },
+        {
+          "id": "buffalo-gas-light-tonawanda-street",
+          "status": "inside"
+        },
+        {
+          "id": "buffalo-river",
+          "status": "inside"
+        },
+        {
+          "id": "buffalo-weaving-belting",
+          "status": "inside"
+        },
+        {
+          "id": "canalside-heritage-point",
+          "status": "inside"
+        },
+        {
+          "id": "canalside-north-aud-block",
+          "status": "inside"
+        },
+        {
+          "id": "curtiss-malt-house",
+          "status": "inside"
+        },
+        {
+          "id": "former-buffalo-china",
+          "status": "inside"
+        },
+        {
+          "id": "former-buffalo-forge-property",
+          "status": "inside"
+        },
+        {
+          "id": "west-genesee-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "exxonmobil-former-buffalo-terminal",
+          "status": "inside"
+        },
+        {
+          "id": "former-american-axle-east-delavan",
+          "status": "inside"
+        },
+        {
+          "id": "pierce-arrow-manufacturing-complex",
+          "status": "inside"
+        },
+        {
+          "id": "republic-steel",
+          "status": "inside"
+        },
+        {
+          "id": "former-trico-plant",
+          "status": "inside"
+        },
+        {
+          "id": "hopkins-avenue-abandoned-trailer",
+          "status": "inside"
+        },
+        {
+          "id": "iroquois-gas-westwood",
+          "status": "inside"
+        },
+        {
+          "id": "katherine-street-peninsula",
+          "status": "inside"
+        },
+        {
+          "id": "lasalle-reservoir-quarry-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "leslie-street-asbestos-dump",
+          "status": "inside"
+        },
+        {
+          "id": "lorrain-buffalo-pesticide",
+          "status": "inside"
+        },
+        {
+          "id": "main-hertel-the-rails",
+          "status": "inside"
+        },
+        {
+          "id": "marine-drive-apartments-east-pfas",
+          "status": "inside"
+        },
+        {
+          "id": "mcdougall-kellogg-elk-street",
+          "status": "inside"
+        },
+        {
+          "id": "michael-heyman-east-ferry",
+          "status": "inside"
+        },
+        {
+          "id": "outer-harbor-greenbelt",
+          "status": "inside"
+        },
+        {
+          "id": "pratt-lambert-scajaquada",
+          "status": "inside"
+        },
+        {
+          "id": "pratt-letchworth-foundry",
+          "status": "inside"
+        },
+        {
+          "id": "pvs-chemicals-buffalo",
+          "status": "inside"
+        },
+        {
+          "id": "swan-chicago-streets-brownfield",
+          "status": "inside"
+        },
+        {
+          "id": "tifft-nature-preserve",
+          "status": "inside"
+        },
+        {
+          "id": "times-beach-disposal-site",
+          "status": "inside"
+        },
+        {
+          "id": "union-ship-canal-hanna-furnace",
+          "status": "inside"
+        },
+        {
+          "id": "vibratech",
+          "status": "inside"
+        },
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "niagara-river-waterway",
+          "status": "wider area"
+        },
+        {
+          "id": "morgan-materials",
+          "status": "wider area"
+        },
+        {
+          "id": "mineral-springs-road-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-forge",
+          "status": "nearby"
+        },
+        {
+          "id": "fmc-peroxychem-evonik-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "lackawanna-incinerator",
+          "status": "nearby"
+        },
+        {
+          "id": "dupont-yerkes",
+          "status": "nearby"
+        },
+        {
+          "id": "bethlehem-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "strawberry-island-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "dunlop-disposal-sites",
+          "status": "nearby"
+        },
+        {
+          "id": "3m-o-cel-o-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "polymer-applications",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-landfill-fusrap-vicinity",
+          "status": "nearby"
+        },
+        {
+          "id": "motor-frog-islands-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-transformer-cheektowaga",
+          "status": "nearby"
+        },
+        {
+          "id": "two-mile-creek-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "northtown-plaza-former-dry-cleaner",
+          "status": "nearby"
+        },
+        {
+          "id": "smokes-creek-bethlehem-corridor",
+          "status": "nearby"
+        },
+        {
+          "id": "huntley-generating-station",
+          "status": "nearby"
+        },
+        {
+          "id": "3701-river-road",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-coke",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-plastics",
+          "status": "nearby"
+        },
+        {
+          "id": "ashland-1-refinery-site",
+          "status": "nearby"
+        },
+        {
+          "id": "roblin-steel-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "jonnies-porta-signs",
+          "status": "nearby"
+        },
+        {
+          "id": "amherst-central-park-westwood-country-club",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-harbor-cdf-4",
+          "status": "nearby"
+        },
+        {
+          "id": "ead-metallurgy-americium",
+          "status": "nearby"
+        },
+        {
+          "id": "seaway-site",
+          "status": "nearby"
+        },
+        {
+          "id": "linde-air-products",
+          "status": "nearby"
+        },
+        {
+          "id": "bisonite-paint-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "ashland-2-fusrap-site",
+          "status": "nearby"
+        },
+        {
+          "id": "5565-river-road",
+          "status": "nearby"
+        },
+        {
+          "id": "cherry-farm",
+          "status": "nearby"
+        },
+        {
+          "id": "southtowns-awtf-ash-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "330-maple-road-buffalo-shooting-club",
+          "status": "nearby"
+        },
+        {
+          "id": "spaulding-fibre-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "former-gleasons-nursery",
+          "status": "nearby"
+        },
+        {
+          "id": "williamsville-water-mills",
+          "status": "nearby"
+        },
+        {
+          "id": "woodlawn-beach",
+          "status": "nearby"
+        },
+        {
+          "id": "union-road-gardenville-yard",
+          "status": "nearby"
+        },
+        {
+          "id": "chemical-leaman-tank-lines",
+          "status": "nearby"
+        },
+        {
+          "id": "westinghouse-cheektowaga",
+          "status": "nearby"
+        },
+        {
+          "id": "land-reclamation-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "gastown-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "remington-rand-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "nearby"
+        },
+        {
+          "id": "webb-road-grand-island",
+          "status": "nearby"
+        },
+        {
+          "id": "booth-oil-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "depew-village-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "pfohl-brothers-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "former-nl-industries-foundry",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3602915011",
+      "name": "Cheektowaga (town)",
+      "baseName": "Cheektowaga",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": "/communities/cheektowaga",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Cheektowaga",
+        "Lancaster / Depew / Cheektowaga",
+        "Lancaster, Depew, Cheektowaga, and Buffalo"
+      ],
+      "associations": [
+        {
+          "id": "depew-village-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "former-nl-industries-foundry",
+          "status": "inside"
+        },
+        {
+          "id": "land-reclamation-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-transformer-cheektowaga",
+          "status": "inside"
+        },
+        {
+          "id": "pfohl-brothers-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "union-road-gardenville-yard",
+          "status": "inside"
+        },
+        {
+          "id": "westinghouse-cheektowaga",
+          "status": "inside"
+        },
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "wider area"
+        },
+        {
+          "id": "837-bailey-jj-auto-parts",
+          "status": "nearby"
+        },
+        {
+          "id": "williamsville-water-mills",
+          "status": "nearby"
+        },
+        {
+          "id": "mineral-springs-road-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "leslie-street-asbestos-dump",
+          "status": "nearby"
+        },
+        {
+          "id": "lorrain-buffalo-pesticide",
+          "status": "nearby"
+        },
+        {
+          "id": "former-american-axle-east-delavan",
+          "status": "nearby"
+        },
+        {
+          "id": "bestway-cleaners",
+          "status": "nearby"
+        },
+        {
+          "id": "lasalle-reservoir-quarry-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-china",
+          "status": "nearby"
+        },
+        {
+          "id": "michael-heyman-east-ferry",
+          "status": "nearby"
+        },
+        {
+          "id": "59-memorial-drive",
+          "status": "nearby"
+        },
+        {
+          "id": "bengart-memel",
+          "status": "nearby"
+        },
+        {
+          "id": "mcdougall-kellogg-elk-street",
+          "status": "nearby"
+        },
+        {
+          "id": "main-hertel-the-rails",
+          "status": "nearby"
+        },
+        {
+          "id": "1827-fillmore-former-quarry",
+          "status": "nearby"
+        },
+        {
+          "id": "vibratech",
+          "status": "nearby"
+        },
+        {
+          "id": "exxonmobil-former-buffalo-terminal",
+          "status": "nearby"
+        },
+        {
+          "id": "amherst-central-park-westwood-country-club",
+          "status": "nearby"
+        },
+        {
+          "id": "former-gleasons-nursery",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color-area-e-field",
+          "status": "nearby"
+        },
+        {
+          "id": "bliss-laughlin-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "republic-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "pvs-chemicals-buffalo",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color",
+          "status": "nearby"
+        },
+        {
+          "id": "northtown-plaza-former-dry-cleaner",
+          "status": "nearby"
+        },
+        {
+          "id": "hopkins-avenue-abandoned-trailer",
+          "status": "nearby"
+        },
+        {
+          "id": "alltift-landfill-ramco-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "619-exchange-street",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-forge-property",
+          "status": "nearby"
+        },
+        {
+          "id": "katherine-street-peninsula",
+          "status": "nearby"
+        },
+        {
+          "id": "379-genesee-street",
+          "status": "nearby"
+        },
+        {
+          "id": "swan-chicago-streets-brownfield",
+          "status": "nearby"
+        },
+        {
+          "id": "1440-main-street",
+          "status": "nearby"
+        },
+        {
+          "id": "330-maple-road-buffalo-shooting-club",
+          "status": "nearby"
+        },
+        {
+          "id": "former-trico-plant",
+          "status": "nearby"
+        },
+        {
+          "id": "tifft-nature-preserve",
+          "status": "nearby"
+        },
+        {
+          "id": "union-ship-canal-hanna-furnace",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-river",
+          "status": "nearby"
+        },
+        {
+          "id": "lackawanna-incinerator",
+          "status": "nearby"
+        },
+        {
+          "id": "pierce-arrow-manufacturing-complex",
+          "status": "nearby"
+        },
+        {
+          "id": "lancaster-sanitary-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "canalside-north-aud-block",
+          "status": "nearby"
+        },
+        {
+          "id": "canalside-heritage-point",
+          "status": "nearby"
+        },
+        {
+          "id": "marine-drive-apartments-east-pfas",
+          "status": "nearby"
+        },
+        {
+          "id": "times-beach-disposal-site",
+          "status": "nearby"
+        },
+        {
+          "id": "billy-wilson-park-hopkins-road-dump",
+          "status": "nearby"
+        },
+        {
+          "id": "west-genesee-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-weaving-belting",
+          "status": "nearby"
+        },
+        {
+          "id": "outer-harbor-greenbelt",
+          "status": "nearby"
+        },
+        {
+          "id": "clean-harbors-bdt-clarence",
+          "status": "nearby"
+        },
+        {
+          "id": "bethlehem-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "morgan-materials",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-letchworth-foundry",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-lambert-scajaquada",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-gas-light-tonawanda-street",
+          "status": "nearby"
+        },
+        {
+          "id": "1660-niagara-street-sediment",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3602915825",
+      "name": "Clarence (town)",
+      "baseName": "Clarence",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Clarence",
+        "Lancaster and Clarence"
+      ],
+      "associations": [
+        {
+          "id": "lancaster-sanitary-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "clean-harbors-bdt-clarence",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3620313",
+      "name": "Depew (village)",
+      "baseName": "Depew",
+      "kind": "Village",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Depew",
+        "Lancaster / Depew / Cheektowaga",
+        "Lancaster, Depew, Cheektowaga, and Buffalo"
+      ],
+      "associations": [
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "wider area"
+        },
+        {
+          "id": "depew-village-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "former-nl-industries-foundry",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3602923415",
+      "name": "Eden (town)",
+      "baseName": "Eden",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Eden"
+      ],
+      "associations": [
+        {
+          "id": "tennessee-gas-station-229",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3602929828",
+      "name": "Grand Island (town)",
+      "baseName": "Grand Island",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Grand Island",
+        "Grand Island / Niagara River"
+      ],
+      "associations": [
+        {
+          "id": "pettit-flume-durez-outfall",
+          "status": "inside"
+        },
+        {
+          "id": "webb-road-grand-island",
+          "status": "inside"
+        },
+        {
+          "id": "motor-frog-islands-restoration",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3602931654",
+      "name": "Hamburg (town)",
+      "baseName": "Hamburg",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": "/communities/hamburg",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Hamburg"
+      ],
+      "associations": [
+        {
+          "id": "hamburg-landfill-former-nike-launch-area",
+          "status": "inside"
+        },
+        {
+          "id": "jonnies-porta-signs",
+          "status": "inside"
+        },
+        {
+          "id": "southtowns-awtf-ash-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "smokes-creek-bethlehem-corridor",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-harbor-cdf-4",
+          "status": "nearby"
+        },
+        {
+          "id": "woodlawn-beach",
+          "status": "nearby"
+        },
+        {
+          "id": "lackawanna-incinerator",
+          "status": "nearby"
+        },
+        {
+          "id": "bethlehem-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "tennessee-gas-station-229",
+          "status": "nearby"
+        },
+        {
+          "id": "outer-harbor-greenbelt",
+          "status": "nearby"
+        },
+        {
+          "id": "union-ship-canal-hanna-furnace",
+          "status": "nearby"
+        },
+        {
+          "id": "alltift-landfill-ramco-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "bliss-laughlin-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "tifft-nature-preserve",
+          "status": "nearby"
+        },
+        {
+          "id": "hopkins-avenue-abandoned-trailer",
+          "status": "nearby"
+        },
+        {
+          "id": "republic-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "bestway-cleaners",
+          "status": "nearby"
+        },
+        {
+          "id": "katherine-street-peninsula",
+          "status": "nearby"
+        },
+        {
+          "id": "mineral-springs-road-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-river",
+          "status": "nearby"
+        },
+        {
+          "id": "pvs-chemicals-buffalo",
+          "status": "nearby"
+        },
+        {
+          "id": "mcdougall-kellogg-elk-street",
+          "status": "nearby"
+        },
+        {
+          "id": "exxonmobil-former-buffalo-terminal",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color-area-e-field",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-china",
+          "status": "nearby"
+        },
+        {
+          "id": "times-beach-disposal-site",
+          "status": "nearby"
+        },
+        {
+          "id": "619-exchange-street",
+          "status": "nearby"
+        },
+        {
+          "id": "bengart-memel",
+          "status": "nearby"
+        },
+        {
+          "id": "837-bailey-jj-auto-parts",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3602940189",
+      "name": "Lackawanna (city)",
+      "baseName": "Lackawanna",
+      "kind": "City",
+      "county": "Erie",
+      "guide": "/communities/lackawanna",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lackawanna"
+      ],
+      "associations": [
+        {
+          "id": "bethlehem-steel",
+          "status": "inside"
+        },
+        {
+          "id": "lackawanna-incinerator",
+          "status": "inside"
+        },
+        {
+          "id": "smokes-creek-bethlehem-corridor",
+          "status": "inside"
+        },
+        {
+          "id": "outer-harbor-greenbelt",
+          "status": "nearby"
+        },
+        {
+          "id": "union-ship-canal-hanna-furnace",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-harbor-cdf-4",
+          "status": "nearby"
+        },
+        {
+          "id": "jonnies-porta-signs",
+          "status": "nearby"
+        },
+        {
+          "id": "alltift-landfill-ramco-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "bliss-laughlin-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "tifft-nature-preserve",
+          "status": "nearby"
+        },
+        {
+          "id": "woodlawn-beach",
+          "status": "nearby"
+        },
+        {
+          "id": "hopkins-avenue-abandoned-trailer",
+          "status": "nearby"
+        },
+        {
+          "id": "southtowns-awtf-ash-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "republic-steel",
+          "status": "nearby"
+        },
+        {
+          "id": "bestway-cleaners",
+          "status": "nearby"
+        },
+        {
+          "id": "katherine-street-peninsula",
+          "status": "nearby"
+        },
+        {
+          "id": "mineral-springs-road-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-river",
+          "status": "nearby"
+        },
+        {
+          "id": "pvs-chemicals-buffalo",
+          "status": "nearby"
+        },
+        {
+          "id": "mcdougall-kellogg-elk-street",
+          "status": "nearby"
+        },
+        {
+          "id": "exxonmobil-former-buffalo-terminal",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-color-area-e-field",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-china",
+          "status": "nearby"
+        },
+        {
+          "id": "times-beach-disposal-site",
+          "status": "nearby"
+        },
+        {
+          "id": "619-exchange-street",
+          "status": "nearby"
+        },
+        {
+          "id": "837-bailey-jj-auto-parts",
+          "status": "nearby"
+        },
+        {
+          "id": "bengart-memel",
+          "status": "nearby"
+        },
+        {
+          "id": "canalside-heritage-point",
+          "status": "nearby"
+        },
+        {
+          "id": "canalside-north-aud-block",
+          "status": "nearby"
+        },
+        {
+          "id": "marine-drive-apartments-east-pfas",
+          "status": "nearby"
+        },
+        {
+          "id": "swan-chicago-streets-brownfield",
+          "status": "nearby"
+        },
+        {
+          "id": "west-genesee-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "59-memorial-drive",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-forge-property",
+          "status": "nearby"
+        },
+        {
+          "id": "379-genesee-street",
+          "status": "nearby"
+        },
+        {
+          "id": "union-road-gardenville-yard",
+          "status": "nearby"
+        },
+        {
+          "id": "former-trico-plant",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3602941146",
+      "name": "Lancaster (town)",
+      "baseName": "Lancaster",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lancaster / Depew / Cheektowaga",
+        "Lancaster and Clarence",
+        "Lancaster, Depew, Cheektowaga, and Buffalo"
+      ],
+      "associations": [
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "lancaster-sanitary-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3602950716",
+      "name": "Newstead (town)",
+      "baseName": "Newstead",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Akron / Town of Newstead"
+      ],
+      "associations": [
+        {
+          "id": "houdaille-strippit-landfill",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3602965277",
+      "name": "Sardinia (town)",
+      "baseName": "Sardinia",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Sardinia / Chaffee"
+      ],
+      "associations": [
+        {
+          "id": "chaffee-landfill",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3602974166",
+      "name": "Tonawanda (city)",
+      "baseName": "Tonawanda",
+      "kind": "City",
+      "county": "Erie",
+      "guide": "/communities/city-of-tonawanda",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Buffalo and Tonawanda",
+        "City of Tonawanda",
+        "Tonawanda",
+        "Tonawanda / Niagara River",
+        "Town of Tonawanda"
+      ],
+      "associations": [
+        {
+          "id": "chemical-leaman-tank-lines",
+          "status": "inside"
+        },
+        {
+          "id": "gastown-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "spaulding-fibre-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-river-waterway",
+          "status": "wider area"
+        },
+        {
+          "id": "5565-river-road",
+          "status": "nearby"
+        },
+        {
+          "id": "remington-rand-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "ead-metallurgy-americium",
+          "status": "nearby"
+        },
+        {
+          "id": "bisonite-paint-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "ashland-2-fusrap-site",
+          "status": "nearby"
+        },
+        {
+          "id": "linde-air-products",
+          "status": "nearby"
+        },
+        {
+          "id": "seaway-site",
+          "status": "nearby"
+        },
+        {
+          "id": "booth-oil-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "two-mile-creek-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "ashland-1-refinery-site",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-landfill-fusrap-vicinity",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-coke",
+          "status": "nearby"
+        },
+        {
+          "id": "durez-occidental-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "3m-o-cel-o-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "cherry-farm",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-plastics",
+          "status": "nearby"
+        },
+        {
+          "id": "huntley-generating-station",
+          "status": "nearby"
+        },
+        {
+          "id": "dunlop-disposal-sites",
+          "status": "nearby"
+        },
+        {
+          "id": "3701-river-road",
+          "status": "nearby"
+        },
+        {
+          "id": "tonawanda-forge",
+          "status": "nearby"
+        },
+        {
+          "id": "roblin-steel-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "polymer-applications",
+          "status": "nearby"
+        },
+        {
+          "id": "gratwick-riverside-park",
+          "status": "nearby"
+        },
+        {
+          "id": "northtown-plaza-former-dry-cleaner",
+          "status": "nearby"
+        },
+        {
+          "id": "webb-road-grand-island",
+          "status": "nearby"
+        },
+        {
+          "id": "fmc-peroxychem-evonik-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "motor-frog-islands-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "pettit-flume-durez-outfall",
+          "status": "nearby"
+        },
+        {
+          "id": "dupont-yerkes",
+          "status": "nearby"
+        },
+        {
+          "id": "330-maple-road-buffalo-shooting-club",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-county-refuse",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-sanitation-nash-road-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "morgan-materials",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-weaving-belting",
+          "status": "nearby"
+        },
+        {
+          "id": "main-hertel-the-rails",
+          "status": "nearby"
+        },
+        {
+          "id": "pierce-arrow-manufacturing-complex",
+          "status": "nearby"
+        },
+        {
+          "id": "strawberry-island-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "lasalle-reservoir-quarry-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-letchworth-foundry",
+          "status": "nearby"
+        },
+        {
+          "id": "amherst-central-park-westwood-country-club",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-lambert-scajaquada",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-gas-light-tonawanda-street",
+          "status": "nearby"
+        },
+        {
+          "id": "1660-niagara-street-sediment",
+          "status": "nearby"
+        },
+        {
+          "id": "iroquois-gas-westwood",
+          "status": "nearby"
+        },
+        {
+          "id": "black-rock-canal",
+          "status": "nearby"
+        },
+        {
+          "id": "frontier-chemical-pendleton",
+          "status": "nearby"
+        },
+        {
+          "id": "griffon-park-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "lorrain-buffalo-pesticide",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3602975000",
+      "name": "Tonawanda (town)",
+      "baseName": "Tonawanda",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": "/communities/town-of-tonawanda",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Buffalo and Tonawanda",
+        "City of Tonawanda",
+        "Tonawanda",
+        "Tonawanda / Niagara River",
+        "Town of Tonawanda"
+      ],
+      "associations": [
+        {
+          "id": "3701-river-road",
+          "status": "inside"
+        },
+        {
+          "id": "3m-o-cel-o-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "5565-river-road",
+          "status": "inside"
+        },
+        {
+          "id": "ashland-1-refinery-site",
+          "status": "inside"
+        },
+        {
+          "id": "ashland-2-fusrap-site",
+          "status": "inside"
+        },
+        {
+          "id": "bisonite-paint-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "dunlop-disposal-sites",
+          "status": "inside"
+        },
+        {
+          "id": "ead-metallurgy-americium",
+          "status": "inside"
+        },
+        {
+          "id": "huntley-generating-station",
+          "status": "inside"
+        },
+        {
+          "id": "polymer-applications",
+          "status": "inside"
+        },
+        {
+          "id": "tonawanda-coke",
+          "status": "inside"
+        },
+        {
+          "id": "linde-air-products",
+          "status": "inside"
+        },
+        {
+          "id": "cherry-farm",
+          "status": "inside"
+        },
+        {
+          "id": "roblin-steel-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "seaway-site",
+          "status": "inside"
+        },
+        {
+          "id": "tonawanda-forge",
+          "status": "inside"
+        },
+        {
+          "id": "tonawanda-landfill-fusrap-vicinity",
+          "status": "inside"
+        },
+        {
+          "id": "tonawanda-plastics",
+          "status": "inside"
+        },
+        {
+          "id": "two-mile-creek-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-river-waterway",
+          "status": "wider area"
+        },
+        {
+          "id": "northtown-plaza-former-dry-cleaner",
+          "status": "nearby"
+        },
+        {
+          "id": "motor-frog-islands-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "spaulding-fibre-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "chemical-leaman-tank-lines",
+          "status": "nearby"
+        },
+        {
+          "id": "main-hertel-the-rails",
+          "status": "nearby"
+        },
+        {
+          "id": "morgan-materials",
+          "status": "nearby"
+        },
+        {
+          "id": "strawberry-island-restoration",
+          "status": "nearby"
+        },
+        {
+          "id": "lasalle-reservoir-quarry-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "gastown-former-mgp",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-weaving-belting",
+          "status": "nearby"
+        },
+        {
+          "id": "remington-rand-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "pierce-arrow-manufacturing-complex",
+          "status": "nearby"
+        },
+        {
+          "id": "330-maple-road-buffalo-shooting-club",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-letchworth-foundry",
+          "status": "nearby"
+        },
+        {
+          "id": "booth-oil-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "lorrain-buffalo-pesticide",
+          "status": "nearby"
+        },
+        {
+          "id": "pratt-lambert-scajaquada",
+          "status": "nearby"
+        },
+        {
+          "id": "webb-road-grand-island",
+          "status": "nearby"
+        },
+        {
+          "id": "durez-occidental-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "black-rock-canal",
+          "status": "nearby"
+        },
+        {
+          "id": "iroquois-gas-westwood",
+          "status": "nearby"
+        },
+        {
+          "id": "buffalo-gas-light-tonawanda-street",
+          "status": "nearby"
+        },
+        {
+          "id": "1660-niagara-street-sediment",
+          "status": "nearby"
+        },
+        {
+          "id": "1827-fillmore-former-quarry",
+          "status": "nearby"
+        },
+        {
+          "id": "scajaquada-creek",
+          "status": "nearby"
+        },
+        {
+          "id": "amherst-central-park-westwood-country-club",
+          "status": "nearby"
+        },
+        {
+          "id": "former-american-axle-east-delavan",
+          "status": "nearby"
+        },
+        {
+          "id": "vibratech",
+          "status": "nearby"
+        },
+        {
+          "id": "michael-heyman-east-ferry",
+          "status": "nearby"
+        },
+        {
+          "id": "curtiss-malt-house",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-sanitation-nash-road-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "leslie-street-asbestos-dump",
+          "status": "nearby"
+        },
+        {
+          "id": "pettit-flume-durez-outfall",
+          "status": "nearby"
+        },
+        {
+          "id": "gratwick-riverside-park",
+          "status": "nearby"
+        },
+        {
+          "id": "1440-main-street",
+          "status": "nearby"
+        },
+        {
+          "id": "former-gleasons-nursery",
+          "status": "nearby"
+        },
+        {
+          "id": "frontier-chemical-pendleton",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-county-refuse",
+          "status": "nearby"
+        },
+        {
+          "id": "williamsville-water-mills",
+          "status": "nearby"
+        },
+        {
+          "id": "billy-wilson-park-hopkins-road-dump",
+          "status": "nearby"
+        },
+        {
+          "id": "former-trico-plant",
+          "status": "nearby"
+        },
+        {
+          "id": "379-genesee-street",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-transformer-cheektowaga",
+          "status": "nearby"
+        },
+        {
+          "id": "former-buffalo-forge-property",
+          "status": "nearby"
+        },
+        {
+          "id": "59-memorial-drive",
+          "status": "nearby"
+        },
+        {
+          "id": "griffon-park-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "dupont-yerkes",
+          "status": "unresolved"
+        },
+        {
+          "id": "fmc-peroxychem-evonik-tonawanda",
+          "status": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "3602980918",
+      "name": "West Seneca (town)",
+      "baseName": "West Seneca",
+      "kind": "Town",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "West Seneca"
+      ],
+      "associations": [
+        {
+          "id": "mineral-springs-road-former-mgp",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3682084",
+      "name": "Williamsville (village)",
+      "baseName": "Williamsville",
+      "kind": "Village",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Williamsville / Town of Amherst"
+      ],
+      "associations": [
+        {
+          "id": "williamsville-water-mills",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3603704715",
+      "name": "Batavia (city)",
+      "baseName": "Batavia",
+      "kind": "City",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Batavia",
+        "Town of Batavia"
+      ],
+      "associations": [
+        {
+          "id": "batavia-iron-and-metal",
+          "status": "inside"
+        },
+        {
+          "id": "batavia-former-mgp",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3603704726",
+      "name": "Batavia (town)",
+      "baseName": "Batavia",
+      "kind": "Town",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Batavia",
+        "Town of Batavia"
+      ],
+      "associations": [
+        {
+          "id": "batavia-landfill",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3603711572",
+      "name": "Byron (town)",
+      "baseName": "Byron",
+      "kind": "Town",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Byron"
+      ],
+      "associations": [
+        {
+          "id": "byron-barrel-site",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3603742037",
+      "name": "Le Roy (town)",
+      "baseName": "Le Roy",
+      "kind": "Town",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Le Roy"
+      ],
+      "associations": [
+        {
+          "id": "lehigh-valley-railroad-derailment",
+          "status": "inside"
+        },
+        {
+          "id": "lapp-insulator-company",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3642026",
+      "name": "Le Roy (village)",
+      "baseName": "Le Roy",
+      "kind": "Village",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Le Roy"
+      ],
+      "associations": [
+        {
+          "id": "lapp-insulator-company",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3603754166",
+      "name": "Oakfield (town)",
+      "baseName": "Oakfield",
+      "kind": "Town",
+      "county": "Genesee",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Oakfield"
+      ],
+      "associations": [
+        {
+          "id": "oak-orchard-pesticide-storage",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606342158",
+      "name": "Lewiston (town)",
+      "baseName": "Lewiston",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lewiston",
+        "Lewiston and Porter"
+      ],
+      "associations": [
+        {
+          "id": "upper-mountain-road-radiation-site",
+          "status": "inside"
+        },
+        {
+          "id": "holy-trinity-radiation-site",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-falls-storage-site-vicinity-properties",
+          "status": "wider area"
+        },
+        {
+          "id": "stauffer-chemical-pasny",
+          "status": "inside"
+        },
+        {
+          "id": "lake-ontario-ordnance-works-loow",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3606343082",
+      "name": "Lockport (city)",
+      "baseName": "Lockport",
+      "kind": "City",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lockport",
+        "Lockport and Newfane"
+      ],
+      "associations": [
+        {
+          "id": "guterl-specialty-steel",
+          "status": "inside"
+        },
+        {
+          "id": "lockport-transit-street-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "eighteenmile-creek-superfund",
+          "status": "wider area"
+        },
+        {
+          "id": "peters-dry-cleaning",
+          "status": "inside"
+        },
+        {
+          "id": "vanchlor-company-landfill",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606343093",
+      "name": "Lockport (town)",
+      "baseName": "Lockport",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lockport",
+        "Lockport and Newfane"
+      ],
+      "associations": [
+        {
+          "id": "eighteenmile-creek-superfund",
+          "status": "wider area"
+        },
+        {
+          "id": "lockport-city-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "harrison-radiator-lockport",
+          "status": "inside"
+        },
+        {
+          "id": "former-electruk-battery",
+          "status": "inside"
+        },
+        {
+          "id": "old-upper-mountain-road-landfill",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3646998",
+      "name": "Middleport (village)",
+      "baseName": "Middleport",
+      "kind": "Village",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Middleport"
+      ],
+      "associations": [
+        {
+          "id": "fmc-middleport",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606350232",
+      "name": "Newfane (town)",
+      "baseName": "Newfane",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lockport and Newfane"
+      ],
+      "associations": [
+        {
+          "id": "eighteenmile-creek-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3606351033",
+      "name": "Niagara (town)",
+      "baseName": "Niagara",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Niagara",
+        "Niagara Falls and Town of Niagara",
+        "Niagara and Niagara Falls",
+        "Town of Niagara",
+        "Town of Niagara / Niagara Falls"
+      ],
+      "associations": [
+        {
+          "id": "witmer-road-drive-in",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-erie-radiological-assessment",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-falls-boulevard-radiation-site",
+          "status": "inside"
+        },
+        {
+          "id": "cayuga-creek-niagara-county",
+          "status": "inside"
+        },
+        {
+          "id": "electro-metallurgical-company",
+          "status": "inside"
+        },
+        {
+          "id": "hooker-hyde-park-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "dupont-necco-park-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "forest-glen-mobile-home-subdivision",
+          "status": "inside"
+        },
+        {
+          "id": "cecos-international",
+          "status": "inside"
+        },
+        {
+          "id": "fashion-outlets-sabre-park",
+          "status": "inside"
+        },
+        {
+          "id": "tam-ceramics-niagara",
+          "status": "inside"
+        },
+        {
+          "id": "witmer-road-disposal-site",
+          "status": "inside"
+        },
+        {
+          "id": "carborundum-globar-site",
+          "status": "inside"
+        },
+        {
+          "id": "charles-gibson-site",
+          "status": "inside"
+        },
+        {
+          "id": "dibacco-old-creek-site",
+          "status": "inside"
+        },
+        {
+          "id": "vanadium-corporation-of-america",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-highway-garage",
+          "status": "inside"
+        },
+        {
+          "id": "stollberg-aluminum",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606351055",
+      "name": "Niagara Falls (city)",
+      "baseName": "Niagara Falls",
+      "kind": "City",
+      "county": "Niagara",
+      "guide": "/communities/niagara-falls",
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Niagara Falls",
+        "Niagara Falls and Town of Niagara",
+        "Niagara Falls and Wheatfield",
+        "Niagara and Niagara Falls",
+        "Town of Niagara / Niagara Falls"
+      ],
+      "associations": [
+        {
+          "id": "21st-street-asbestos",
+          "status": "inside"
+        },
+        {
+          "id": "3800-highland-avenue-sanitizer-removal",
+          "status": "inside"
+        },
+        {
+          "id": "black-creek-village-fill-investigation",
+          "status": "inside"
+        },
+        {
+          "id": "catholic-academy-niagara-falls-radiological-assessment",
+          "status": "inside"
+        },
+        {
+          "id": "cayuga-island-industrial-fill",
+          "status": "inside"
+        },
+        {
+          "id": "donovan-head-start-radiation-site",
+          "status": "inside"
+        },
+        {
+          "id": "durez-packard-road",
+          "status": "inside"
+        },
+        {
+          "id": "former-hooker-main-plant",
+          "status": "inside"
+        },
+        {
+          "id": "former-mill-no-2",
+          "status": "inside"
+        },
+        {
+          "id": "frontier-chemical-royal-avenue",
+          "status": "inside"
+        },
+        {
+          "id": "gill-creek-chemical-corridor",
+          "status": "inside"
+        },
+        {
+          "id": "griffon-park-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "hazsorb",
+          "status": "inside"
+        },
+        {
+          "id": "hooker-102nd-street-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "hooker-s-area-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "love-canal",
+          "status": "inside"
+        },
+        {
+          "id": "niacet-niagara-falls",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-falls-former-mgp",
+          "status": "inside"
+        },
+        {
+          "id": "olin-industrial-welding",
+          "status": "inside"
+        },
+        {
+          "id": "olin-buffalo-avenue-plant",
+          "status": "inside"
+        },
+        {
+          "id": "robert-moses-parkway-south",
+          "status": "inside"
+        },
+        {
+          "id": "solvent-chemical-niagara-falls",
+          "status": "inside"
+        },
+        {
+          "id": "time-one-hour-cleaners",
+          "status": "inside"
+        },
+        {
+          "id": "tract-ii-highland-avenue",
+          "status": "inside"
+        },
+        {
+          "id": "bergholtz-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "niagara-river-waterway",
+          "status": "wider area"
+        },
+        {
+          "id": "charles-gibson-site",
+          "status": "nearby"
+        },
+        {
+          "id": "carborundum-globar-site",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-erie-radiological-assessment",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-falls-boulevard-radiation-site",
+          "status": "nearby"
+        },
+        {
+          "id": "fashion-outlets-sabre-park",
+          "status": "nearby"
+        },
+        {
+          "id": "hooker-hyde-park-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "witmer-road-disposal-site",
+          "status": "nearby"
+        },
+        {
+          "id": "stollberg-aluminum",
+          "status": "nearby"
+        },
+        {
+          "id": "tam-ceramics-niagara",
+          "status": "nearby"
+        },
+        {
+          "id": "dibacco-old-creek-site",
+          "status": "nearby"
+        },
+        {
+          "id": "cayuga-creek-niagara-county",
+          "status": "nearby"
+        },
+        {
+          "id": "electro-metallurgical-company",
+          "status": "nearby"
+        },
+        {
+          "id": "cecos-international",
+          "status": "nearby"
+        },
+        {
+          "id": "vanadium-corporation-of-america",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-highway-garage",
+          "status": "nearby"
+        },
+        {
+          "id": "witmer-road-drive-in",
+          "status": "nearby"
+        },
+        {
+          "id": "bell-aerospace-impoundment",
+          "status": "nearby"
+        },
+        {
+          "id": "stauffer-chemical-pasny",
+          "status": "nearby"
+        },
+        {
+          "id": "dupont-necco-park-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "holy-trinity-radiation-site",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-falls-air-reserve-pfas",
+          "status": "nearby"
+        },
+        {
+          "id": "forest-glen-mobile-home-subdivision",
+          "status": "nearby"
+        },
+        {
+          "id": "pettit-flume-durez-outfall",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-county-refuse",
+          "status": "nearby"
+        },
+        {
+          "id": "upper-mountain-road-radiation-site",
+          "status": "nearby"
+        },
+        {
+          "id": "gratwick-riverside-park",
+          "status": "nearby"
+        },
+        {
+          "id": "webb-road-grand-island",
+          "status": "nearby"
+        },
+        {
+          "id": "booth-oil-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "niagara-sanitation-nash-road-landfill",
+          "status": "nearby"
+        },
+        {
+          "id": "durez-occidental-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "remington-rand-north-tonawanda",
+          "status": "nearby"
+        },
+        {
+          "id": "ashland-2-fusrap-site",
+          "status": "nearby"
+        },
+        {
+          "id": "5565-river-road",
+          "status": "nearby"
+        },
+        {
+          "id": "gastown-former-mgp",
+          "status": "nearby"
+        }
+      ]
+    },
+    {
+      "id": "3606353682",
+      "name": "North Tonawanda (city)",
+      "baseName": "North Tonawanda",
+      "kind": "City",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "North Tonawanda",
+        "Pendleton / North Tonawanda"
+      ],
+      "associations": [
+        {
+          "id": "gratwick-riverside-park",
+          "status": "inside"
+        },
+        {
+          "id": "booth-oil-north-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "durez-occidental-north-tonawanda",
+          "status": "inside"
+        },
+        {
+          "id": "frontier-chemical-pendleton",
+          "status": "wider area"
+        },
+        {
+          "id": "remington-rand-north-tonawanda",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3606357111",
+      "name": "Pendleton (town)",
+      "baseName": "Pendleton",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Pendleton / North Tonawanda"
+      ],
+      "associations": [
+        {
+          "id": "frontier-chemical-pendleton",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3606359267",
+      "name": "Porter (town)",
+      "baseName": "Porter",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Lewiston and Porter",
+        "Porter"
+      ],
+      "associations": [
+        {
+          "id": "niagara-falls-storage-site",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-falls-storage-site-vicinity-properties",
+          "status": "wider area"
+        },
+        {
+          "id": "cwm-model-city",
+          "status": "inside"
+        },
+        {
+          "id": "lake-ontario-ordnance-works-loow",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3606381380",
+      "name": "Wheatfield (town)",
+      "baseName": "Wheatfield",
+      "kind": "Town",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Niagara Falls and Wheatfield",
+        "Town of Wheatfield",
+        "Wheatfield"
+      ],
+      "associations": [
+        {
+          "id": "niagara-falls-air-reserve-pfas",
+          "status": "inside"
+        },
+        {
+          "id": "bergholtz-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "niagara-sanitation-nash-road-landfill",
+          "status": "inside"
+        },
+        {
+          "id": "niagara-county-refuse",
+          "status": "inside"
+        },
+        {
+          "id": "bell-aerospace-impoundment",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3635155",
+      "name": "Holley (village)",
+      "baseName": "Holley",
+      "kind": "Village",
+      "county": "Orleans",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Holley"
+      ],
+      "associations": [
+        {
+          "id": "diaz-chemical-holley",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3643918",
+      "name": "Lyndonville (village)",
+      "baseName": "Lyndonville",
+      "kind": "Village",
+      "county": "Orleans",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lyndonville"
+      ],
+      "associations": [
+        {
+          "id": "lyndonville-west-avenue",
+          "status": "inside"
+        },
+        {
+          "id": "monroe-electronics",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3646415",
+      "name": "Medina (village)",
+      "baseName": "Medina",
+      "kind": "Village",
+      "county": "Orleans",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Medina"
+      ],
+      "associations": [
+        {
+          "id": "fisher-price-medina",
+          "status": "inside"
+        },
+        {
+          "id": "starlite-dry-cleaners",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3607361742",
+      "name": "Ridgeway (town)",
+      "baseName": "Ridgeway",
+      "kind": "Town",
+      "county": "Orleans",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Shelby and Ridgeway"
+      ],
+      "associations": [
+        {
+          "id": "fmc-dublin-road-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "fisher-price-medina",
+          "status": "unresolved"
+        },
+        {
+          "id": "starlite-dry-cleaners",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3607366751",
+      "name": "Shelby (town)",
+      "baseName": "Shelby",
+      "kind": "Town",
+      "county": "Orleans",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Shelby and Ridgeway"
+      ],
+      "associations": [
+        {
+          "id": "fmc-dublin-road-landfill",
+          "status": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "3641135",
+      "name": "Lancaster (village)",
+      "baseName": "Lancaster",
+      "kind": "Village",
+      "county": "Regional",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lancaster / Depew / Cheektowaga",
+        "Lancaster and Clarence",
+        "Lancaster, Depew, Cheektowaga, and Buffalo"
+      ],
+      "associations": [
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "lancaster-sanitary-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3642147",
+      "name": "Lewiston (village)",
+      "baseName": "Lewiston",
+      "kind": "Village",
+      "county": "Regional",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lewiston",
+        "Lewiston and Porter"
+      ],
+      "associations": [
+        {
+          "id": "niagara-falls-storage-site-vicinity-properties",
+          "status": "wider area"
+        },
+        {
+          "id": "lake-ontario-ordnance-works-loow",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3659498",
+      "name": "Portville (village)",
+      "baseName": "Portville",
+      "kind": "Village",
+      "county": "Regional",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Olean / Portville"
+      ],
+      "associations": [
+        {
+          "id": "olean-well-field-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3612102418",
+      "name": "Arcade (town)",
+      "baseName": "Arcade",
+      "kind": "Town",
+      "county": "Wyoming",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "aliases": [
+        "Arcade"
+      ],
+      "associations": [
+        {
+          "id": "prestolite-arcade",
+          "status": "inside"
+        }
+      ]
+    },
+    {
+      "id": "3602407",
+      "name": "Arcade (village)",
+      "baseName": "Arcade",
+      "kind": "Village",
+      "county": "Wyoming",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Arcade"
+      ],
+      "associations": [
+        {
+          "id": "prestolite-arcade",
+          "status": "inside"
+        }
+      ]
+    }
+  ],
+  "crosswalk": [
+    {
+      "label": "Akron / Town of Newstead",
+      "originalIds": [
+        "houdaille-strippit-landfill"
+      ],
+      "destinations": [
+        "3600441",
+        "3602950716"
+      ],
+      "legacyHref": "/communities/browse?legacy=Akron%20%2F%20Town%20of%20Newstead",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Amherst",
+      "originalIds": [
+        "billy-wilson-park-hopkins-road-dump",
+        "amherst-central-park-westwood-country-club",
+        "330-maple-road-buffalo-shooting-club",
+        "former-gleasons-nursery",
+        "northtown-plaza-former-dry-cleaner"
+      ],
+      "destinations": [
+        "3602902000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Amherst",
+      "unresolvedIds": [],
+      "addedIds": [
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Arcade",
+      "originalIds": [
+        "prestolite-arcade"
+      ],
+      "destinations": [
+        "3612102418",
+        "3602407"
+      ],
+      "legacyHref": "/communities/browse?legacy=Arcade",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Ashford",
+      "originalIds": [
+        "west-valley"
+      ],
+      "destinations": [
+        "3600902759"
+      ],
+      "legacyHref": "/communities/browse?legacy=Ashford",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Batavia",
+      "originalIds": [
+        "batavia-iron-and-metal",
+        "batavia-former-mgp"
+      ],
+      "destinations": [
+        "3603704715",
+        "3603704726"
+      ],
+      "legacyHref": "/communities/browse?legacy=Batavia",
+      "unresolvedIds": [],
+      "addedIds": [
+        "batavia-landfill"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Blasdell",
+      "originalIds": [
+        "woodlawn-beach",
+        "jonnies-porta-signs"
+      ],
+      "destinations": [
+        "3606849"
+      ],
+      "legacyHref": "/communities/browse?legacy=Blasdell",
+      "unresolvedIds": [
+        "woodlawn-beach"
+      ],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Brant",
+      "originalIds": [
+        "wide-beach-development"
+      ],
+      "destinations": [
+        "3602907894"
+      ],
+      "legacyHref": "/communities/browse?legacy=Brant",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Buffalo",
+      "originalIds": [
+        "canalside-north-aud-block",
+        "canalside-heritage-point",
+        "swan-chicago-streets-brownfield",
+        "buffalo-color",
+        "buffalo-river",
+        "republic-steel",
+        "michael-heyman-east-ferry",
+        "buffalo-color-area-e-field",
+        "buffalo-harbor-cdf-4",
+        "tifft-nature-preserve",
+        "main-hertel-the-rails",
+        "former-trico-plant",
+        "marine-drive-apartments-east-pfas",
+        "iroquois-gas-westwood",
+        "west-genesee-former-mgp",
+        "bliss-laughlin-steel",
+        "katherine-street-peninsula",
+        "exxonmobil-former-buffalo-terminal",
+        "buffalo-gas-light-tonawanda-street",
+        "pierce-arrow-manufacturing-complex",
+        "alltift-landfill-ramco-steel",
+        "outer-harbor-greenbelt",
+        "times-beach-disposal-site",
+        "lasalle-reservoir-quarry-landfill",
+        "1827-fillmore-former-quarry",
+        "former-american-axle-east-delavan",
+        "837-bailey-jj-auto-parts",
+        "pratt-lambert-scajaquada",
+        "mcdougall-kellogg-elk-street",
+        "pratt-letchworth-foundry",
+        "619-exchange-street",
+        "curtiss-malt-house",
+        "1440-main-street",
+        "former-buffalo-forge-property",
+        "black-rock-canal",
+        "pvs-chemicals-buffalo",
+        "1660-niagara-street-sediment",
+        "union-ship-canal-hanna-furnace",
+        "former-buffalo-china",
+        "bengart-memel",
+        "bestway-cleaners",
+        "vibratech",
+        "lorrain-buffalo-pesticide",
+        "buffalo-weaving-belting",
+        "hopkins-avenue-abandoned-trailer",
+        "leslie-street-asbestos-dump",
+        "59-memorial-drive",
+        "379-genesee-street"
+      ],
+      "destinations": [
+        "3602911000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Buffalo",
+      "unresolvedIds": [],
+      "addedIds": [
+        "330-maple-road-buffalo-shooting-club",
+        "3701-river-road",
+        "3m-o-cel-o-tonawanda",
+        "5565-river-road",
+        "amherst-central-park-westwood-country-club",
+        "ashland-1-refinery-site",
+        "ashland-2-fusrap-site",
+        "bethlehem-steel",
+        "bisonite-paint-tonawanda",
+        "booth-oil-north-tonawanda",
+        "cayuga-creek-erie-county",
+        "chemical-leaman-tank-lines",
+        "cherry-farm",
+        "depew-village-landfill",
+        "dunlop-disposal-sites",
+        "dupont-yerkes",
+        "ead-metallurgy-americium",
+        "fmc-peroxychem-evonik-tonawanda",
+        "former-gleasons-nursery",
+        "former-nl-industries-foundry",
+        "gastown-former-mgp",
+        "huntley-generating-station",
+        "jonnies-porta-signs",
+        "lackawanna-incinerator",
+        "land-reclamation-landfill",
+        "linde-air-products",
+        "mineral-springs-road-former-mgp",
+        "morgan-materials",
+        "motor-frog-islands-restoration",
+        "niagara-river-waterway",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "pfohl-brothers-landfill",
+        "polymer-applications",
+        "remington-rand-north-tonawanda",
+        "roblin-steel-tonawanda",
+        "scajaquada-creek",
+        "seaway-site",
+        "smokes-creek-bethlehem-corridor",
+        "southtowns-awtf-ash-landfill",
+        "spaulding-fibre-tonawanda",
+        "strawberry-island-restoration",
+        "tonawanda-coke",
+        "tonawanda-forge",
+        "tonawanda-landfill-fusrap-vicinity",
+        "tonawanda-plastics",
+        "two-mile-creek-tonawanda",
+        "union-road-gardenville-yard",
+        "webb-road-grand-island",
+        "westinghouse-cheektowaga",
+        "williamsville-water-mills",
+        "woodlawn-beach"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Buffalo and Tonawanda",
+      "originalIds": [
+        "morgan-materials"
+      ],
+      "destinations": [
+        "3602911000",
+        "3602974166",
+        "3602975000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Buffalo%20and%20Tonawanda",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "3701-river-road",
+        "379-genesee-street",
+        "3m-o-cel-o-tonawanda",
+        "5565-river-road",
+        "59-memorial-drive",
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "amherst-central-park-westwood-country-club",
+        "ashland-1-refinery-site",
+        "ashland-2-fusrap-site",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bethlehem-steel",
+        "billy-wilson-park-hopkins-road-dump",
+        "bisonite-paint-tonawanda",
+        "black-rock-canal",
+        "bliss-laughlin-steel",
+        "booth-oil-north-tonawanda",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-harbor-cdf-4",
+        "buffalo-river",
+        "buffalo-weaving-belting",
+        "canalside-heritage-point",
+        "canalside-north-aud-block",
+        "cayuga-creek-erie-county",
+        "chemical-leaman-tank-lines",
+        "cherry-farm",
+        "curtiss-malt-house",
+        "depew-village-landfill",
+        "dunlop-disposal-sites",
+        "dupont-yerkes",
+        "durez-occidental-north-tonawanda",
+        "ead-metallurgy-americium",
+        "exxonmobil-former-buffalo-terminal",
+        "fmc-peroxychem-evonik-tonawanda",
+        "former-american-axle-east-delavan",
+        "former-buffalo-china",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-nl-industries-foundry",
+        "former-trico-plant",
+        "frontier-chemical-pendleton",
+        "gastown-former-mgp",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "hopkins-avenue-abandoned-trailer",
+        "huntley-generating-station",
+        "iroquois-gas-westwood",
+        "jonnies-porta-signs",
+        "katherine-street-peninsula",
+        "lackawanna-incinerator",
+        "land-reclamation-landfill",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "linde-air-products",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "marine-drive-apartments-east-pfas",
+        "mcdougall-kellogg-elk-street",
+        "michael-heyman-east-ferry",
+        "mineral-springs-road-former-mgp",
+        "motor-frog-islands-restoration",
+        "niagara-county-refuse",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "outer-harbor-greenbelt",
+        "pettit-flume-durez-outfall",
+        "pfohl-brothers-landfill",
+        "pierce-arrow-manufacturing-complex",
+        "polymer-applications",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "pvs-chemicals-buffalo",
+        "remington-rand-north-tonawanda",
+        "republic-steel",
+        "roblin-steel-tonawanda",
+        "scajaquada-creek",
+        "seaway-site",
+        "smokes-creek-bethlehem-corridor",
+        "southtowns-awtf-ash-landfill",
+        "spaulding-fibre-tonawanda",
+        "strawberry-island-restoration",
+        "swan-chicago-streets-brownfield",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "tonawanda-coke",
+        "tonawanda-forge",
+        "tonawanda-landfill-fusrap-vicinity",
+        "tonawanda-plastics",
+        "two-mile-creek-tonawanda",
+        "union-road-gardenville-yard",
+        "union-ship-canal-hanna-furnace",
+        "vibratech",
+        "webb-road-grand-island",
+        "west-genesee-former-mgp",
+        "westinghouse-cheektowaga",
+        "williamsville-water-mills",
+        "woodlawn-beach"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Byron",
+      "originalIds": [
+        "byron-barrel-site"
+      ],
+      "destinations": [
+        "3603711572"
+      ],
+      "legacyHref": "/communities/browse?legacy=Byron",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Cheektowaga",
+      "originalIds": [
+        "pfohl-brothers-landfill",
+        "union-road-gardenville-yard",
+        "niagara-transformer-cheektowaga",
+        "land-reclamation-landfill",
+        "former-nl-industries-foundry",
+        "westinghouse-cheektowaga"
+      ],
+      "destinations": [
+        "3602915011"
+      ],
+      "legacyHref": "/communities/browse?legacy=Cheektowaga",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "379-genesee-street",
+        "59-memorial-drive",
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "amherst-central-park-westwood-country-club",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bethlehem-steel",
+        "billy-wilson-park-hopkins-road-dump",
+        "bliss-laughlin-steel",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-river",
+        "buffalo-weaving-belting",
+        "canalside-heritage-point",
+        "canalside-north-aud-block",
+        "cayuga-creek-erie-county",
+        "clean-harbors-bdt-clarence",
+        "depew-village-landfill",
+        "exxonmobil-former-buffalo-terminal",
+        "former-american-axle-east-delavan",
+        "former-buffalo-china",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-trico-plant",
+        "hopkins-avenue-abandoned-trailer",
+        "katherine-street-peninsula",
+        "lackawanna-incinerator",
+        "lancaster-sanitary-landfill",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "marine-drive-apartments-east-pfas",
+        "mcdougall-kellogg-elk-street",
+        "michael-heyman-east-ferry",
+        "mineral-springs-road-former-mgp",
+        "morgan-materials",
+        "northtown-plaza-former-dry-cleaner",
+        "outer-harbor-greenbelt",
+        "pierce-arrow-manufacturing-complex",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "pvs-chemicals-buffalo",
+        "republic-steel",
+        "scajaquada-creek",
+        "swan-chicago-streets-brownfield",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "union-ship-canal-hanna-furnace",
+        "vibratech",
+        "west-genesee-former-mgp",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "City of Tonawanda",
+      "originalIds": [
+        "gastown-former-mgp",
+        "spaulding-fibre-tonawanda"
+      ],
+      "destinations": [
+        "3602974166"
+      ],
+      "legacyHref": "/communities/browse?legacy=City%20of%20Tonawanda",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1660-niagara-street-sediment",
+        "330-maple-road-buffalo-shooting-club",
+        "3701-river-road",
+        "3m-o-cel-o-tonawanda",
+        "5565-river-road",
+        "amherst-central-park-westwood-country-club",
+        "ashland-1-refinery-site",
+        "ashland-2-fusrap-site",
+        "bisonite-paint-tonawanda",
+        "black-rock-canal",
+        "booth-oil-north-tonawanda",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-weaving-belting",
+        "chemical-leaman-tank-lines",
+        "cherry-farm",
+        "dunlop-disposal-sites",
+        "dupont-yerkes",
+        "durez-occidental-north-tonawanda",
+        "ead-metallurgy-americium",
+        "fmc-peroxychem-evonik-tonawanda",
+        "frontier-chemical-pendleton",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "huntley-generating-station",
+        "iroquois-gas-westwood",
+        "lasalle-reservoir-quarry-landfill",
+        "linde-air-products",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "morgan-materials",
+        "motor-frog-islands-restoration",
+        "niagara-county-refuse",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "northtown-plaza-former-dry-cleaner",
+        "pettit-flume-durez-outfall",
+        "pierce-arrow-manufacturing-complex",
+        "polymer-applications",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "remington-rand-north-tonawanda",
+        "roblin-steel-tonawanda",
+        "seaway-site",
+        "strawberry-island-restoration",
+        "tonawanda-coke",
+        "tonawanda-forge",
+        "tonawanda-landfill-fusrap-vicinity",
+        "tonawanda-plastics",
+        "two-mile-creek-tonawanda",
+        "webb-road-grand-island"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Clarence",
+      "originalIds": [
+        "clean-harbors-bdt-clarence"
+      ],
+      "destinations": [
+        "3602915825"
+      ],
+      "legacyHref": "/communities/browse?legacy=Clarence",
+      "unresolvedIds": [],
+      "addedIds": [
+        "lancaster-sanitary-landfill"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Dayton / Markhams",
+      "originalIds": [
+        "peter-cooper-markhams"
+      ],
+      "destinations": [
+        "3600919840"
+      ],
+      "legacyHref": "/communities/browse?legacy=Dayton%20%2F%20Markhams",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Depew",
+      "originalIds": [
+        "depew-village-landfill"
+      ],
+      "destinations": [
+        "3620313"
+      ],
+      "legacyHref": "/communities/browse?legacy=Depew",
+      "unresolvedIds": [],
+      "addedIds": [
+        "cayuga-creek-erie-county",
+        "former-nl-industries-foundry",
+        "scajaquada-creek"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Dunkirk",
+      "originalIds": [
+        "dunkirk-former-mgp",
+        "altech-specialty-steel",
+        "former-roblin-steel-dunkirk",
+        "special-metals-dunkirk",
+        "marsh-valve-dunkirk",
+        "former-niagara-motors-dunkirk",
+        "closed-alumax-extrusions",
+        "former-dunkirk-steam-station"
+      ],
+      "destinations": [
+        "3601321105"
+      ],
+      "legacyHref": "/communities/browse?legacy=Dunkirk",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Eden",
+      "originalIds": [
+        "tennessee-gas-station-229"
+      ],
+      "destinations": [
+        "3602923415"
+      ],
+      "legacyHref": "/communities/browse?legacy=Eden",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Ellicottville",
+      "originalIds": [
+        "former-signore"
+      ],
+      "destinations": [
+        "3600924031",
+        "3624020"
+      ],
+      "legacyHref": "/communities/browse?legacy=Ellicottville",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Falconer",
+      "originalIds": [
+        "dowcraft-south-dow-street",
+        "ellison-bronze-company"
+      ],
+      "destinations": [
+        "3625164"
+      ],
+      "legacyHref": "/communities/browse?legacy=Falconer",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "French Creek / Clymer",
+      "originalIds": [
+        "tennessee-gas-station-224"
+      ],
+      "destinations": [
+        "3601316595",
+        "3601327606"
+      ],
+      "legacyHref": "/communities/browse?legacy=French%20Creek%20%2F%20Clymer",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Frewsburg / Town of Carroll",
+      "originalIds": [
+        "carroll-landfill",
+        "keywell-vac-air-frewsburg"
+      ],
+      "destinations": [
+        "3601312639"
+      ],
+      "legacyHref": "/communities/browse?legacy=Frewsburg%20%2F%20Town%20of%20Carroll",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Gowanda",
+      "originalIds": [
+        "peter-cooper-gowanda",
+        "moench-tanning-gowanda"
+      ],
+      "destinations": [
+        "3629630"
+      ],
+      "legacyHref": "/communities/browse?legacy=Gowanda",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Grand Island",
+      "originalIds": [
+        "webb-road-grand-island"
+      ],
+      "destinations": [
+        "3602929828"
+      ],
+      "legacyHref": "/communities/browse?legacy=Grand%20Island",
+      "unresolvedIds": [],
+      "addedIds": [
+        "motor-frog-islands-restoration",
+        "pettit-flume-durez-outfall"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Grand Island / Niagara River",
+      "originalIds": [
+        "motor-frog-islands-restoration"
+      ],
+      "destinations": [
+        "3602929828"
+      ],
+      "legacyHref": "/communities/browse?legacy=Grand%20Island%20%2F%20Niagara%20River",
+      "unresolvedIds": [],
+      "addedIds": [
+        "pettit-flume-durez-outfall",
+        "webb-road-grand-island"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Hamburg",
+      "originalIds": [
+        "southtowns-awtf-ash-landfill",
+        "hamburg-landfill-former-nike-launch-area"
+      ],
+      "destinations": [
+        "3602931654"
+      ],
+      "legacyHref": "/communities/browse?legacy=Hamburg",
+      "unresolvedIds": [],
+      "addedIds": [
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bethlehem-steel",
+        "bliss-laughlin-steel",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-harbor-cdf-4",
+        "buffalo-river",
+        "exxonmobil-former-buffalo-terminal",
+        "former-buffalo-china",
+        "hopkins-avenue-abandoned-trailer",
+        "jonnies-porta-signs",
+        "katherine-street-peninsula",
+        "lackawanna-incinerator",
+        "mcdougall-kellogg-elk-street",
+        "mineral-springs-road-former-mgp",
+        "outer-harbor-greenbelt",
+        "pvs-chemicals-buffalo",
+        "republic-steel",
+        "smokes-creek-bethlehem-corridor",
+        "tennessee-gas-station-229",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "union-ship-canal-hanna-furnace",
+        "woodlawn-beach"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Holley",
+      "originalIds": [
+        "diaz-chemical-holley"
+      ],
+      "destinations": [
+        "3635155"
+      ],
+      "legacyHref": "/communities/browse?legacy=Holley",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Jamestown",
+      "originalIds": [
+        "jamestown-former-mgp",
+        "weber-knapp-company",
+        "dc-rollforms-proto-tool",
+        "former-cb-dry-cleaners",
+        "essex-hope-site",
+        "former-jamestown-city-landfill",
+        "anderson-cleaners-jamestown",
+        "gateway-lofts-chautauqua-hardware",
+        "jamestown-brewery-brownfield",
+        "pelican-manufacturing-jamestown"
+      ],
+      "destinations": [
+        "3601338264"
+      ],
+      "legacyHref": "/communities/browse?legacy=Jamestown",
+      "unresolvedIds": [
+        "anderson-cleaners-jamestown"
+      ],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Lackawanna",
+      "originalIds": [
+        "bethlehem-steel",
+        "smokes-creek-bethlehem-corridor",
+        "lackawanna-incinerator"
+      ],
+      "destinations": [
+        "3602940189"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lackawanna",
+      "unresolvedIds": [],
+      "addedIds": [
+        "379-genesee-street",
+        "59-memorial-drive",
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bliss-laughlin-steel",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-harbor-cdf-4",
+        "buffalo-river",
+        "canalside-heritage-point",
+        "canalside-north-aud-block",
+        "exxonmobil-former-buffalo-terminal",
+        "former-buffalo-china",
+        "former-buffalo-forge-property",
+        "former-trico-plant",
+        "hopkins-avenue-abandoned-trailer",
+        "jonnies-porta-signs",
+        "katherine-street-peninsula",
+        "marine-drive-apartments-east-pfas",
+        "mcdougall-kellogg-elk-street",
+        "mineral-springs-road-former-mgp",
+        "outer-harbor-greenbelt",
+        "pvs-chemicals-buffalo",
+        "republic-steel",
+        "southtowns-awtf-ash-landfill",
+        "swan-chicago-streets-brownfield",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "union-road-gardenville-yard",
+        "union-ship-canal-hanna-furnace",
+        "west-genesee-former-mgp",
+        "woodlawn-beach"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lakewood",
+      "originalIds": [
+        "lexington-machining"
+      ],
+      "destinations": [
+        "3641069"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lakewood",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Lancaster / Depew / Cheektowaga",
+      "originalIds": [
+        "cayuga-creek-erie-county"
+      ],
+      "destinations": [
+        "3602915011",
+        "3620313",
+        "3602941146",
+        "3641135"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lancaster%20%2F%20Depew%20%2F%20Cheektowaga",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "379-genesee-street",
+        "59-memorial-drive",
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "amherst-central-park-westwood-country-club",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bethlehem-steel",
+        "billy-wilson-park-hopkins-road-dump",
+        "bliss-laughlin-steel",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-river",
+        "buffalo-weaving-belting",
+        "canalside-heritage-point",
+        "canalside-north-aud-block",
+        "clean-harbors-bdt-clarence",
+        "depew-village-landfill",
+        "exxonmobil-former-buffalo-terminal",
+        "former-american-axle-east-delavan",
+        "former-buffalo-china",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-nl-industries-foundry",
+        "former-trico-plant",
+        "hopkins-avenue-abandoned-trailer",
+        "katherine-street-peninsula",
+        "lackawanna-incinerator",
+        "lancaster-sanitary-landfill",
+        "land-reclamation-landfill",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "marine-drive-apartments-east-pfas",
+        "mcdougall-kellogg-elk-street",
+        "michael-heyman-east-ferry",
+        "mineral-springs-road-former-mgp",
+        "morgan-materials",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "outer-harbor-greenbelt",
+        "pfohl-brothers-landfill",
+        "pierce-arrow-manufacturing-complex",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "pvs-chemicals-buffalo",
+        "republic-steel",
+        "scajaquada-creek",
+        "swan-chicago-streets-brownfield",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "union-road-gardenville-yard",
+        "union-ship-canal-hanna-furnace",
+        "vibratech",
+        "west-genesee-former-mgp",
+        "westinghouse-cheektowaga",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lancaster and Clarence",
+      "originalIds": [
+        "lancaster-sanitary-landfill"
+      ],
+      "destinations": [
+        "3602915825",
+        "3602941146",
+        "3641135"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lancaster%20and%20Clarence",
+      "unresolvedIds": [],
+      "addedIds": [
+        "cayuga-creek-erie-county",
+        "clean-harbors-bdt-clarence",
+        "scajaquada-creek"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lancaster, Depew, Cheektowaga, and Buffalo",
+      "originalIds": [
+        "scajaquada-creek"
+      ],
+      "destinations": [
+        "3602915011",
+        "3620313",
+        "3602941146",
+        "3641135"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lancaster%2C%20Depew%2C%20Cheektowaga%2C%20and%20Buffalo",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "379-genesee-street",
+        "59-memorial-drive",
+        "619-exchange-street",
+        "837-bailey-jj-auto-parts",
+        "alltift-landfill-ramco-steel",
+        "amherst-central-park-westwood-country-club",
+        "bengart-memel",
+        "bestway-cleaners",
+        "bethlehem-steel",
+        "billy-wilson-park-hopkins-road-dump",
+        "bliss-laughlin-steel",
+        "buffalo-color",
+        "buffalo-color-area-e-field",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-river",
+        "buffalo-weaving-belting",
+        "canalside-heritage-point",
+        "canalside-north-aud-block",
+        "cayuga-creek-erie-county",
+        "clean-harbors-bdt-clarence",
+        "depew-village-landfill",
+        "exxonmobil-former-buffalo-terminal",
+        "former-american-axle-east-delavan",
+        "former-buffalo-china",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-nl-industries-foundry",
+        "former-trico-plant",
+        "hopkins-avenue-abandoned-trailer",
+        "katherine-street-peninsula",
+        "lackawanna-incinerator",
+        "lancaster-sanitary-landfill",
+        "land-reclamation-landfill",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "marine-drive-apartments-east-pfas",
+        "mcdougall-kellogg-elk-street",
+        "michael-heyman-east-ferry",
+        "mineral-springs-road-former-mgp",
+        "morgan-materials",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "outer-harbor-greenbelt",
+        "pfohl-brothers-landfill",
+        "pierce-arrow-manufacturing-complex",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "pvs-chemicals-buffalo",
+        "republic-steel",
+        "swan-chicago-streets-brownfield",
+        "tifft-nature-preserve",
+        "times-beach-disposal-site",
+        "union-road-gardenville-yard",
+        "union-ship-canal-hanna-furnace",
+        "vibratech",
+        "west-genesee-former-mgp",
+        "westinghouse-cheektowaga",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Le Roy",
+      "originalIds": [
+        "lehigh-valley-railroad-derailment",
+        "lapp-insulator-company"
+      ],
+      "destinations": [
+        "3603742037",
+        "3642026"
+      ],
+      "legacyHref": "/communities/browse?legacy=Le%20Roy",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Lewiston",
+      "originalIds": [
+        "upper-mountain-road-radiation-site",
+        "holy-trinity-radiation-site",
+        "niagara-falls-storage-site",
+        "stauffer-chemical-pasny"
+      ],
+      "destinations": [
+        "3606342158",
+        "3642147"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lewiston",
+      "unresolvedIds": [
+        "niagara-falls-storage-site"
+      ],
+      "addedIds": [
+        "lake-ontario-ordnance-works-loow",
+        "niagara-falls-storage-site-vicinity-properties"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lewiston and Porter",
+      "originalIds": [
+        "niagara-falls-storage-site-vicinity-properties",
+        "lake-ontario-ordnance-works-loow"
+      ],
+      "destinations": [
+        "3606342158",
+        "3606359267",
+        "3642147"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lewiston%20and%20Porter",
+      "unresolvedIds": [],
+      "addedIds": [
+        "cwm-model-city",
+        "holy-trinity-radiation-site",
+        "niagara-falls-storage-site",
+        "stauffer-chemical-pasny",
+        "upper-mountain-road-radiation-site"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Little Valley–Salamanca corridor",
+      "originalIds": [
+        "little-valley-superfund"
+      ],
+      "destinations": [
+        "3600942840",
+        "3642829",
+        "3600964749",
+        "3600964760"
+      ],
+      "legacyHref": "/communities/browse?legacy=Little%20Valley%E2%80%93Salamanca%20corridor",
+      "unresolvedIds": [],
+      "addedIds": [
+        "salamanca-former-mgp"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lockport",
+      "originalIds": [
+        "guterl-specialty-steel",
+        "lockport-transit-street-former-mgp",
+        "peters-dry-cleaning",
+        "lockport-city-landfill",
+        "harrison-radiator-lockport",
+        "former-electruk-battery",
+        "old-upper-mountain-road-landfill",
+        "vanchlor-company-landfill"
+      ],
+      "destinations": [
+        "3606343082",
+        "3606343093"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lockport",
+      "unresolvedIds": [],
+      "addedIds": [
+        "eighteenmile-creek-superfund"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lockport and Newfane",
+      "originalIds": [
+        "eighteenmile-creek-superfund"
+      ],
+      "destinations": [
+        "3606343082",
+        "3606343093",
+        "3606350232"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lockport%20and%20Newfane",
+      "unresolvedIds": [],
+      "addedIds": [
+        "former-electruk-battery",
+        "guterl-specialty-steel",
+        "harrison-radiator-lockport",
+        "lockport-city-landfill",
+        "lockport-transit-street-former-mgp",
+        "old-upper-mountain-road-landfill",
+        "peters-dry-cleaning",
+        "vanchlor-company-landfill"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Lyndonville",
+      "originalIds": [
+        "lyndonville-west-avenue",
+        "monroe-electronics"
+      ],
+      "destinations": [
+        "3643918"
+      ],
+      "legacyHref": "/communities/browse?legacy=Lyndonville",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Machias",
+      "originalIds": [
+        "machias-gravel-pit"
+      ],
+      "destinations": [
+        "3600944237"
+      ],
+      "legacyHref": "/communities/browse?legacy=Machias",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Mayville",
+      "originalIds": [
+        "mayville-pfas-site",
+        "standard-portable-mayville"
+      ],
+      "destinations": [
+        "3646239"
+      ],
+      "legacyHref": "/communities/browse?legacy=Mayville",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Medina",
+      "originalIds": [
+        "fisher-price-medina",
+        "starlite-dry-cleaners"
+      ],
+      "destinations": [
+        "3646415"
+      ],
+      "legacyHref": "/communities/browse?legacy=Medina",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Middleport",
+      "originalIds": [
+        "fmc-middleport"
+      ],
+      "destinations": [
+        "3646998"
+      ],
+      "legacyHref": "/communities/browse?legacy=Middleport",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Niagara",
+      "originalIds": [
+        "vanadium-corporation-of-america"
+      ],
+      "destinations": [
+        "3606351033"
+      ],
+      "legacyHref": "/communities/browse?legacy=Niagara",
+      "unresolvedIds": [],
+      "addedIds": [
+        "carborundum-globar-site",
+        "cayuga-creek-niagara-county",
+        "cecos-international",
+        "charles-gibson-site",
+        "dibacco-old-creek-site",
+        "dupont-necco-park-landfill",
+        "electro-metallurgical-company",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "hooker-hyde-park-landfill",
+        "niagara-erie-radiological-assessment",
+        "niagara-falls-boulevard-radiation-site",
+        "niagara-highway-garage",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Niagara Falls",
+      "originalIds": [
+        "3800-highland-avenue-sanitizer-removal",
+        "catholic-academy-niagara-falls-radiological-assessment",
+        "black-creek-village-fill-investigation",
+        "love-canal",
+        "niagara-falls-boulevard-radiation-site",
+        "donovan-head-start-radiation-site",
+        "niagara-falls-air-reserve-pfas",
+        "solvent-chemical-niagara-falls",
+        "electro-metallurgical-company",
+        "niagara-falls-former-mgp",
+        "hooker-102nd-street-landfill",
+        "griffon-park-landfill",
+        "hooker-s-area-landfill",
+        "gill-creek-chemical-corridor",
+        "frontier-chemical-royal-avenue",
+        "tract-ii-highland-avenue",
+        "niacet-niagara-falls",
+        "time-one-hour-cleaners",
+        "cayuga-island-industrial-fill",
+        "olin-industrial-welding",
+        "durez-packard-road",
+        "charles-gibson-site",
+        "former-mill-no-2",
+        "robert-moses-parkway-south",
+        "former-hooker-main-plant",
+        "olin-buffalo-avenue-plant",
+        "hazsorb",
+        "21st-street-asbestos"
+      ],
+      "destinations": [
+        "3606351055"
+      ],
+      "legacyHref": "/communities/browse?legacy=Niagara%20Falls",
+      "unresolvedIds": [],
+      "addedIds": [
+        "5565-river-road",
+        "ashland-2-fusrap-site",
+        "bell-aerospace-impoundment",
+        "bergholtz-creek",
+        "booth-oil-north-tonawanda",
+        "carborundum-globar-site",
+        "cayuga-creek-niagara-county",
+        "cecos-international",
+        "dibacco-old-creek-site",
+        "dupont-necco-park-landfill",
+        "durez-occidental-north-tonawanda",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "gastown-former-mgp",
+        "gratwick-riverside-park",
+        "holy-trinity-radiation-site",
+        "hooker-hyde-park-landfill",
+        "niagara-county-refuse",
+        "niagara-erie-radiological-assessment",
+        "niagara-highway-garage",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "pettit-flume-durez-outfall",
+        "remington-rand-north-tonawanda",
+        "stauffer-chemical-pasny",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "upper-mountain-road-radiation-site",
+        "vanadium-corporation-of-america",
+        "webb-road-grand-island",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Niagara Falls and Town of Niagara",
+      "originalIds": [
+        "dupont-necco-park-landfill"
+      ],
+      "destinations": [
+        "3606351033",
+        "3606351055"
+      ],
+      "legacyHref": "/communities/browse?legacy=Niagara%20Falls%20and%20Town%20of%20Niagara",
+      "unresolvedIds": [],
+      "addedIds": [
+        "21st-street-asbestos",
+        "3800-highland-avenue-sanitizer-removal",
+        "5565-river-road",
+        "ashland-2-fusrap-site",
+        "bell-aerospace-impoundment",
+        "bergholtz-creek",
+        "black-creek-village-fill-investigation",
+        "booth-oil-north-tonawanda",
+        "carborundum-globar-site",
+        "catholic-academy-niagara-falls-radiological-assessment",
+        "cayuga-creek-niagara-county",
+        "cayuga-island-industrial-fill",
+        "cecos-international",
+        "charles-gibson-site",
+        "dibacco-old-creek-site",
+        "donovan-head-start-radiation-site",
+        "durez-occidental-north-tonawanda",
+        "durez-packard-road",
+        "electro-metallurgical-company",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "former-hooker-main-plant",
+        "former-mill-no-2",
+        "frontier-chemical-royal-avenue",
+        "gastown-former-mgp",
+        "gill-creek-chemical-corridor",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "hazsorb",
+        "holy-trinity-radiation-site",
+        "hooker-102nd-street-landfill",
+        "hooker-hyde-park-landfill",
+        "hooker-s-area-landfill",
+        "love-canal",
+        "niacet-niagara-falls",
+        "niagara-county-refuse",
+        "niagara-erie-radiological-assessment",
+        "niagara-falls-air-reserve-pfas",
+        "niagara-falls-boulevard-radiation-site",
+        "niagara-falls-former-mgp",
+        "niagara-highway-garage",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "olin-buffalo-avenue-plant",
+        "olin-industrial-welding",
+        "pettit-flume-durez-outfall",
+        "remington-rand-north-tonawanda",
+        "robert-moses-parkway-south",
+        "solvent-chemical-niagara-falls",
+        "stauffer-chemical-pasny",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "time-one-hour-cleaners",
+        "tract-ii-highland-avenue",
+        "upper-mountain-road-radiation-site",
+        "vanadium-corporation-of-america",
+        "webb-road-grand-island",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Niagara Falls and Wheatfield",
+      "originalIds": [
+        "bergholtz-creek"
+      ],
+      "destinations": [
+        "3606351055",
+        "3606381380"
+      ],
+      "legacyHref": "/communities/browse?legacy=Niagara%20Falls%20and%20Wheatfield",
+      "unresolvedIds": [],
+      "addedIds": [
+        "21st-street-asbestos",
+        "3800-highland-avenue-sanitizer-removal",
+        "5565-river-road",
+        "ashland-2-fusrap-site",
+        "bell-aerospace-impoundment",
+        "black-creek-village-fill-investigation",
+        "booth-oil-north-tonawanda",
+        "carborundum-globar-site",
+        "catholic-academy-niagara-falls-radiological-assessment",
+        "cayuga-creek-niagara-county",
+        "cayuga-island-industrial-fill",
+        "cecos-international",
+        "charles-gibson-site",
+        "dibacco-old-creek-site",
+        "donovan-head-start-radiation-site",
+        "dupont-necco-park-landfill",
+        "durez-occidental-north-tonawanda",
+        "durez-packard-road",
+        "electro-metallurgical-company",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "former-hooker-main-plant",
+        "former-mill-no-2",
+        "frontier-chemical-royal-avenue",
+        "gastown-former-mgp",
+        "gill-creek-chemical-corridor",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "hazsorb",
+        "holy-trinity-radiation-site",
+        "hooker-102nd-street-landfill",
+        "hooker-hyde-park-landfill",
+        "hooker-s-area-landfill",
+        "love-canal",
+        "niacet-niagara-falls",
+        "niagara-county-refuse",
+        "niagara-erie-radiological-assessment",
+        "niagara-falls-air-reserve-pfas",
+        "niagara-falls-boulevard-radiation-site",
+        "niagara-falls-former-mgp",
+        "niagara-highway-garage",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "olin-buffalo-avenue-plant",
+        "olin-industrial-welding",
+        "pettit-flume-durez-outfall",
+        "remington-rand-north-tonawanda",
+        "robert-moses-parkway-south",
+        "solvent-chemical-niagara-falls",
+        "stauffer-chemical-pasny",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "time-one-hour-cleaners",
+        "tract-ii-highland-avenue",
+        "upper-mountain-road-radiation-site",
+        "vanadium-corporation-of-america",
+        "webb-road-grand-island",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Niagara and Niagara Falls",
+      "originalIds": [
+        "cayuga-creek-niagara-county"
+      ],
+      "destinations": [
+        "3606351033",
+        "3606351055"
+      ],
+      "legacyHref": "/communities/browse?legacy=Niagara%20and%20Niagara%20Falls",
+      "unresolvedIds": [],
+      "addedIds": [
+        "21st-street-asbestos",
+        "3800-highland-avenue-sanitizer-removal",
+        "5565-river-road",
+        "ashland-2-fusrap-site",
+        "bell-aerospace-impoundment",
+        "bergholtz-creek",
+        "black-creek-village-fill-investigation",
+        "booth-oil-north-tonawanda",
+        "carborundum-globar-site",
+        "catholic-academy-niagara-falls-radiological-assessment",
+        "cayuga-island-industrial-fill",
+        "cecos-international",
+        "charles-gibson-site",
+        "dibacco-old-creek-site",
+        "donovan-head-start-radiation-site",
+        "dupont-necco-park-landfill",
+        "durez-occidental-north-tonawanda",
+        "durez-packard-road",
+        "electro-metallurgical-company",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "former-hooker-main-plant",
+        "former-mill-no-2",
+        "frontier-chemical-royal-avenue",
+        "gastown-former-mgp",
+        "gill-creek-chemical-corridor",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "hazsorb",
+        "holy-trinity-radiation-site",
+        "hooker-102nd-street-landfill",
+        "hooker-hyde-park-landfill",
+        "hooker-s-area-landfill",
+        "love-canal",
+        "niacet-niagara-falls",
+        "niagara-county-refuse",
+        "niagara-erie-radiological-assessment",
+        "niagara-falls-air-reserve-pfas",
+        "niagara-falls-boulevard-radiation-site",
+        "niagara-falls-former-mgp",
+        "niagara-highway-garage",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "olin-buffalo-avenue-plant",
+        "olin-industrial-welding",
+        "pettit-flume-durez-outfall",
+        "remington-rand-north-tonawanda",
+        "robert-moses-parkway-south",
+        "solvent-chemical-niagara-falls",
+        "stauffer-chemical-pasny",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "time-one-hour-cleaners",
+        "tract-ii-highland-avenue",
+        "upper-mountain-road-radiation-site",
+        "vanadium-corporation-of-america",
+        "webb-road-grand-island",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "North Tonawanda",
+      "originalIds": [
+        "gratwick-riverside-park",
+        "pettit-flume-durez-outfall",
+        "booth-oil-north-tonawanda",
+        "durez-occidental-north-tonawanda",
+        "remington-rand-north-tonawanda"
+      ],
+      "destinations": [
+        "3606353682"
+      ],
+      "legacyHref": "/communities/browse?legacy=North%20Tonawanda",
+      "unresolvedIds": [
+        "pettit-flume-durez-outfall"
+      ],
+      "addedIds": [
+        "frontier-chemical-pendleton"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Oakfield",
+      "originalIds": [
+        "oak-orchard-pesticide-storage"
+      ],
+      "destinations": [
+        "3603754166"
+      ],
+      "legacyHref": "/communities/browse?legacy=Oakfield",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Olean",
+      "originalIds": [
+        "olean-refinery-river-street",
+        "olean-refinery-homer-street",
+        "alcas-cutlery",
+        "oregon-road-site"
+      ],
+      "destinations": [
+        "3600954716",
+        "3600954727"
+      ],
+      "legacyHref": "/communities/browse?legacy=Olean",
+      "unresolvedIds": [],
+      "addedIds": [
+        "olean-well-field-superfund"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Olean / Portville",
+      "originalIds": [
+        "olean-well-field-superfund"
+      ],
+      "destinations": [
+        "3600954716",
+        "3600954727",
+        "3600959509",
+        "3659498"
+      ],
+      "legacyHref": "/communities/browse?legacy=Olean%20%2F%20Portville",
+      "unresolvedIds": [],
+      "addedIds": [
+        "alcas-cutlery",
+        "olean-refinery-homer-street",
+        "olean-refinery-river-street",
+        "oregon-road-site"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Pendleton / North Tonawanda",
+      "originalIds": [
+        "frontier-chemical-pendleton"
+      ],
+      "destinations": [
+        "3606353682",
+        "3606357111"
+      ],
+      "legacyHref": "/communities/browse?legacy=Pendleton%20%2F%20North%20Tonawanda",
+      "unresolvedIds": [],
+      "addedIds": [
+        "booth-oil-north-tonawanda",
+        "durez-occidental-north-tonawanda",
+        "gratwick-riverside-park",
+        "remington-rand-north-tonawanda"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Pomfret",
+      "originalIds": [
+        "dunkirk-fly-ash-landfill"
+      ],
+      "destinations": [
+        "3601358981"
+      ],
+      "legacyHref": "/communities/browse?legacy=Pomfret",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Porter",
+      "originalIds": [
+        "cwm-model-city"
+      ],
+      "destinations": [
+        "3606359267"
+      ],
+      "legacyHref": "/communities/browse?legacy=Porter",
+      "unresolvedIds": [],
+      "addedIds": [
+        "lake-ontario-ordnance-works-loow",
+        "niagara-falls-storage-site",
+        "niagara-falls-storage-site-vicinity-properties"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Randolph",
+      "originalIds": [
+        "former-randolph-foundry"
+      ],
+      "destinations": [
+        "3600960587"
+      ],
+      "legacyHref": "/communities/browse?legacy=Randolph",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Salamanca",
+      "originalIds": [
+        "salamanca-former-mgp"
+      ],
+      "destinations": [
+        "3600964749",
+        "3600964760"
+      ],
+      "legacyHref": "/communities/browse?legacy=Salamanca",
+      "unresolvedIds": [],
+      "addedIds": [
+        "little-valley-superfund"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Sardinia / Chaffee",
+      "originalIds": [
+        "chaffee-landfill"
+      ],
+      "destinations": [
+        "3602965277"
+      ],
+      "legacyHref": "/communities/browse?legacy=Sardinia%20%2F%20Chaffee",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Shelby and Ridgeway",
+      "originalIds": [
+        "fmc-dublin-road-landfill"
+      ],
+      "destinations": [
+        "3607361742",
+        "3607366751"
+      ],
+      "legacyHref": "/communities/browse?legacy=Shelby%20and%20Ridgeway",
+      "unresolvedIds": [],
+      "addedIds": [
+        "fisher-price-medina",
+        "starlite-dry-cleaners"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Tonawanda",
+      "originalIds": [
+        "two-mile-creek-tonawanda",
+        "chemical-leaman-tank-lines"
+      ],
+      "destinations": [
+        "3602974166",
+        "3602975000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Tonawanda",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "3701-river-road",
+        "379-genesee-street",
+        "3m-o-cel-o-tonawanda",
+        "5565-river-road",
+        "59-memorial-drive",
+        "amherst-central-park-westwood-country-club",
+        "ashland-1-refinery-site",
+        "ashland-2-fusrap-site",
+        "billy-wilson-park-hopkins-road-dump",
+        "bisonite-paint-tonawanda",
+        "black-rock-canal",
+        "booth-oil-north-tonawanda",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-weaving-belting",
+        "cherry-farm",
+        "curtiss-malt-house",
+        "dunlop-disposal-sites",
+        "dupont-yerkes",
+        "durez-occidental-north-tonawanda",
+        "ead-metallurgy-americium",
+        "fmc-peroxychem-evonik-tonawanda",
+        "former-american-axle-east-delavan",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-trico-plant",
+        "frontier-chemical-pendleton",
+        "gastown-former-mgp",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "huntley-generating-station",
+        "iroquois-gas-westwood",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "linde-air-products",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "michael-heyman-east-ferry",
+        "morgan-materials",
+        "motor-frog-islands-restoration",
+        "niagara-county-refuse",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "pettit-flume-durez-outfall",
+        "pierce-arrow-manufacturing-complex",
+        "polymer-applications",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "remington-rand-north-tonawanda",
+        "roblin-steel-tonawanda",
+        "scajaquada-creek",
+        "seaway-site",
+        "spaulding-fibre-tonawanda",
+        "strawberry-island-restoration",
+        "tonawanda-coke",
+        "tonawanda-forge",
+        "tonawanda-landfill-fusrap-vicinity",
+        "tonawanda-plastics",
+        "vibratech",
+        "webb-road-grand-island",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Tonawanda / Niagara River",
+      "originalIds": [
+        "strawberry-island-restoration"
+      ],
+      "destinations": [
+        "3602974166",
+        "3602975000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Tonawanda%20%2F%20Niagara%20River",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "3701-river-road",
+        "379-genesee-street",
+        "3m-o-cel-o-tonawanda",
+        "5565-river-road",
+        "59-memorial-drive",
+        "amherst-central-park-westwood-country-club",
+        "ashland-1-refinery-site",
+        "ashland-2-fusrap-site",
+        "billy-wilson-park-hopkins-road-dump",
+        "bisonite-paint-tonawanda",
+        "black-rock-canal",
+        "booth-oil-north-tonawanda",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-weaving-belting",
+        "chemical-leaman-tank-lines",
+        "cherry-farm",
+        "curtiss-malt-house",
+        "dunlop-disposal-sites",
+        "dupont-yerkes",
+        "durez-occidental-north-tonawanda",
+        "ead-metallurgy-americium",
+        "fmc-peroxychem-evonik-tonawanda",
+        "former-american-axle-east-delavan",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-trico-plant",
+        "frontier-chemical-pendleton",
+        "gastown-former-mgp",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "huntley-generating-station",
+        "iroquois-gas-westwood",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "linde-air-products",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "michael-heyman-east-ferry",
+        "morgan-materials",
+        "motor-frog-islands-restoration",
+        "niagara-county-refuse",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "pettit-flume-durez-outfall",
+        "pierce-arrow-manufacturing-complex",
+        "polymer-applications",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "remington-rand-north-tonawanda",
+        "roblin-steel-tonawanda",
+        "scajaquada-creek",
+        "seaway-site",
+        "spaulding-fibre-tonawanda",
+        "tonawanda-coke",
+        "tonawanda-forge",
+        "tonawanda-landfill-fusrap-vicinity",
+        "tonawanda-plastics",
+        "two-mile-creek-tonawanda",
+        "vibratech",
+        "webb-road-grand-island",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Batavia",
+      "originalIds": [
+        "batavia-landfill"
+      ],
+      "destinations": [
+        "3603704726"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Batavia",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Ischua",
+      "originalIds": [
+        "farwell-road-landfill",
+        "ischua-landfill"
+      ],
+      "destinations": [
+        "3600937825"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Ischua",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Niagara",
+      "originalIds": [
+        "witmer-road-drive-in",
+        "niagara-erie-radiological-assessment",
+        "hooker-hyde-park-landfill",
+        "forest-glen-mobile-home-subdivision",
+        "fashion-outlets-sabre-park",
+        "tam-ceramics-niagara",
+        "witmer-road-disposal-site",
+        "carborundum-globar-site",
+        "dibacco-old-creek-site",
+        "niagara-highway-garage",
+        "stollberg-aluminum"
+      ],
+      "destinations": [
+        "3606351033"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Niagara",
+      "unresolvedIds": [],
+      "addedIds": [
+        "cayuga-creek-niagara-county",
+        "cecos-international",
+        "charles-gibson-site",
+        "dupont-necco-park-landfill",
+        "electro-metallurgical-company",
+        "niagara-falls-boulevard-radiation-site",
+        "vanadium-corporation-of-america"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Niagara / Niagara Falls",
+      "originalIds": [
+        "cecos-international"
+      ],
+      "destinations": [
+        "3606351033"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Niagara%20%2F%20Niagara%20Falls",
+      "unresolvedIds": [],
+      "addedIds": [
+        "carborundum-globar-site",
+        "cayuga-creek-niagara-county",
+        "charles-gibson-site",
+        "dibacco-old-creek-site",
+        "dupont-necco-park-landfill",
+        "electro-metallurgical-company",
+        "fashion-outlets-sabre-park",
+        "forest-glen-mobile-home-subdivision",
+        "hooker-hyde-park-landfill",
+        "niagara-erie-radiological-assessment",
+        "niagara-falls-boulevard-radiation-site",
+        "niagara-highway-garage",
+        "stollberg-aluminum",
+        "tam-ceramics-niagara",
+        "vanadium-corporation-of-america",
+        "witmer-road-disposal-site",
+        "witmer-road-drive-in"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Tonawanda",
+      "originalIds": [
+        "bisonite-paint-tonawanda",
+        "linde-air-products",
+        "tonawanda-coke",
+        "seaway-site",
+        "cherry-farm",
+        "ashland-1-refinery-site",
+        "huntley-generating-station",
+        "dunlop-disposal-sites",
+        "ashland-2-fusrap-site",
+        "tonawanda-landfill-fusrap-vicinity",
+        "polymer-applications",
+        "3m-o-cel-o-tonawanda",
+        "dupont-yerkes",
+        "fmc-peroxychem-evonik-tonawanda",
+        "ead-metallurgy-americium",
+        "3701-river-road",
+        "5565-river-road",
+        "tonawanda-plastics",
+        "roblin-steel-tonawanda",
+        "tonawanda-forge"
+      ],
+      "destinations": [
+        "3602975000"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Tonawanda",
+      "unresolvedIds": [],
+      "addedIds": [
+        "1440-main-street",
+        "1660-niagara-street-sediment",
+        "1827-fillmore-former-quarry",
+        "330-maple-road-buffalo-shooting-club",
+        "379-genesee-street",
+        "59-memorial-drive",
+        "amherst-central-park-westwood-country-club",
+        "billy-wilson-park-hopkins-road-dump",
+        "black-rock-canal",
+        "booth-oil-north-tonawanda",
+        "buffalo-gas-light-tonawanda-street",
+        "buffalo-weaving-belting",
+        "chemical-leaman-tank-lines",
+        "curtiss-malt-house",
+        "durez-occidental-north-tonawanda",
+        "former-american-axle-east-delavan",
+        "former-buffalo-forge-property",
+        "former-gleasons-nursery",
+        "former-trico-plant",
+        "frontier-chemical-pendleton",
+        "gastown-former-mgp",
+        "gratwick-riverside-park",
+        "griffon-park-landfill",
+        "iroquois-gas-westwood",
+        "lasalle-reservoir-quarry-landfill",
+        "leslie-street-asbestos-dump",
+        "lorrain-buffalo-pesticide",
+        "main-hertel-the-rails",
+        "michael-heyman-east-ferry",
+        "morgan-materials",
+        "motor-frog-islands-restoration",
+        "niagara-county-refuse",
+        "niagara-river-waterway",
+        "niagara-sanitation-nash-road-landfill",
+        "niagara-transformer-cheektowaga",
+        "northtown-plaza-former-dry-cleaner",
+        "pettit-flume-durez-outfall",
+        "pierce-arrow-manufacturing-complex",
+        "pratt-lambert-scajaquada",
+        "pratt-letchworth-foundry",
+        "remington-rand-north-tonawanda",
+        "scajaquada-creek",
+        "spaulding-fibre-tonawanda",
+        "strawberry-island-restoration",
+        "two-mile-creek-tonawanda",
+        "vibratech",
+        "webb-road-grand-island",
+        "williamsville-water-mills"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Town of Wheatfield",
+      "originalIds": [
+        "bell-aerospace-impoundment"
+      ],
+      "destinations": [
+        "3606381380"
+      ],
+      "legacyHref": "/communities/browse?legacy=Town%20of%20Wheatfield",
+      "unresolvedIds": [],
+      "addedIds": [
+        "bergholtz-creek",
+        "niagara-county-refuse",
+        "niagara-falls-air-reserve-pfas",
+        "niagara-sanitation-nash-road-landfill"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Village of Cattaraugus",
+      "originalIds": [
+        "bush-industries-cattaraugus"
+      ],
+      "destinations": [
+        "3613024"
+      ],
+      "legacyHref": "/communities/browse?legacy=Village%20of%20Cattaraugus",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Wellsville",
+      "originalIds": [
+        "sinclair-refinery-wellsville"
+      ],
+      "destinations": [
+        "3600379103"
+      ],
+      "legacyHref": "/communities/browse?legacy=Wellsville",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "West Seneca",
+      "originalIds": [
+        "mineral-springs-road-former-mgp"
+      ],
+      "destinations": [
+        "3602980918"
+      ],
+      "legacyHref": "/communities/browse?legacy=West%20Seneca",
+      "unresolvedIds": [],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Western New York river corridor",
+      "originalIds": [
+        "niagara-river-waterway"
+      ],
+      "destinations": [],
+      "legacyHref": "/communities/browse?legacy=Western%20New%20York%20river%20corridor",
+      "unresolvedIds": [
+        "niagara-river-waterway"
+      ],
+      "addedIds": [],
+      "missingIds": []
+    },
+    {
+      "label": "Wheatfield",
+      "originalIds": [
+        "niagara-sanitation-nash-road-landfill",
+        "niagara-county-refuse"
+      ],
+      "destinations": [
+        "3606381380"
+      ],
+      "legacyHref": "/communities/browse?legacy=Wheatfield",
+      "unresolvedIds": [],
+      "addedIds": [
+        "bell-aerospace-impoundment",
+        "bergholtz-creek",
+        "niagara-falls-air-reserve-pfas"
+      ],
+      "missingIds": []
+    },
+    {
+      "label": "Williamsville / Town of Amherst",
+      "originalIds": [
+        "williamsville-water-mills"
+      ],
+      "destinations": [
+        "3602902000",
+        "3682084"
+      ],
+      "legacyHref": "/communities/browse?legacy=Williamsville%20%2F%20Town%20of%20Amherst",
+      "unresolvedIds": [],
+      "addedIds": [
+        "330-maple-road-buffalo-shooting-club",
+        "amherst-central-park-westwood-country-club",
+        "billy-wilson-park-hopkins-road-dump",
+        "former-gleasons-nursery",
+        "northtown-plaza-former-dry-cleaner"
+      ],
+      "missingIds": []
+    }
+  ]
+}

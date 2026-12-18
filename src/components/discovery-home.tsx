@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { AtlasSearch } from "@/components/atlas-search";
-import { CommunityBrowser } from "@/components/community-browser";
+import { CommunityBrowser } from "@/components/community-picker";
 import { LazyAtlasMap } from "@/components/lazy-atlas-map";
 import { FeaturedPlaces } from "@/components/featured-places";
 import { RecentUpdates } from "@/components/recent-updates";
