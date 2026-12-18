@@ -1,0 +1,13 @@
+# Phase 2 production release — December 18, 2026
+
+Scott explicitly requested “Publish it” after receiving the Phase 2 feature summary. This supersedes the attachment’s preview-only instruction. Release includes the community selector/crosswalk, named featured stories, grouped homepage news with complete archive, consolidated footer, sourced daily fact and two reading introductions documented in `phase-two-preview-2026-12-18.md`.
+
+Fetching origin confirmed `main` still at `3f97614ec91fab1b3595c57fe39f68fa052a696e`; no intervening production research needed reconciliation. All 235 original place records, 21 original updates, 29 image records and 73 original community result sets remain identical. The existing seven guides and all original coordinates/geometry are unchanged. Presentation was split into reversible commits.
+
+Preflight passed: optimized webpack preview build/TypeScript, lint, search, community geometry/search tests, nearby and geocoding tests; daily-fact and 73-label crosswalk tests; 40 responsive page/viewport checks; all 72 canonical destinations; no-JavaScript browsing, keyboard and Back restoration; saved Canalside map and CSO 017 context; reviewed preservation of all 505 baseline URLs, individual article/citation relationships, links, anchors, titles and canonicals. There are zero unexplained preservation differences. Final visual review caught inherited global footer grid/low-contrast disclosure styling; explicit shared-footer layout and text colors correct that issue.
+
+Production uses the established Vercel Git integration on `origin/main`. Fast-forward main after final validation; keep the primary checkout’s unrelated untracked `.tmp/` and `outputs/` intact. Build in the primary checkout with `WNYATLAS_REDESIGN_PREVIEW=0`, `VERCEL_ENV=production`; the preview worktree’s ignored environment file is not merged or pushed. Verify GitHub Production deployment success for the exact pushed SHA, then check the public homepage, municipal result identity, original archive anchors, North Aud sources, saved Canalside map, production indexing/canonicals, and absence of the preview banner.
+
+Existing baseline 404 paths, incomplete external-source accessibility, remaining reading/photo review, physical devices and human screen-reader testing are documented in the preview report. No new unsupported repair, waste-origin or current-exposure finding was introduced.
+
+Rollback: restore the prior production deployment at `3f97614` or revert only the affected Phase 2 presentation commits. Preserve any newer research added after this release; do not replace current data with the historical snapshot. Private verified baseline bundle and detailed test/screenshot artifacts remain in `tmp/phase-two/` in the preview checkout.
