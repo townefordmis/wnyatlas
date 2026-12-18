@@ -4,10 +4,11 @@ import "./globals.css";
 import "./redesign.css";
 import "./reading-layout.css";
 import "./communities.css";
+import "./phase-two.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
 import { NearbySearchProvider } from "@/components/nearby-search-context";
 
-import { SiteContactFooter } from "@/components/site-contact-footer";
+import { SiteContactFooter } from "@/components/atlas-footer";
 import { BackToTop } from "@/components/back-to-top";
 import { SiteAnalytics } from "@/components/site-analytics";
 
