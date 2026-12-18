@@ -120,6 +120,7 @@ if (mode === "self-test") {
 } else {
   const before = JSON.parse(fs.readFileSync(`${directory}/baseline.json`, "utf8"));
   const after = await capture();
+  fs.writeFileSync(`${directory}/preview.json`, JSON.stringify(after, null, 2));
   const issues = differences(before, after);
   if (process.env.ATLAS_REQUIRE_READING_LAYOUT === "1") {
     const places = after.pages.filter((page) => page.status === 200 && page.url.startsWith("/sites/") && !page.url.includes("?"));
