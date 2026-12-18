@@ -19,7 +19,11 @@ const wanted=new Set(old.flatMap(o=>parts(o.label)));
 const features=[...municipal,...villages].filter(f=>wanted.has(norm(f.properties.BASENAME))||communities.some(c=>c.id===f.properties.GEOID));
 const catalog=features.map(f=>{
  const p=f.properties,g=communities.find(c=>c.id===p.GEOID),kind=p.LSADC==='25'?'City':p.LSADC==='43'?'Town':'Village';
- const county=p.COUNTY?counties[p.COUNTY]:[...new Set(featuredSites.filter(s=>pointInCommunity(s.coordinates,f.geometry)).map(s=>s.county))].join(' / ');
+ const rings=f.geometry.type==='Polygon'?f.geometry.coordinates:f.geometry.coordinates.flat();
+ const points=rings.flat(),center=[points.reduce((n,p)=>n+p[0],0)/points.length,points.reduce((n,p)=>n+p[1],0)/points.length];
+ // Move boundary samples slightly inward: a shared border alone is not county membership.
+ const samples=points.filter((_,i)=>i%Math.max(1,Math.floor(points.length/40))===0).map(p=>[p[0]*.999+center[0]*.001,p[1]*.999+center[1]*.001]).filter(p=>pointInCommunity(p,f.geometry));
+ const county=p.COUNTY?counties[p.COUNTY]:[...new Set(municipal.filter(parent=>samples.some(point=>pointInCommunity(point,parent.geometry))).map(parent=>counties[parent.properties.COUNTY]))].sort().join(' / ');
  return {id:p.GEOID,name:`${p.BASENAME} (${kind.toLowerCase()})`,baseName:p.BASENAME,kind,county:county||'Regional',guide:g?`/communities/${g.slug}`:null,source:source+(kind==='Village'?'4':'1'),aliases:old.filter(o=>parts(o.label).includes(norm(p.BASENAME))).map(o=>o.label),associations:[]};
 });
 for(const c of catalog){
@@ -38,7 +42,7 @@ const crosswalk=old.map(o=>{
  const tokens=parts(o.label);
  const destinations=retained.filter(c=>tokens.includes(norm(c.baseName))&&(!/^Town of /i.test(o.label)||c.kind==='Town')&&(!/^City of /i.test(o.label)||c.kind==='City'));
  const covered=new Set(destinations.flatMap(c=>c.associations.map(a=>a.id)));
- return {label:o.label,originalIds:o.ids,destinations:destinations.map(c=>c.id),legacyHref:`/communities/browse?legacy=${encodeURIComponent(o.label)}`,unresolvedIds:o.ids.filter(id=>!covered.has(id)),addedIds:[...covered].filter(id=>!o.ids.includes(id)).sort(),missingIds:[]};
+ return {label:o.label,originalIds:o.ids,destinations:destinations.map(c=>c.id),legacyHref:`/communities/browse?legacy=${encodeURIComponent(o.label)}`,reviewReason:/^(Niagara|Tonawanda)( \/ Niagara River)?$/.test(o.label)?'Unqualified original wording remains unresolved; any inside association describes only the independently checked representative point.':null,unresolvedIds:o.ids.filter(id=>!covered.has(id)),addedIds:[...covered].filter(id=>!o.ids.includes(id)).sort(),missingIds:[]};
 });
 const data={reviewed:'2026-12-18',baseline:'3f97614ec91fab1b3595c57fe39f68fa052a696e',method:'Inside means a mapped point within the cited administrative boundary, not an entire property. Seven existing guides retain their own county/Census boundary rules, five-mile nearby lists and review queue. Explicit multi-place wording supports wider-area context only. Unresolved legacy labels remain available verbatim. Point geometry does not prove contamination or jurisdiction of a whole waterway.',communities:retained,crosswalk};
 fs.writeFileSync('src/data/community-directory.json',JSON.stringify(data,null,2)+'\n');

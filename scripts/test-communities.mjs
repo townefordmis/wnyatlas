@@ -33,8 +33,8 @@ for (const community of communities) {
 }
 assert.equal(findCommunity('not-a-community'), undefined);
 for (const [query, slug] of [['Town of Tonawanda','town-of-tonawanda'], ['City of Tonawanda','city-of-tonawanda'], ['Buffalo','buffalo'], ['Hamburg','hamburg']]) { const results = communityDiscoveryResults(query).filter((result) => result.kind === 'Communities'); assert.equal(results.length, 1); assert.equal(results[0].href, `/communities/${slug}`); }
-assert.equal(communityDiscoveryResults('Tonawanda').filter((r) => r.kind === 'Communities').length, 2);
-assert.equal(communityDiscoveryResults('North Tonawanda').filter((r) => r.kind === 'Communities').length, 0);
+assert.equal(communityDiscoveryResults('Tonawanda').filter((r) => r.kind === 'Communities').length, 3);
+assert.equal(communityDiscoveryResults('North Tonawanda').filter((r) => r.kind === 'Communities').length, 1);
 assert(communityDiscoveryResults('C915406').some((r) => r.href === '/sites/canalside-north-aud-block'));
 console.log('Community tests passed: independent geometry/hole/multipolygon and distance checks; seven distinct municipal IDs; Town/City isolation; village inclusion; shared, nearby and review separation; source conflict exclusions; exact community and existing DEC-number searches.');
 console.log(JSON.stringify(Object.fromEntries(communities.map((c) => [c.slug, Object.fromEntries(Object.entries(all[c.slug]).map(([key, value]) => [key, value.length]))])), null, 2));

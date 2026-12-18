@@ -112,28 +112,6 @@
       ]
     },
     {
-      "id": "3629630",
-      "name": "Gowanda (village)",
-      "baseName": "Gowanda",
-      "kind": "Village",
-      "county": "Cattaraugus",
-      "guide": null,
-      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
-      "aliases": [
-        "Gowanda"
-      ],
-      "associations": [
-        {
-          "id": "peter-cooper-gowanda",
-          "status": "inside"
-        },
-        {
-          "id": "moench-tanning-gowanda",
-          "status": "inside"
-        }
-      ]
-    },
-    {
       "id": "3600937825",
       "name": "Ischua (town)",
       "baseName": "Ischua",
@@ -282,6 +260,24 @@
       ]
     },
     {
+      "id": "3659498",
+      "name": "Portville (village)",
+      "baseName": "Portville",
+      "kind": "Village",
+      "county": "Cattaraugus",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Olean / Portville"
+      ],
+      "associations": [
+        {
+          "id": "olean-well-field-superfund",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
       "id": "3600960587",
       "name": "Randolph (town)",
       "baseName": "Randolph",
@@ -338,6 +334,28 @@
         {
           "id": "little-valley-superfund",
           "status": "wider area"
+        }
+      ]
+    },
+    {
+      "id": "3629630",
+      "name": "Gowanda (village)",
+      "baseName": "Gowanda",
+      "kind": "Village",
+      "county": "Cattaraugus / Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Gowanda"
+      ],
+      "associations": [
+        {
+          "id": "peter-cooper-gowanda",
+          "status": "inside"
+        },
+        {
+          "id": "moench-tanning-gowanda",
+          "status": "inside"
         }
       ]
     },
@@ -1788,6 +1806,34 @@
       ]
     },
     {
+      "id": "3641135",
+      "name": "Lancaster (village)",
+      "baseName": "Lancaster",
+      "kind": "Village",
+      "county": "Erie",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lancaster / Depew / Cheektowaga",
+        "Lancaster and Clarence",
+        "Lancaster, Depew, Cheektowaga, and Buffalo"
+      ],
+      "associations": [
+        {
+          "id": "scajaquada-creek",
+          "status": "wider area"
+        },
+        {
+          "id": "lancaster-sanitary-landfill",
+          "status": "wider area"
+        },
+        {
+          "id": "cayuga-creek-erie-county",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
       "id": "3602950716",
       "name": "Newstead (town)",
       "baseName": "Newstead",
@@ -2529,6 +2575,29 @@
       ]
     },
     {
+      "id": "3642147",
+      "name": "Lewiston (village)",
+      "baseName": "Lewiston",
+      "kind": "Village",
+      "county": "Niagara",
+      "guide": null,
+      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "aliases": [
+        "Lewiston",
+        "Lewiston and Porter"
+      ],
+      "associations": [
+        {
+          "id": "niagara-falls-storage-site-vicinity-properties",
+          "status": "wider area"
+        },
+        {
+          "id": "lake-ontario-ordnance-works-loow",
+          "status": "wider area"
+        }
+      ]
+    },
+    {
       "id": "3606343082",
       "name": "Lockport (city)",
       "baseName": "Lockport",
@@ -3209,75 +3278,6 @@
       ]
     },
     {
-      "id": "3641135",
-      "name": "Lancaster (village)",
-      "baseName": "Lancaster",
-      "kind": "Village",
-      "county": "Regional",
-      "guide": null,
-      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
-      "aliases": [
-        "Lancaster / Depew / Cheektowaga",
-        "Lancaster and Clarence",
-        "Lancaster, Depew, Cheektowaga, and Buffalo"
-      ],
-      "associations": [
-        {
-          "id": "scajaquada-creek",
-          "status": "wider area"
-        },
-        {
-          "id": "lancaster-sanitary-landfill",
-          "status": "wider area"
-        },
-        {
-          "id": "cayuga-creek-erie-county",
-          "status": "wider area"
-        }
-      ]
-    },
-    {
-      "id": "3642147",
-      "name": "Lewiston (village)",
-      "baseName": "Lewiston",
-      "kind": "Village",
-      "county": "Regional",
-      "guide": null,
-      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
-      "aliases": [
-        "Lewiston",
-        "Lewiston and Porter"
-      ],
-      "associations": [
-        {
-          "id": "niagara-falls-storage-site-vicinity-properties",
-          "status": "wider area"
-        },
-        {
-          "id": "lake-ontario-ordnance-works-loow",
-          "status": "wider area"
-        }
-      ]
-    },
-    {
-      "id": "3659498",
-      "name": "Portville (village)",
-      "baseName": "Portville",
-      "kind": "Village",
-      "county": "Regional",
-      "guide": null,
-      "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
-      "aliases": [
-        "Olean / Portville"
-      ],
-      "associations": [
-        {
-          "id": "olean-well-field-superfund",
-          "status": "wider area"
-        }
-      ]
-    },
-    {
       "id": "3612102418",
       "name": "Arcade (town)",
       "baseName": "Arcade",
@@ -3325,6 +3325,7 @@
         "3602950716"
       ],
       "legacyHref": "/communities/browse?legacy=Akron%20%2F%20Town%20of%20Newstead",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3342,6 +3343,7 @@
         "3602902000"
       ],
       "legacyHref": "/communities/browse?legacy=Amherst",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "williamsville-water-mills"
@@ -3358,6 +3360,7 @@
         "3602407"
       ],
       "legacyHref": "/communities/browse?legacy=Arcade",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3371,6 +3374,7 @@
         "3600902759"
       ],
       "legacyHref": "/communities/browse?legacy=Ashford",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3386,6 +3390,7 @@
         "3603704726"
       ],
       "legacyHref": "/communities/browse?legacy=Batavia",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "batavia-landfill"
@@ -3402,6 +3407,7 @@
         "3606849"
       ],
       "legacyHref": "/communities/browse?legacy=Blasdell",
+      "reviewReason": null,
       "unresolvedIds": [
         "woodlawn-beach"
       ],
@@ -3417,6 +3423,7 @@
         "3602907894"
       ],
       "legacyHref": "/communities/browse?legacy=Brant",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3477,6 +3484,7 @@
         "3602911000"
       ],
       "legacyHref": "/communities/browse?legacy=Buffalo",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "330-maple-road-buffalo-shooting-club",
@@ -3545,6 +3553,7 @@
         "3602975000"
       ],
       "legacyHref": "/communities/browse?legacy=Buffalo%20and%20Tonawanda",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -3666,6 +3675,7 @@
         "3603711572"
       ],
       "legacyHref": "/communities/browse?legacy=Byron",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3684,6 +3694,7 @@
         "3602915011"
       ],
       "legacyHref": "/communities/browse?legacy=Cheektowaga",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -3758,6 +3769,7 @@
         "3602974166"
       ],
       "legacyHref": "/communities/browse?legacy=City%20of%20Tonawanda",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1660-niagara-street-sediment",
@@ -3822,6 +3834,7 @@
         "3602915825"
       ],
       "legacyHref": "/communities/browse?legacy=Clarence",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "lancaster-sanitary-landfill"
@@ -3837,6 +3850,7 @@
         "3600919840"
       ],
       "legacyHref": "/communities/browse?legacy=Dayton%20%2F%20Markhams",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3850,6 +3864,7 @@
         "3620313"
       ],
       "legacyHref": "/communities/browse?legacy=Depew",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "cayuga-creek-erie-county",
@@ -3874,6 +3889,7 @@
         "3601321105"
       ],
       "legacyHref": "/communities/browse?legacy=Dunkirk",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3887,6 +3903,7 @@
         "3602923415"
       ],
       "legacyHref": "/communities/browse?legacy=Eden",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3901,6 +3918,7 @@
         "3624020"
       ],
       "legacyHref": "/communities/browse?legacy=Ellicottville",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3915,6 +3933,7 @@
         "3625164"
       ],
       "legacyHref": "/communities/browse?legacy=Falconer",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3929,6 +3948,7 @@
         "3601327606"
       ],
       "legacyHref": "/communities/browse?legacy=French%20Creek%20%2F%20Clymer",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3943,6 +3963,7 @@
         "3601312639"
       ],
       "legacyHref": "/communities/browse?legacy=Frewsburg%20%2F%20Town%20of%20Carroll",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3957,6 +3978,7 @@
         "3629630"
       ],
       "legacyHref": "/communities/browse?legacy=Gowanda",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -3970,6 +3992,7 @@
         "3602929828"
       ],
       "legacyHref": "/communities/browse?legacy=Grand%20Island",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "motor-frog-islands-restoration",
@@ -3986,6 +4009,7 @@
         "3602929828"
       ],
       "legacyHref": "/communities/browse?legacy=Grand%20Island%20%2F%20Niagara%20River",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "pettit-flume-durez-outfall",
@@ -4003,6 +4027,7 @@
         "3602931654"
       ],
       "legacyHref": "/communities/browse?legacy=Hamburg",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "619-exchange-street",
@@ -4045,6 +4070,7 @@
         "3635155"
       ],
       "legacyHref": "/communities/browse?legacy=Holley",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4067,6 +4093,7 @@
         "3601338264"
       ],
       "legacyHref": "/communities/browse?legacy=Jamestown",
+      "reviewReason": null,
       "unresolvedIds": [
         "anderson-cleaners-jamestown"
       ],
@@ -4084,6 +4111,7 @@
         "3602940189"
       ],
       "legacyHref": "/communities/browse?legacy=Lackawanna",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "379-genesee-street",
@@ -4133,6 +4161,7 @@
         "3641069"
       ],
       "legacyHref": "/communities/browse?legacy=Lakewood",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4149,6 +4178,7 @@
         "3641135"
       ],
       "legacyHref": "/communities/browse?legacy=Lancaster%20%2F%20Depew%20%2F%20Cheektowaga",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -4229,6 +4259,7 @@
         "3641135"
       ],
       "legacyHref": "/communities/browse?legacy=Lancaster%20and%20Clarence",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "cayuga-creek-erie-county",
@@ -4249,6 +4280,7 @@
         "3641135"
       ],
       "legacyHref": "/communities/browse?legacy=Lancaster%2C%20Depew%2C%20Cheektowaga%2C%20and%20Buffalo",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -4329,6 +4361,7 @@
         "3642026"
       ],
       "legacyHref": "/communities/browse?legacy=Le%20Roy",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4346,6 +4379,7 @@
         "3642147"
       ],
       "legacyHref": "/communities/browse?legacy=Lewiston",
+      "reviewReason": null,
       "unresolvedIds": [
         "niagara-falls-storage-site"
       ],
@@ -4363,10 +4397,11 @@
       ],
       "destinations": [
         "3606342158",
-        "3606359267",
-        "3642147"
+        "3642147",
+        "3606359267"
       ],
       "legacyHref": "/communities/browse?legacy=Lewiston%20and%20Porter",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "cwm-model-city",
@@ -4389,6 +4424,7 @@
         "3600964760"
       ],
       "legacyHref": "/communities/browse?legacy=Little%20Valley%E2%80%93Salamanca%20corridor",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "salamanca-former-mgp"
@@ -4412,6 +4448,7 @@
         "3606343093"
       ],
       "legacyHref": "/communities/browse?legacy=Lockport",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "eighteenmile-creek-superfund"
@@ -4429,6 +4466,7 @@
         "3606350232"
       ],
       "legacyHref": "/communities/browse?legacy=Lockport%20and%20Newfane",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "former-electruk-battery",
@@ -4452,6 +4490,7 @@
         "3643918"
       ],
       "legacyHref": "/communities/browse?legacy=Lyndonville",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4465,6 +4504,7 @@
         "3600944237"
       ],
       "legacyHref": "/communities/browse?legacy=Machias",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4479,6 +4519,7 @@
         "3646239"
       ],
       "legacyHref": "/communities/browse?legacy=Mayville",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4493,6 +4534,7 @@
         "3646415"
       ],
       "legacyHref": "/communities/browse?legacy=Medina",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4506,6 +4548,7 @@
         "3646998"
       ],
       "legacyHref": "/communities/browse?legacy=Middleport",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4519,6 +4562,7 @@
         "3606351033"
       ],
       "legacyHref": "/communities/browse?legacy=Niagara",
+      "reviewReason": "Unqualified original wording remains unresolved; any inside association describes only the independently checked representative point.",
       "unresolvedIds": [],
       "addedIds": [
         "carborundum-globar-site",
@@ -4577,6 +4621,7 @@
         "3606351055"
       ],
       "legacyHref": "/communities/browse?legacy=Niagara%20Falls",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "5565-river-road",
@@ -4624,6 +4669,7 @@
         "3606351055"
       ],
       "legacyHref": "/communities/browse?legacy=Niagara%20Falls%20and%20Town%20of%20Niagara",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "21st-street-asbestos",
@@ -4698,6 +4744,7 @@
         "3606381380"
       ],
       "legacyHref": "/communities/browse?legacy=Niagara%20Falls%20and%20Wheatfield",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "21st-street-asbestos",
@@ -4772,6 +4819,7 @@
         "3606351055"
       ],
       "legacyHref": "/communities/browse?legacy=Niagara%20and%20Niagara%20Falls",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "21st-street-asbestos",
@@ -4849,6 +4897,7 @@
         "3606353682"
       ],
       "legacyHref": "/communities/browse?legacy=North%20Tonawanda",
+      "reviewReason": null,
       "unresolvedIds": [
         "pettit-flume-durez-outfall"
       ],
@@ -4866,6 +4915,7 @@
         "3603754166"
       ],
       "legacyHref": "/communities/browse?legacy=Oakfield",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4883,6 +4933,7 @@
         "3600954727"
       ],
       "legacyHref": "/communities/browse?legacy=Olean",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "olean-well-field-superfund"
@@ -4901,6 +4952,7 @@
         "3659498"
       ],
       "legacyHref": "/communities/browse?legacy=Olean%20%2F%20Portville",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "alcas-cutlery",
@@ -4920,6 +4972,7 @@
         "3606357111"
       ],
       "legacyHref": "/communities/browse?legacy=Pendleton%20%2F%20North%20Tonawanda",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "booth-oil-north-tonawanda",
@@ -4938,6 +4991,7 @@
         "3601358981"
       ],
       "legacyHref": "/communities/browse?legacy=Pomfret",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4951,6 +5005,7 @@
         "3606359267"
       ],
       "legacyHref": "/communities/browse?legacy=Porter",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "lake-ontario-ordnance-works-loow",
@@ -4968,6 +5023,7 @@
         "3600960587"
       ],
       "legacyHref": "/communities/browse?legacy=Randolph",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -4982,6 +5038,7 @@
         "3600964760"
       ],
       "legacyHref": "/communities/browse?legacy=Salamanca",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "little-valley-superfund"
@@ -4997,6 +5054,7 @@
         "3602965277"
       ],
       "legacyHref": "/communities/browse?legacy=Sardinia%20%2F%20Chaffee",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5011,6 +5069,7 @@
         "3607366751"
       ],
       "legacyHref": "/communities/browse?legacy=Shelby%20and%20Ridgeway",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "fisher-price-medina",
@@ -5029,6 +5088,7 @@
         "3602975000"
       ],
       "legacyHref": "/communities/browse?legacy=Tonawanda",
+      "reviewReason": "Unqualified original wording remains unresolved; any inside association describes only the independently checked representative point.",
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -5110,6 +5170,7 @@
         "3602975000"
       ],
       "legacyHref": "/communities/browse?legacy=Tonawanda%20%2F%20Niagara%20River",
+      "reviewReason": "Unqualified original wording remains unresolved; any inside association describes only the independently checked representative point.",
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -5191,6 +5252,7 @@
         "3603704726"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Batavia",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5205,6 +5267,7 @@
         "3600937825"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Ischua",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5228,6 +5291,7 @@
         "3606351033"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Niagara",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "cayuga-creek-niagara-county",
@@ -5249,6 +5313,7 @@
         "3606351033"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Niagara%20%2F%20Niagara%20Falls",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "carborundum-globar-site",
@@ -5299,6 +5364,7 @@
         "3602975000"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Tonawanda",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "1440-main-street",
@@ -5361,6 +5427,7 @@
         "3606381380"
       ],
       "legacyHref": "/communities/browse?legacy=Town%20of%20Wheatfield",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "bergholtz-creek",
@@ -5379,6 +5446,7 @@
         "3613024"
       ],
       "legacyHref": "/communities/browse?legacy=Village%20of%20Cattaraugus",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5392,6 +5460,7 @@
         "3600379103"
       ],
       "legacyHref": "/communities/browse?legacy=Wellsville",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5405,6 +5474,7 @@
         "3602980918"
       ],
       "legacyHref": "/communities/browse?legacy=West%20Seneca",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [],
       "missingIds": []
@@ -5416,6 +5486,7 @@
       ],
       "destinations": [],
       "legacyHref": "/communities/browse?legacy=Western%20New%20York%20river%20corridor",
+      "reviewReason": null,
       "unresolvedIds": [
         "niagara-river-waterway"
       ],
@@ -5432,6 +5503,7 @@
         "3606381380"
       ],
       "legacyHref": "/communities/browse?legacy=Wheatfield",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "bell-aerospace-impoundment",
@@ -5450,6 +5522,7 @@
         "3682084"
       ],
       "legacyHref": "/communities/browse?legacy=Williamsville%20%2F%20Town%20of%20Amherst",
+      "reviewReason": null,
       "unresolvedIds": [],
       "addedIds": [
         "330-maple-road-buffalo-shooting-club",
