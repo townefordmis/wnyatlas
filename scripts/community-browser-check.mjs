@@ -28,13 +28,13 @@ try {
   assert.equal(await page.locator('main').getAttribute('data-community-id'), '3602975000');
   assert.equal(await page.locator('#local-records [data-site-id="tonawanda-coke"]').count(), 1);
   assert.equal(await page.locator('#local-records [data-site-id="spaulding-fibre-tonawanda"]').count(), 0);
-  assert.equal(await page.locator('#location-review [data-site-id="5565-river-road"]').count(), 1);
+  assert.equal(await page.locator('#local-records [data-site-id="5565-river-road"]').count(), 1);
   await page.getByRole('link', { name: 'Open City of Tonawanda →', exact: true }).click(); await page.waitForURL('**/communities/city-of-tonawanda');
   assert.equal(await page.locator('main').getAttribute('data-community-id'), '3602974166');
   assert.equal(await page.locator('#local-records [data-site-id="spaulding-fibre-tonawanda"]').count(), 1);
   assert.equal(await page.locator('#local-records [data-site-id="tonawanda-coke"]').count(), 0);
   assert.equal(await page.locator('#local-records [data-site-id="5565-river-road"]').count(), 0);
-  assert.match(await page.locator('#location-review').innerText(), /Town of Tonawanda/);
+  assert.match(await page.locator('#community-sources').innerText(), /county parcel and municipal layers agree/);
   await page.getByRole('button', { name: 'Open interactive map', exact: true }).click();
   await page.locator('.community-pin').first().waitFor();
   const hidden = await page.locator('.community-pin.is-nearby').evaluateAll((elements) => elements.every((e) => e.style.display === 'none')); assert(hidden);

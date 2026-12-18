@@ -100,16 +100,25 @@
     "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=379%20Genesee%20Street%2C%20Buffalo%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
     "reason": "Score-100 PointAddress match corroborated by Erie parcel 111.40-4-8.1. EPA's published coordinate is about 490 metres southwest and is not used. This marker identifies the documented street address, not a measured release or the original source of the shipped waste."
   },
-
   "canalside-north-aud-block": {
-    "kind": "dec-site", "siteCode": "C915406", "reviewed": "2026-12-14",
-    "coordinates": [-78.87743213542889, 42.87865241551518],
+    "kind": "dec-site",
+    "siteCode": "C915406",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.87743213542889,
+      42.87865241551518
+    ],
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915406",
     "reason": "Official DEC C915406 representative point, checked December 14, 2026. It locates North Aud Block, not the adjacent rink or Great Lawn. It is not a surveyed cleanup boundary or the location of the historical 11,400 ppm subsurface lead sample."
   },
   "canalside-heritage-point": {
-    "kind": "dec-site", "siteCode": "C915347", "reviewed": "2026-12-14",
-    "coordinates": [-78.87750323086107, 42.87759993009052],
+    "kind": "dec-site",
+    "siteCode": "C915347",
+    "reviewed": "2026-12-14",
+    "coordinates": [
+      -78.87750323086107,
+      42.87759993009052
+    ],
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915347",
     "reason": "Official DEC C915347 representative point, checked December 14, 2026. The regulatory name is 130 Main Street; the certificate lists 106 Main Street and 0.491 acres. This point is separate from North Aud Block and is not a surveyed certificate boundary or a waterfront-wide finding."
   },
@@ -117,14 +126,20 @@
     "kind": "dec-site",
     "siteCode": "C915010",
     "reviewed": "2026-12-14",
-    "coordinates": [-78.883127518339819, 42.998894626580842],
+    "coordinates": [
+      -78.88312751833982,
+      42.99889462658084
+    ],
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915010",
     "reason": "Marker follows the official DEC C915010 representative point for Bisonite Paint at 2268 Military Road, checked December 14, 2026. It identifies the current cleanup property, not the whole historical factory, a surveyed boundary or a sampling location."
   },
   "3800-highland-avenue-sanitizer-removal": {
     "kind": "address",
     "reviewed": "2026-12-14",
-    "coordinates": [-79.044654443415, 43.123430243285],
+    "coordinates": [
+      -79.044654443415,
+      43.123430243285
+    ],
     "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3800%20Highland%20Avenue%2C%20Niagara%20Falls%2C%20NY&outFields=Match_addr,Addr_type,Score&f=pjson",
     "reason": "Marker uses the Esri PointAddress match for 3800 Highland Avenue, Niagara Falls, NY 14305, score 100, checked December 14, 2026. It is a public address point, not the stockpile location, a surveyed parcel outline or a groundwater contamination boundary."
   },
@@ -311,5 +326,27 @@
     ],
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915063",
     "reason": "Official DEC 915063 representative site point, checked December 17, 2026. It is not a surveyed property or cleanup boundary, an outfall, a sampling location or an off-site contamination extent. Replaces the older contextual point near -78.918, 43.012; the River Road/INS Equipment site remains separate."
+  },
+  "5565-river-road": {
+    "kind": "dec-site",
+    "siteCode": "915239",
+    "reviewed": "2026-12-18",
+    "coordinates": [
+      -78.90891654885094,
+      43.0029359160936
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915239",
+    "reason": "Official DEC 915239 site point, inside the DEC site polygon and Erie County parcel 52.06-3-8 (SWIS 146489, Town of Tonawanda). The March 2025 investigation plan also identifies the Town. The earlier apparent City conflict came from the Census municipal outline, not a materially displaced site point; the Town and City guides now use county municipal geometry. This is a representative site point, not the property boundary, a waste deposit or a contamination extent."
+  },
+  "mineral-springs-road-former-mgp": {
+    "kind": "dec-site",
+    "siteCode": "V00195",
+    "reviewed": "2026-12-18",
+    "coordinates": [
+      -78.79594324689191,
+      42.858805603419
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=V00195",
+    "reason": "Official DEC V00195 point at 365 Mineral Springs Road, inside its DEC site polygon and Erie County parcel 123.16-2-8. Both county and Census municipal checks place it in West Seneca. The March 2025 work-plan site plan corroborates the operating facility between Mineral Springs Road and the eastern railroad. Replaces an older generalized marker in Buffalo; this point does not depict the whole property, remaining contamination or a sampling location."
   }
 }

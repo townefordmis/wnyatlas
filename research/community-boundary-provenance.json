@@ -29,17 +29,30 @@
     {
       "geoid": "3602975000",
       "name": "Tonawanda town",
-      "geometrySha256": "bd34d7496d9731591f272d930c9c458a6c1f966e102748adacbe882bafd8854c"
+      "geometrySha256": "25f18ee4196af1ba4668912f93025669977e3cdadbdbbbbdb6e9a76fffd61ffa",
+      "previousCensusGeometrySha256": "bd34d7496d9731591f272d930c9c458a6c1f966e102748adacbe882bafd8854c",
+      "sourceUrl": "https://gis.erie.gov/server/rest/services/OGIS/ErieCountyNY/MapServer/7"
     },
     {
       "geoid": "3602974166",
       "name": "Tonawanda city",
-      "geometrySha256": "d1558d31785105d4351d555be28d6efae8c775df3c8a07e6023f53c90c0ea878"
+      "geometrySha256": "b49c289052b0047e8f94ff2b7f2500f0727a6058904366a095de4f66439400bb",
+      "previousCensusGeometrySha256": "d1558d31785105d4351d555be28d6efae8c775df3c8a07e6023f53c90c0ea878",
+      "sourceUrl": "https://gis.erie.gov/server/rest/services/OGIS/ErieCountyNY/MapServer/7"
     },
     {
       "geoid": "3606351055",
       "name": "Niagara Falls city",
       "geometrySha256": "2bb74ff5e8b1cdaf3255f5d26c437c0a0693b79b7148bfda9b1b365bcfcdcd81"
     }
-  ]
+  ],
+  "correction": {
+    "date": "2026-12-18",
+    "reason": "Town and City of Tonawanda outlines replaced with county municipal geometry, corroborated by the county-assessed 5565 River Road parcel and DEC documents. Stable jurisdiction IDs retained; five other municipal geometries unchanged.",
+    "sourceUrl": "https://gis.erie.gov/server/rest/services/OGIS/ErieCountyNY/MapServer/7",
+    "countyQuery": "NAME = 'Tonawanda' AND TYPE IN ('Town','City')",
+    "parcelSource": "https://gis.erie.gov/server/rest/services/OGIS/Parcels/MapServer/0",
+    "parcel": "52.06-3-8",
+    "swis": "146489"
+  }
 }

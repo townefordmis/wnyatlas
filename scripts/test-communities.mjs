@@ -20,10 +20,10 @@ const all = Object.fromEntries(communities.map((community) => [community.slug, c
 const within = (slug) => all[slug].within.map(({site}) => site.id);
 assert(within('town-of-tonawanda').includes('tonawanda-coke')); assert(!within('city-of-tonawanda').includes('tonawanda-coke'));
 assert(within('city-of-tonawanda').includes('spaulding-fibre-tonawanda')); assert(!within('town-of-tonawanda').includes('spaulding-fibre-tonawanda'));
-for (const slug of ['town-of-tonawanda','city-of-tonawanda']) { assert(!within(slug).includes('5565-river-road')); assert(all[slug].review.some(({site}) => site.id === '5565-river-road')); assert(!within(slug).includes('booth-oil-north-tonawanda')); }
+assert(within('town-of-tonawanda').includes('5565-river-road')); assert(!within('city-of-tonawanda').includes('5565-river-road')); for (const slug of ['town-of-tonawanda','city-of-tonawanda']) { assert(!all[slug].review.some(({site}) => site.id === '5565-river-road')); assert(!within(slug).includes('booth-oil-north-tonawanda')); }
 assert(within('hamburg').includes('jonnies-porta-signs')); assert(!within('hamburg').includes('bethlehem-steel'));
 assert(within('lackawanna').includes('bethlehem-steel')); assert(!within('buffalo').includes('mineral-springs-road-former-mgp'));
-assert(all.buffalo.review.some(({site}) => site.id === 'mineral-springs-road-former-mgp'));
+assert(!all.buffalo.review.some(({site}) => site.id === 'mineral-springs-road-former-mgp')); assert(all.buffalo.nearby.some(({site}) => site.id === 'mineral-springs-road-former-mgp'));
 assert(all.cheektowaga.shared.some(({site}) => site.id === 'scajaquada-creek'));
 for (const community of communities) {
   const records = all[community.slug], seen = new Set();

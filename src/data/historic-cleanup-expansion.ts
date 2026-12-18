@@ -325,13 +325,13 @@ export const historicCleanupExpansion: AtlasSite[] = [
   {
     id: "5565-river-road",
     name: "5565 River Road",
-    municipality: "Tonawanda",
+    municipality: "Town of Tonawanda",
     county: "Erie",
     category: "cleanup",
     summary:
       "Active Class 2 State Superfund property within Tonawanda's River Road industrial corridor. DEC's sediment inventory identifies PCB-affected sediment associated with the site, requiring the upland property and Niagara River edge to be understood together without assuming one corridor-wide plume.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.908915, 43.002985],
+    coordinates: [-78.90891654885094, 43.0029359160936],
     newsEvents: [
       {
         date: "2013 onward",

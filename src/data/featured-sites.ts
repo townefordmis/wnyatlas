@@ -3062,7 +3062,7 @@ const featuredSiteRecords: AtlasSite[] = [
     summary:
       "Former manufactured-gas plant built in the 1920s and operated into the 1960s. DEC classifies the voluntary cleanup as complete, while groundwater, surface-water, and soil-vapor evaluation continue under site management.",
     evidenceStatus: "well-documented",
-    coordinates: [-78.807, 42.878],
+    coordinates: [-78.79594324689191, 42.858805603419],
     newsEvents: [{ date: "1990-2002", headline: "A working utility service center undergoes phased gasworks cleanup", summary: "Investigations and removals addressed former process areas, separator pits and contaminated soil while portions of the old gas plant remained adapted to new uses; later monitoring carried groundwater, surface-water and vapor questions into site management.", publisher: "New York State Department of Environmental Conservation", url: "https://extapps.dec.ny.gov/data/DecDocs/V00195/Report.VCP.V00195.2002-06-24.Final_Engineering_Report_-Vol_I.pdf", reach: "Local" }],
     sources: [
       {
