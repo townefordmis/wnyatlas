@@ -1,0 +1,76 @@
+/* Shared presentation: no research text, record identity or source order changes. */
+.page-reading-tools { padding: .85rem 5vw; background: var(--paper); border-block: 1px solid var(--line); }
+.reading-tool-links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; }
+.reading-tool-links a { display: inline-flex; min-height: 44px; align-items: center; font-size: .8rem; color: var(--discovery-link); text-decoration: underline; text-underline-offset: .22em; }
+.reading-contents { margin-top: .5rem; border-top: 1px solid var(--line); }
+.reading-contents > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 48px; cursor: pointer; font-size: .9rem; font-weight: 650; }
+.reading-contents > summary::after { content: "+"; margin-left: auto; }
+.reading-contents[open] > summary::after { content: "−"; }
+.reading-contents > summary > span { font-size: .75rem; font-weight: 400; }
+.reading-contents nav { max-height: 60vh; overflow-y: auto; padding: .5rem 0 1rem; }
+.reading-contents ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem 2rem; padding-left: 1.5rem; }
+.reading-contents a { display: inline-flex; min-height: 44px; align-items: center; padding: .3rem; color: var(--discovery-link); font-size: .9rem; line-height: 1.55; overflow-wrap: anywhere; }
+.record-hero { padding: clamp(2rem, 5vw, 4.5rem) 5vw 2.5rem; max-width: 1240px; margin-inline: auto; }
+.record-hero h1 { font: 400 clamp(2.6rem, 5vw, 4.5rem)/1.08 Georgia, serif; letter-spacing: -.035em; max-width: 1050px; margin: .8rem 0 1.2rem; overflow-wrap: anywhere; }
+.record-location { font-size: .95rem; margin-bottom: 1.2rem; }
+.record-summary { font-size: clamp(1.12rem, 1.5vw, 1.3rem); line-height: 1.75; max-width: 72ch; }
+.record-intro-links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 1.25rem; }
+.record-intro-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; color: var(--discovery-link); text-decoration: underline; text-underline-offset: .2em; }
+.record-glance { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0 5vw; border-block: 1px solid var(--line); background: var(--cream); }
+.record-glance > div { min-width: 0; padding: 1.25rem 1rem; border-right: 1px solid var(--line); }
+.record-glance > div:first-child { padding-left: 0; }
+.record-glance dt { font: 600 .65rem/1.5 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .5rem; }
+.record-glance dd { margin: 0; font-size: .95rem; line-height: 1.7; overflow-wrap: anywhere; }
+.record-glance a { color: var(--discovery-link); text-decoration: underline; text-underline-offset: .2em; }
+.record-jumps { display: flex; flex-wrap: wrap; gap: .3rem 1.8rem; padding: .7rem 5vw; border-bottom: 1px solid var(--line); background: var(--paper); }
+.record-jumps a { min-height: 44px; display: inline-flex; align-items: center; font-size: .85rem; color: var(--discovery-link); text-decoration: underline; text-underline-offset: .2em; }
+main:not(.discovery-home) { min-width: 0; }
+main:not(.discovery-home) :where(h1) { text-wrap: balance; overflow-wrap: anywhere; }
+main:not(.discovery-home) :where(h2, h3) { text-wrap: pretty; overflow-wrap: anywhere; }
+main:not(.discovery-home) :where(article > p, article > section > p, .story-body p, .research-status-section > div > p) { font-size: 1.125rem; line-height: 1.75; max-width: 75ch; }
+main:not(.discovery-home) :where(article > section > ul > li, article > section > ol > li, .story-body li) { line-height: 1.75; }
+main:not(.discovery-home) :where(article p a, article li a, .research-status-section p a) { text-decoration: underline; text-underline-offset: .2em; }
+main:not(.discovery-home) :where(article, section) > :where(h2) { font-family: Georgia, serif; font-weight: 400; line-height: 1.2; }
+main:not(.discovery-home) > :is(header, section):has(h1):not(.record-introduction),
+main:not(.discovery-home) > article > header:has(h1) { padding-block: clamp(2rem, 5vw, 4rem); }
+main:not(.discovery-home) > :is(header, section) h1,
+main:not(.discovery-home) > article h1 { font: 400 clamp(2.6rem, 5vw, 4.8rem)/1.08 Georgia, serif; letter-spacing: -.035em; max-width: 1050px; }
+.story-page .pilot-original .story-layout { gap: clamp(2rem, 4vw, 4rem); grid-template-columns: minmax(0, 1fr) minmax(260px, 320px); }
+.story-page .pilot-original .story-body { max-width: 78ch; }
+.story-page .pilot-original .story-body p, .story-page .pilot-original .story-body li { font-size: 1.125rem; line-height: 1.75; }
+.story-page .pilot-original .story-body .eyebrow { font-size: .65rem; }
+.story-page .pilot-original .story-hero h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+.research-status-page .research-status-section { display: block; padding: 3rem max(5vw, calc((100vw - 1120px) / 2)); }
+.research-status-page .research-status-section > div:first-child { margin-bottom: 1.5rem; }
+.research-status-page .research-status-section h2 { font: 400 clamp(1.8rem, 3vw, 2.8rem)/1.2 Georgia, serif; }
+.research-status-page .research-status-section p { max-width: 75ch; }
+main:not(.discovery-home) :where(th, td, figcaption, a) { overflow-wrap: anywhere; }
+main:not(.discovery-home) :where([id]) { scroll-margin-top: 6rem; }
+main:not(.discovery-home) :where(article, section, aside) { min-width: 0; }
+.accountability-article .accountability-article-layout > article { max-width: 78ch; }
+.chemical-page .chemical-profile-hero > p { max-width: 72ch; }
+@media (max-width: 1000px) {
+  .record-glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-glance > div { border-bottom: 1px solid var(--line); }
+  .record-glance > div:nth-child(odd) { padding-left: 0; }
+  .story-page .pilot-original .story-layout { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .reading-tool-links { gap: .2rem 1.1rem; }
+  .reading-tool-links a { font-size: .75rem; }
+  .reading-contents ol { grid-template-columns: minmax(0, 1fr); }
+  .record-glance { padding-inline: 5vw; }
+  .record-glance > div { padding: .9rem .5rem; }
+  .record-glance dt { font-size: .6rem; }
+  .record-glance dd { font-size: .85rem; }
+  .record-hero h1 { font-size: clamp(2.4rem, 11vw, 3.8rem); }
+  .record-jumps { gap: .25rem 1.3rem; }
+  main:not(.discovery-home) :where(article > p, article > section > p, .story-body p, .research-status-section > div > p) { font-size: 1.08rem; }
+}
+@media print {
+  .page-reading-tools, .record-introduction { display: none !important; }
+  main:not(.discovery-home) [id] { scroll-margin-top: 0; }
+  main:not(.discovery-home) :where(article, section, aside) { overflow: visible !important; }
+  .story-page .pilot-original .story-layout { display: block; }
+  main:not(.discovery-home) :where(article > p, article > section > p, .story-body p) { max-width: none; }
+}

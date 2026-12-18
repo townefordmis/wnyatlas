@@ -1,0 +1,21 @@
+{
+  "baselineCommit": "65b377c0d34da970b53dc81130953b4733c36b41",
+  "branch": "codex/sitewide-layout",
+  "previewOnly": true,
+  "originalUrls": 497,
+  "previewUrls": 497,
+  "originalProtectedFiles": 129,
+  "placeReadingLayouts": 235,
+  "preservationIssues": [],
+  "routeFamiliesChecked": 43,
+  "viewportWidths": [320, 390, 768, 1440],
+  "layoutsChecked": 172,
+  "layoutIssues": [],
+  "pageJavaScriptErrors": [],
+  "focusedInteractionsPassed": true,
+  "noJavaScriptResearchChecked": true,
+  "printRecord": "tonawanda-coke",
+  "printPages": 11,
+  "preExisting404s": ["/health/county", "/research", "/research/radiological", "/risks", "/sites", "/sites/diaz-chemical"],
+  "limitations": ["No physical-device test", "No screen-reader or full WCAG audit", "No comprehensive external-citation revalidation", "Existing summaries reused outside the four reviewed pilots"]
+}

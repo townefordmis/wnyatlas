@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { AtlasSearch } from "@/components/atlas-search";
+import { PageReadingTools } from "@/components/page-reading-tools";
 import { previewNavigation } from "@/data/preview-navigation";
 import { featuredSites } from "@/data/featured-sites";
 import { getPublicSiteName } from "@/lib/site-name";
@@ -18,5 +19,5 @@ export function SiteHeader() {
     <nav className="discovery-desktop-nav" aria-label="Main navigation">{groups()}</nav>
     <div className="discovery-header-search">{pathname === "/" ? <a className="discovery-search-jump" href="#home-search">Search the atlas <span aria-hidden="true">⌕</span></a> : <AtlasSearch />}</div>
     <details className="discovery-mobile-nav"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile navigation">{groups()}</nav></details>
-  </header>{segments.length > 1 && <nav className="site-breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{segments.map((segment, index) => { const current = index === segments.length - 1, site = current ? featuredSites.find((site) => site.id === segment) : undefined, href = `/${segments.slice(0, index + 1).join("/")}`; return <span className="breadcrumb-item" key={href}>{current ? <span aria-current="page">{site ? getPublicSiteName(site.name) : routeLabels[segment] ?? segment.replaceAll("-", " ")}</span> : <Link href={href}>{routeLabels[segment] ?? segment.replaceAll("-", " ")}</Link>}{!current && <span aria-hidden="true">/</span>}</span>; })}</nav>}</>;
+  </header>{segments.length > 1 && <nav className="site-breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{segments.map((segment, index) => { const current = index === segments.length - 1, site = current ? featuredSites.find((site) => site.id === segment) : undefined, href = `/${segments.slice(0, index + 1).join("/")}`; return <span className="breadcrumb-item" key={href}>{current ? <span aria-current="page">{site ? getPublicSiteName(site.name) : routeLabels[segment] ?? segment.replaceAll("-", " ")}</span> : <Link href={href}>{routeLabels[segment] ?? segment.replaceAll("-", " ")}</Link>}{!current && <span aria-hidden="true">/</span>}</span>; })}</nav>}<PageReadingTools /></>;
 }

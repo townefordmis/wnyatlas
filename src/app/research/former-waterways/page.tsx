@@ -50,7 +50,7 @@ export default function FormerWaterwaysResearchPage() {
       </section>
 
       <ResearchSectionNav items={[{ href: "#waterway-map", label: "Changed waters map" }, { href: "#waterway-research-index-title", label: "Detailed records" }, { href: "#waterway-method", label: "Evidence standard" }]} />
-      <div id="waterway-map"><FormerWaterwaysMap /></div>
+      <div><FormerWaterwaysMap /></div>
 
       <section className="waterway-research-index" aria-labelledby="waterway-research-index-title">
         <p className="eyebrow">Crawlable research index · all records</p>

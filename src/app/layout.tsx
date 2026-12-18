@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./globals.css";
 import "./redesign.css";
+import "./reading-layout.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
 import { NearbySearchProvider } from "@/components/nearby-search-context";
 
