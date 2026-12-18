@@ -1,5 +1,5 @@
 export type NearbyPoint = [longitude: number, latitude: number];
-export type NearbyOrigin = { coordinates: NearbyPoint; label: string; kind: "place" | "map" | "device"; accuracyMeters?: number };
+export type NearbyOrigin = { coordinates: NearbyPoint; label: string; kind: "place" | "map" | "device" | "address" | "zip"; accuracyMeters?: number };
 export type NearbyRadius = 1 | 5 | 10;
 export const nearbyRadii: NearbyRadius[] = [1, 5, 10];
 const earthMiles = 3958.7613;

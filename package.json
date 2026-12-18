@@ -8,6 +8,7 @@
     "test:preservation": "node scripts/redesign-preservation.mjs compare",
     "test:preview": "node scripts/redesign-browser-check.mjs",
     "test:nearby": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/test-nearby-search.mjs",
+    "test:nearby-geocoding": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/test-nearby-geocoding.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

@@ -12,6 +12,7 @@ import { getPublicSiteName } from "@/lib/site-name";
 import { matchesSiteSearch } from "@/lib/site-search";
 import { distanceMiles, formatNearbyDistance, nearbyCircle, nearbyRadii, nearbySites, validNearbyPoint, type NearbyOrigin, type NearbyRadius } from "@/lib/nearby-search";
 import { useNearbySearch } from "@/components/nearby-search-context";
+import { NearbyAddressSearch } from "@/components/nearby-address-search";
 import {
   getPfasCompoundSummary,
   getPfasEvidenceLabel,
@@ -72,6 +73,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   const [pickingNearby, setPickingNearby] = useState(false);
   const [locationPending, setLocationPending] = useState(false);
   const [nearbyMessage, setNearbyMessage] = useState("");
+  const [lookupVersion, setLookupVersion] = useState(0);
   const pickingNearbyRef = useRef(false), locationRequest = useRef(0);
   const nearbyMarker = useRef<Marker | null>(null);
   const [selectedSite, setSelectedSite] = useState<AtlasSite>(featuredSites[0]);
@@ -91,6 +93,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   const beginNearby = useCallback((origin: NearbyOrigin) => {
     if (!validNearbyPoint(origin.coordinates)) return;
     locationRequest.current++; pickingNearbyRef.current = false;
+    setLookupVersion((version) => version + 1);
     setPickingNearby(false); setLocationPending(false); setNearbyMessage(""); setNearbyOrigin(origin);
     setQuery(""); setCounty("all"); setCategory("all"); setEvidence("all"); setVisibleSiteCount(SITE_LIST_PAGE_SIZE);
     const url = new URL(window.location.href);
@@ -100,12 +103,14 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   }, [setNearbyOrigin]);
 
   function clearNearby() {
+    setLookupVersion((version) => version + 1);
     locationRequest.current++; pickingNearbyRef.current = false;
     setPickingNearby(false); setLocationPending(false); setNearbyMessage(""); setNearbyOrigin(null);
     map.current?.jumpTo({ center: regionCenter, zoom: window.matchMedia("(max-width: 620px)").matches ? 7.15 : 7.8 });
   }
 
   function useDeviceLocation() {
+    setLookupVersion((version) => version + 1);
     if (!navigator.geolocation) { setNearbyMessage("Device location is unavailable. Choose an Atlas place or a point on the map instead."); return; }
     const request = ++locationRequest.current;
     pickingNearbyRef.current = false; setPickingNearby(false); setLocationPending(true); setNearbyMessage("Requesting device location…");
@@ -472,18 +477,19 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
         <aside className="map-sidebar" aria-label="Featured places">
           <fieldset className="nearby-controls" id="nearby">
             <legend>Find nearby sites</legend>
+            <NearbyAddressSearch key={lookupVersion} onStart={() => { locationRequest.current++; pickingNearbyRef.current = false; setPickingNearby(false); setLocationPending(false); setNearbyMessage(""); }} onSelect={beginNearby} />
             <label htmlFor="nearby-place">Start from an Atlas place</label>
             <select id="nearby-place" value={nearbyOrigin?.kind === "place" ? nearbyOrigin.label : ""} onChange={(event) => { const site = featuredSites.find((site) => site.id === event.target.value); if (site) beginNearby({ coordinates: site.coordinates, kind: "place", label: site.id }); else clearNearby(); }}>
               <option value="">Choose a place or use the options below</option>
               {nearbyPlaceOptions.map((site) => <option value={site.id} key={site.id}>{getPublicSiteName(site.name)} · {site.municipality}</option>)}
             </select>
-            <div className="nearby-actions"><button type="button" onClick={useDeviceLocation} disabled={locationPending}>{locationPending ? "Finding location…" : "Use my location"}</button><button type="button" aria-pressed={pickingNearby} onClick={() => { locationRequest.current++; setLocationPending(false); const next = !pickingNearby; pickingNearbyRef.current = next; setPickingNearby(next); setNearbyMessage(next ? "Select a point on the map to start your nearby search." : ""); }}>Choose a point on map</button></div>
+            <div className="nearby-actions"><button type="button" onClick={useDeviceLocation} disabled={locationPending}>{locationPending ? "Finding location…" : "Use my location"}</button><button type="button" aria-pressed={pickingNearby} onClick={() => { setLookupVersion((version) => version + 1); locationRequest.current++; setLocationPending(false); const next = !pickingNearby; pickingNearbyRef.current = next; setPickingNearby(next); setNearbyMessage(next ? "Select a point on the map to start your nearby search." : ""); }}>Choose a point on map</button></div>
             <label htmlFor="nearby-radius">Search radius</label>
             <select id="nearby-radius" value={nearbyRadius} onChange={(event) => { const radius = Number(event.target.value); if (nearbyRadii.includes(radius as NearbyRadius)) { setNearbyRadius(radius as NearbyRadius); setVisibleSiteCount(SITE_LIST_PAGE_SIZE); } }}>{nearbyRadii.map((radius) => <option key={radius} value={radius}>{radius} {radius === 1 ? "mile" : "miles"}</option>)}</select>
             {nearbyMessage && <p role="status">{nearbyMessage}</p>}
-            {nearbyOrigin && <div className="nearby-active" role="status"><strong>Within {nearbyRadius} {nearbyRadius === 1 ? "mile" : "miles"} of {nearbyOrigin.kind === "place" ? getPublicSiteName(featuredSites.find((site) => site.id === nearbyOrigin.label)?.name ?? "selected place") : nearbyOrigin.label}</strong><p>{filteredSites.length} matching records · nearest first</p>{nearbyOrigin.kind === "device" && nearbyOrigin.accuracyMeters !== undefined && <p>Device accuracy reported as about {Math.max(1, Math.round(nearbyOrigin.accuracyMeters))} metres.</p>}<button type="button" onClick={clearNearby}>Clear nearby search</button></div>}
+            {nearbyOrigin && <div className="nearby-active" role="status"><strong>Within {nearbyRadius} {nearbyRadius === 1 ? "mile" : "miles"} of {nearbyOrigin.kind === "place" ? getPublicSiteName(featuredSites.find((site) => site.id === nearbyOrigin.label)?.name ?? "selected place") : nearbyOrigin.label}</strong><p>{filteredSites.length} matching records · nearest first</p>{nearbyOrigin.kind === "device" && nearbyOrigin.accuracyMeters !== undefined && <p>Device accuracy reported as about {Math.max(1, Math.round(nearbyOrigin.accuracyMeters))} metres.</p>}{(nearbyOrigin.kind === "zip" || nearbyOrigin.kind === "address") && <p>{nearbyOrigin.kind === "zip" ? "Distances start at an approximate ZIP-area center, not your address or the ZIP boundary." : "Distances start at an approximate geocoder point. Check its position on the map."}</p>}<button type="button" onClick={clearNearby}>Clear nearby search</button></div>}
             <p className="nearby-explanation">Distances are straight-line estimates to map markers, not property edges or contamination boundaries. Some markers are approximate. The blue circle is a search area, not an exposure or safety zone. Filters below narrow these results.</p>
-            <details className="nearby-privacy"><summary>Location privacy</summary><p>Choose device location only if you want to share it with this open tab. Distance calculations run in your browser. The Atlas does not put your point in the URL, save it to browser storage or send it to analytics. It stays in this tab’s memory so you can return from a story; reload or clear the search to remove it. The basemap provider receives tile requests for the area you view. No address is sent to a geocoder.</p></details>
+            <details className="nearby-privacy"><summary>Location privacy</summary><p>Choose device location only if you want to share it with this open tab. Distance calculations run in your browser. The Atlas does not put your point in the URL, save it to browser storage or send it to analytics. It stays in this tab’s memory so you can return from a story; reload or clear the search to remove it. The basemap provider receives tile requests for the area you view. Address and ZIP lookup text is sent directly to Photon only when you submit that form. The lookup provider receives your query and network information; the Atlas does not store it.</p></details>
           </fieldset>
           <div className="atlas-filters">
             <label htmlFor="atlas-search">Search places</label>
