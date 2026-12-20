@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -5,6 +6,7 @@ import { ResearchSectionNav } from "@/components/research-section-nav";
 import styles from "../burning-years/burning-years.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Canalside: cleanup parcels, the Great Lawn and Commercial Slip", "Separate Aud Block cleanup records, waterfront construction history and dated CSO 017 modeling. Soil findings remain attached to their sampled properties.", "/research/canalside", "/social/research/canalside"),
   title: "Canalside: cleanup parcels, the Great Lawn and Commercial Slip",
   description: "Separate Aud Block cleanup records, waterfront construction history and dated CSO 017 modeling. Soil findings remain attached to their sampled properties.",
   alternates: { canonical: "/research/canalside" },

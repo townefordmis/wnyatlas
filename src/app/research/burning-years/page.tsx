@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -10,6 +11,7 @@ import type { AtlasSource } from "@/types/site";
 import styles from "./burning-years.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("The Burning Years: Waste, Smoke and Buried Ash", "Follow Western New York's municipal incinerators, industrial waste burning, complaints, ash destinations and continuing cleanup records.", "/research/burning-years", "/social/research/burning-years"),
   title: "The Burning Years: Waste, Smoke and Buried Ash",
   description: "Follow Western New York's municipal incinerators, industrial waste burning, complaints, ash destinations and continuing cleanup records.",
   alternates: { canonical: "/research/burning-years" },

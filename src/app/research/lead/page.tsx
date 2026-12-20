@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -12,6 +13,7 @@ import { featuredSites } from "@/data/featured-sites";
 import styles from "./lead.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Lead: The Poison Western New York Inherited", "Buffalo's white-lead factories, rental housing, gasoline, garden pesticides, batteries and buried water lines: a sourced Western New York history through 2026.", "/research/lead", "/social/research/lead"),
   title: "Lead: The Poison Western New York Inherited",
   description: "Buffalo's white-lead factories, rental housing, gasoline, garden pesticides, batteries and buried water lines: a sourced Western New York history through 2026.",
   alternates: { canonical: "/research/lead" },

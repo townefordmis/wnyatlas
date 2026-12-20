@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import { ResearchSectionNav } from "@/components/research-section-nav";
 import { earlyIndustryChapters, earlyIndustrySources } from "@/data/early-industry";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Early Industry: 1750–1900", "Follow the records of Western New York's early portage trade, mills, tanneries, cement works, foundries and creek-oil recovery, with documented facts and unresolved questions.", "/research/early-industry", "/social/research/early-industry"),
   title: "Early Industry: 1750–1900",
   description: "Follow the records of Western New York's early portage trade, mills, tanneries, cement works, foundries and creek-oil recovery, with documented facts and unresolved questions.",
   alternates: { canonical: "/research/early-industry" },

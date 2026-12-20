@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -9,6 +10,7 @@ const schoolPlan = "https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915
 const soilPlan = "https://extapps.dec.ny.gov/data/DecDocs/915167/Report.HW.915167.2006-08-29.SoilManagementPlan.pdf";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Waterfront Elementary and the former Blue Cross property", "Four distinct cleanup IDs, the HealthNow office redevelopment, historical school sampling and utility-protection excavation limits in downtown Buffalo.", "/research/waterfront-school-blue-cross", "/social/research/waterfront-school-blue-cross"),
   title: "Waterfront Elementary and the former Blue Cross property",
   description: "Four distinct cleanup IDs, the HealthNow office redevelopment, historical school sampling and utility-protection excavation limits in downtown Buffalo.",
   alternates: { canonical: "/research/waterfront-school-blue-cross" },

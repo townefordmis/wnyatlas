@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -7,6 +8,7 @@ import { DatedEvidence } from "@/components/dated-evidence";
 import { ResearchSectionNav } from "@/components/research-section-nav";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Schools and Documented Environmental Property History", "A carefully sourced map of Western New York school campuses with documented cleanup-property, former federal-property, infrastructure, adjacency, or 500-foot relationships.", "/research/schools-industrial-sites", "/social/research/schools-industrial-sites"),
   title: "Schools and Documented Environmental Property History",
   description:
     "A carefully sourced map of Western New York school campuses with documented cleanup-property, former federal-property, infrastructure, adjacency, or 500-foot relationships.",

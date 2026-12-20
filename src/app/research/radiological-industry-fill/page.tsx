@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -22,6 +23,7 @@ import { radiologicalProducers, latestRadiologicalFollowUps } from "@/data/radio
 import { getPublicSiteName } from "@/lib/site-name";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Radiological Places & Research", "Trace radioactive industrial slag, uranium-production residues, historical fill locations, DOE/ORNL surveys, storage, and cleanup in Niagara and Erie counties.", "/research/radiological-industry-fill", "/social/research/radiological-industry-fill"),
   title: "Radiological Places & Research",
   description:
     "Trace radioactive industrial slag, uranium-production residues, historical fill locations, DOE/ORNL surveys, storage, and cleanup in Niagara and Erie counties.",

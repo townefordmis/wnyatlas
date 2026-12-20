@@ -5,7 +5,9 @@ import {publishedDiscoveries,discoveryReview} from "@/lib/discoveries";
 import {getPublicSiteName} from "@/lib/site-name";
 import {trails} from "@/data/trails";
 import directory from "@/data/community-directory.json";
+import researchSocial from "@/data/research-social-catalog.json";
 export function socialCardContent(kind:string,id:string){
+ if(kind==="research"){const article=researchSocial.find(a=>a.id===id);if(article)return {title:article.title,description:article.description,label:"Research investigation · Read the evidence"};}
  if(kind==="stories"){const trail=trails.find(t=>t.slug===id);if(trail)return {title:trail.title,description:trail.intro,label:"Connected Stories · Follow the evidence"};}
  if(kind==="communities"&&id==="index")return {title:"Explore your community",description:"Find local history, documented places and the evidence behind them. Keep towns, cities and villages distinct.",label:"Western New York · Community guides"};
  if(kind==="communities"&&id==="regional")return {title:"Regional and multi-community records",description:directory.method,label:"Western New York · Wider-area research"};

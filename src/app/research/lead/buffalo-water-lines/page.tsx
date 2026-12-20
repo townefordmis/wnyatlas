@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -6,6 +7,7 @@ import { buffaloLineInventory, buffaloReplacementMilestones, buffaloWaterSources
 import styles from "../lead.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Buffalo’s Lead Water Lines: Progress and the Work Ahead", "Buffalo's water-system history, dated lead-line inventory, replacement progress, funding setbacks, and what lead exposure means for children's development.", "/research/lead/buffalo-water-lines", "/social/research/lead--buffalo-water-lines"),
   title: "Buffalo’s Lead Water Lines: Progress and the Work Ahead",
   description: "Buffalo's water-system history, dated lead-line inventory, replacement progress, funding setbacks, and what lead exposure means for children's development.",
   alternates: { canonical: "/research/lead/buffalo-water-lines" },

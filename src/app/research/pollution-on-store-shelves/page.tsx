@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -7,6 +8,7 @@ import { StoreShelvesRegister } from "@/components/store-shelves-register";
 import styles from "./shelves.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Pollution on Store Shelves", "A WNY Atlas investigation into food, beverages, packaging, cookware and household chemicals, with findings separated from open research questions.", "/research/pollution-on-store-shelves", "/social/research/pollution-on-store-shelves"),
   title: "Pollution on Store Shelves",
   description: "A WNY Atlas investigation into food, beverages, packaging, cookware and household chemicals, with findings separated from open research questions.",
   alternates: { canonical: "/research/pollution-on-store-shelves" },

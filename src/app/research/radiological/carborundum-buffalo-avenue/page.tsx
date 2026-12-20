@@ -1,9 +1,11 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { EvidenceStatusBadge } from "@/components/evidence-status-badge";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Carborundum Buffalo Avenue — Nuclear Fuel Research", "Building 1 nuclear-fuel research, the Globar location correction, and unresolved demolition and waste records.", "/research/radiological/carborundum-buffalo-avenue", "/social/research/radiological--carborundum-buffalo-avenue"),
   title: "Carborundum Buffalo Avenue — Nuclear Fuel Research",
   description: "Building 1 nuclear-fuel research, the Globar location correction, and unresolved demolition and waste records.",
   alternates: { canonical: "/research/radiological/carborundum-buffalo-avenue" },

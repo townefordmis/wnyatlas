@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -10,6 +11,7 @@ import { transferInventory, decemberResearchQueue } from "@/data/waste-infrastru
 import styles from "../burning-years/burning-years.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Waste infrastructure and environmental research queue", "Erie and Niagara waste facilities, Goodyear decommissioning, Bird Island draft PFAS action levels and dated transfer records, reviewed December 14, 2026.", "/research/waste-infrastructure", "/social/research/waste-infrastructure"),
   title: "Waste infrastructure and environmental research queue",
   description: "Erie and Niagara waste facilities, Goodyear decommissioning, Bird Island draft PFAS action levels and dated transfer records, reviewed December 14, 2026.",
   alternates: { canonical: "/research/waste-infrastructure" },

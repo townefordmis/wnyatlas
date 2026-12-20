@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -6,6 +7,7 @@ import { featuredSites } from "@/data/featured-sites";
 import prioritiesConfig from "../../../../research/follow-up-priorities.config.json";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Research Follow-up Priorities", "WNYAtlas research questions ordered by evidence, reader value, practical next steps, and expected research effort.", "/research/priorities", "/social/research/priorities"),
   title: "Research Follow-up Priorities",
   description: "WNYAtlas research questions ordered by evidence, reader value, practical next steps, and expected research effort.",
   alternates: { canonical: "/research/priorities" },

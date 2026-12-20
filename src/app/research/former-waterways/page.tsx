@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -10,6 +11,7 @@ import {
 } from "@/data/former-waterways";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Changed Waters, Filled Wetlands and Reclaimed Shorelines", "Explore documented former waterways, filled wetlands, reclaimed shorelines, slag-created land, disposal fill, and restored habitat across Western New York.", "/research/former-waterways", "/social/research/former-waterways"),
   title: "Changed Waters, Filled Wetlands and Reclaimed Shorelines",
   description:
     "Explore documented former waterways, filled wetlands, reclaimed shorelines, slag-created land, disposal fill, and restored habitat across Western New York.",

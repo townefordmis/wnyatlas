@@ -1,0 +1,116 @@
+[
+  {
+    "id": "aro-corporation",
+    "path": "/research/aro-corporation",
+    "title": "ARO Corporation: DEC site 915147",
+    "description": "A dated 2019–2020 review of the Broadway cleanup site in Cheektowaga."
+  },
+  {
+    "id": "burning-years",
+    "path": "/research/burning-years",
+    "title": "The Burning Years: Waste, Smoke and Buried Ash",
+    "description": "Follow Western New York's municipal incinerators, industrial waste burning, complaints, ash destinations and continuing cleanup records."
+  },
+  {
+    "id": "canalside",
+    "path": "/research/canalside",
+    "title": "Canalside: cleanup parcels, the Great Lawn and Commercial Slip",
+    "description": "Separate Aud Block cleanup records, waterfront construction history and dated CSO 017 modeling. Soil findings remain attached to their sampled properties."
+  },
+  {
+    "id": "early-industry",
+    "path": "/research/early-industry",
+    "title": "Early Industry: 1750–1900",
+    "description": "Follow the records of Western New York's early portage trade, mills, tanneries, cement works, foundries and creek-oil recovery, with documented facts and unresolved questions."
+  },
+  {
+    "id": "former-waterways",
+    "path": "/research/former-waterways",
+    "title": "Changed Waters, Filled Wetlands and Reclaimed Shorelines",
+    "description": "Explore documented former waterways, filled wetlands, reclaimed shorelines, slag-created land, disposal fill, and restored habitat across Western New York."
+  },
+  {
+    "id": "lead",
+    "path": "/research/lead",
+    "title": "Lead: The Poison Western New York Inherited",
+    "description": "Buffalo's white-lead factories, rental housing, gasoline, garden pesticides, batteries and buried water lines: a sourced Western New York history through 2026."
+  },
+  {
+    "id": "lead--buffalo-water-lines",
+    "path": "/research/lead/buffalo-water-lines",
+    "title": "Buffalo’s Lead Water Lines: Progress and the Work Ahead",
+    "description": "Buffalo's water-system history, dated lead-line inventory, replacement progress, funding setbacks, and what lead exposure means for children's development."
+  },
+  {
+    "id": "pollution-on-store-shelves",
+    "path": "/research/pollution-on-store-shelves",
+    "title": "Pollution on Store Shelves",
+    "description": "A WNY Atlas investigation into food, beverages, packaging, cookware and household chemicals, with findings separated from open research questions."
+  },
+  {
+    "id": "pollution-on-store-shelves--teflon-legacy",
+    "path": "/research/pollution-on-store-shelves/teflon-legacy",
+    "title": "The Teflon Legacy: PFOA, PTFE and Cookware",
+    "description": "An initial source review distinguishing PFOA manufacturing history, health evidence, PTFE cookware and overheating, with product-specific questions left open."
+  },
+  {
+    "id": "priorities",
+    "path": "/research/priorities",
+    "title": "Research Follow-up Priorities",
+    "description": "WNYAtlas research questions ordered by evidence, reader value, practical next steps, and expected research effort."
+  },
+  {
+    "id": "radiological-industry-fill",
+    "path": "/research/radiological-industry-fill",
+    "title": "Radiological Places & Research",
+    "description": "Trace radioactive industrial slag, uranium-production residues, historical fill locations, DOE/ORNL surveys, storage, and cleanup in Niagara and Erie counties."
+  },
+  {
+    "id": "radiological--1979-pine-bowl-dossier",
+    "path": "/research/radiological/1979-pine-bowl-dossier",
+    "title": "1979 Pine Bowl investigation dossier",
+    "description": "A witness-by-witness reading of the Probe Services slag-distribution record with corroboration and limits."
+  },
+  {
+    "id": "radiological--carborundum-buffalo-avenue",
+    "path": "/research/radiological/carborundum-buffalo-avenue",
+    "title": "Carborundum Buffalo Avenue — Nuclear Fuel Research",
+    "description": "Building 1 nuclear-fuel research, the Globar location correction, and unresolved demolition and waste records."
+  },
+  {
+    "id": "radiological--news",
+    "path": "/research/radiological/news",
+    "title": "Latest Local Radiological News",
+    "description": "Local reporting and agency updates on Niagara–Erie flyovers, property testing, radioactive slag and cleanup."
+  },
+  {
+    "id": "radiological--southtowns-slag",
+    "path": "/research/radiological/southtowns-slag",
+    "title": "Southtowns and Buffalo Slag investigation",
+    "description": "Evidence connecting Abbott Road, Republic Steel TENORM, Buffalo Slag, and Southtown construction-material markets."
+  },
+  {
+    "id": "schools-industrial-sites",
+    "path": "/research/schools-industrial-sites",
+    "title": "Schools and Documented Environmental Property History",
+    "description": "A carefully sourced map of Western New York school campuses with documented cleanup-property, former federal-property, infrastructure, adjacency, or 500-foot relationships."
+  },
+  {
+    "id": "ub-reactor",
+    "path": "/research/ub-reactor",
+    "title": "UB South Campus reactor: wastewater records and closure",
+    "description": "Buffalo Materials Research Center annual discharge records, unresolved sewer routing and the NRC’s 2018 unrestricted release of the former site."
+  },
+  {
+    "id": "waste-infrastructure",
+    "path": "/research/waste-infrastructure",
+    "title": "Waste infrastructure and environmental research queue",
+    "description": "Erie and Niagara waste facilities, Goodyear decommissioning, Bird Island draft PFAS action levels and dated transfer records, reviewed December 14, 2026."
+  },
+  {
+    "id": "waterfront-school-blue-cross",
+    "path": "/research/waterfront-school-blue-cross",
+    "title": "Waterfront Elementary and the former Blue Cross property",
+    "description": "Four distinct cleanup IDs, the HealthNow office redevelopment, historical school sampling and utility-protection excavation limits in downtown Buffalo."
+  }
+]

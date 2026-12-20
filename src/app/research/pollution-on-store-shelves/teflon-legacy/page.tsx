@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -5,6 +6,7 @@ import { teflonSources as sources } from "@/data/store-shelves";
 import styles from "../shelves.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("The Teflon Legacy: PFOA, PTFE and Cookware", "An initial source review distinguishing PFOA manufacturing history, health evidence, PTFE cookware and overheating, with product-specific questions left open.", "/research/pollution-on-store-shelves/teflon-legacy", "/social/research/pollution-on-store-shelves--teflon-legacy"),
   title: "The Teflon Legacy: PFOA, PTFE and Cookware",
   description: "An initial source review distinguishing PFOA manufacturing history, health evidence, PTFE cookware and overheating, with product-specific questions left open.",
   alternates: { canonical: "/research/pollution-on-store-shelves/teflon-legacy" },

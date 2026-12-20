@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
@@ -5,6 +6,7 @@ import { DatedEvidence } from "@/components/dated-evidence";
 import styles from "../burning-years/burning-years.module.css";
 
 export const metadata: Metadata = {
+  ...socialMetadata("UB South Campus reactor: wastewater records and closure", "Buffalo Materials Research Center annual discharge records, unresolved sewer routing and the NRC’s 2018 unrestricted release of the former site.", "/research/ub-reactor", "/social/research/ub-reactor"),
   title: "UB South Campus reactor: wastewater records and closure",
   description: "Buffalo Materials Research Center annual discharge records, unresolved sewer routing and the NRC’s 2018 unrestricted release of the former site.",
   alternates: { canonical: "/research/ub-reactor" },

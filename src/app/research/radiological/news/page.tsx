@@ -1,8 +1,10 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 
 export const metadata: Metadata = {
+  ...socialMetadata("Latest Local Radiological News", "Local reporting and agency updates on Niagara–Erie flyovers, property testing, radioactive slag and cleanup.", "/research/radiological/news", "/social/research/radiological--news"),
   title: "Latest Local Radiological News",
   description: "Local reporting and agency updates on Niagara–Erie flyovers, property testing, radioactive slag and cleanup.",
   alternates: { canonical: "/research/radiological/news" },
