@@ -16,7 +16,7 @@ export const discoveryBatchOne: AtlasFact[] = [
     "sourceUrl": "https://www.usace.army.mil/Media/News/NewsSearch/Article/503312/restoring-quality-habitat-and-combating-invasive-plants-at-times-beach/",
     "href": "/sites/times-beach-disposal-site",
     "reviewed": "2026-12-19",
-    "reviewer": "Codex source verification; owner review pending",
+    "reviewer": "Codex source verification; publication approved by owner",
     "status": "approved",
     "sourceStatus": "active",
     "expires": "2027-06-19"
@@ -35,7 +35,7 @@ export const discoveryBatchOne: AtlasFact[] = [
     "sourceUrl": "https://bnwaterkeeper.org/scajaquada-feasibility-study/",
     "href": "/sites/scajaquada-creek",
     "reviewed": "2026-12-19",
-    "reviewer": "Codex source verification; owner review pending",
+    "reviewer": "Codex source verification; publication approved by owner",
     "status": "approved",
     "sourceStatus": "active",
     "expires": "2027-06-19"
@@ -54,7 +54,7 @@ export const discoveryBatchOne: AtlasFact[] = [
     "sourceUrl": "https://www.epa.gov/sites/production/files/2019-12/documents/how_restoring_polluted_waters_leads_to_rebirth_of_great_lakes_communities.pdf",
     "href": "/sites/buffalo-river",
     "reviewed": "2026-12-19",
-    "reviewer": "Codex source verification; owner review pending",
+    "reviewer": "Codex source verification; publication approved by owner",
     "status": "approved",
     "sourceStatus": "active",
     "expires": "2027-06-19"
@@ -73,7 +73,7 @@ export const discoveryBatchOne: AtlasFact[] = [
     "sourceUrl": "https://www.energy.gov/lm/tonawanda-new-york-site",
     "href": "/sites/linde-air-products",
     "reviewed": "2026-12-19",
-    "reviewer": "Codex source verification; owner review pending",
+    "reviewer": "Codex source verification; publication approved by owner",
     "status": "approved",
     "sourceStatus": "active",
     "expires": "2027-06-19"
@@ -92,7 +92,7 @@ export const discoveryBatchOne: AtlasFact[] = [
     "sourceUrl": "https://www.epa.gov/history/epa-history-love-canal",
     "href": "/sites/love-canal",
     "reviewed": "2026-12-19",
-    "reviewer": "Codex source verification; owner review pending",
+    "reviewer": "Codex source verification; publication approved by owner",
     "status": "approved",
     "sourceStatus": "active",
     "expires": "2027-06-19",
