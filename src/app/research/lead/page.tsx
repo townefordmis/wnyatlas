@@ -17,7 +17,8 @@ export const metadata: Metadata = {
   title: "Lead: The Poison Western New York Inherited",
   description: "Buffalo's white-lead factories, rental housing, gasoline, garden pesticides, batteries and buried water lines: a sourced Western New York history through 2026.",
   alternates: { canonical: "/research/lead" },
-  openGraph: { type: "article", url: "/research/lead", title: "Lead: The Poison Western New York Inherited | WNYAtlas", description: "Lead regulation changed faster than the built environment." },
+  openGraph: {
+    images: socialMetadata("Lead: The Poison Western New York Inherited", "Buffalo's white-lead factories, rental housing, gasoline, garden pesticides, batteries and buried water lines: a sourced Western New York history through 2026.", "/research/lead", "/social/research/lead").openGraph!.images, type: "article", url: "/research/lead", title: "Lead: The Poison Western New York Inherited | WNYAtlas", description: "Lead regulation changed faster than the built environment." },
 };
 function Source({ source }: { source: LeadSource }) {
   return <a className={styles.source} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>;

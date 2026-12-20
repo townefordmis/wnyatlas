@@ -1,7 +1,7 @@
 import {featuredSites} from "@/data/featured-sites";
 import {communities} from "@/data/communities";
 import {accountabilityStories} from "@/data/accountability";
-import {publishedDiscoveries,discoveryReview} from "@/lib/discoveries";
+import {publishedDiscoveries,discoveryReview,discoveryTitle} from "@/lib/discoveries";
 import {getPublicSiteName} from "@/lib/site-name";
 import {trails} from "@/data/trails";
 import directory from "@/data/community-directory.json";
@@ -16,6 +16,6 @@ export function socialCardContent(kind:string,id:string){
  if(kind==="places"){const s=featuredSites.find(s=>s.id===id);if(s)return {title:getPublicSiteName(s.name),description:s.summary,label:`${s.municipality} · ${s.county} County`};}
  if(kind==="communities"){const c=communities.find(c=>c.slug===id);if(c)return {title:c.name,description:c.history,label:`${c.type} · ${c.county} County · Community guide`};}
  if(kind==="investigations"){const s=accountabilityStories.find(s=>s.id===id);if(s)return {title:s.title,description:s.summary,label:"Accountability · Read the public record"};}
- if(kind==="discoveries"){const f=publishedDiscoveries().find(f=>f.id===id);if(f){const status=discoveryReview(f);return {title:status==="source checked"?"Steelmaking changed the shoreline":`Discovery ${status}`,description:status==="source checked"?f.text:"This discovery remains available with its evidence and a visible review notice.",label:"Did you know? · Bethlehem Steel"};}}
+ if(kind==="discoveries"){const f=publishedDiscoveries().find(f=>f.id===id);if(f){const status=discoveryReview(f);return {title:status==="source checked"?discoveryTitle(f):`Discovery ${status}`,description:status==="source checked"?f.text:"This discovery remains available with its evidence and a visible review notice.",label:"Did you know? · Source-linked discovery"};}}
  return null;
 }

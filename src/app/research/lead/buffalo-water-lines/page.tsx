@@ -11,7 +11,8 @@ export const metadata: Metadata = {
   title: "Buffalo’s Lead Water Lines: Progress and the Work Ahead",
   description: "Buffalo's water-system history, dated lead-line inventory, replacement progress, funding setbacks, and what lead exposure means for children's development.",
   alternates: { canonical: "/research/lead/buffalo-water-lines" },
-  openGraph: { type: "article", url: "/research/lead/buffalo-water-lines", title: "Buffalo’s Lead Water Lines | WNYAtlas", description: "Real replacement progress, tens of thousands of unresolved lines, and the work ahead." },
+  openGraph: {
+    images: socialMetadata("Buffalo’s Lead Water Lines: Progress and the Work Ahead", "Buffalo's water-system history, dated lead-line inventory, replacement progress, funding setbacks, and what lead exposure means for children's development.", "/research/lead/buffalo-water-lines", "/social/research/lead--buffalo-water-lines").openGraph!.images, type: "article", url: "/research/lead/buffalo-water-lines", title: "Buffalo’s Lead Water Lines | WNYAtlas", description: "Real replacement progress, tens of thousands of unresolved lines, and the work ahead." },
 };
 
 function Source({ source }: { source: { label: string; url: string } }) {

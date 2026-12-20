@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     canonical: "/research/former-waterways",
   },
   openGraph: {
+    images: socialMetadata("Changed Waters, Filled Wetlands and Reclaimed Shorelines", "Explore documented former waterways, filled wetlands, reclaimed shorelines, slag-created land, disposal fill, and restored habitat across Western New York.", "/research/former-waterways", "/social/research/former-waterways").openGraph!.images,
     type: "article",
     url: "/research/former-waterways",
     title: "Changed Waters, Filled Wetlands and Reclaimed Shorelines | WNYAtlas",

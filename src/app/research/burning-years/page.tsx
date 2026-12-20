@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   title: "The Burning Years: Waste, Smoke and Buried Ash",
   description: "Follow Western New York's municipal incinerators, industrial waste burning, complaints, ash destinations and continuing cleanup records.",
   alternates: { canonical: "/research/burning-years" },
-  openGraph: { type: "article", url: "/research/burning-years", title: "The Burning Years | WNYAtlas", description: "How Western New York burned its waste and buried the ash." },
+  openGraph: {
+    images: socialMetadata("The Burning Years: Waste, Smoke and Buried Ash", "Follow Western New York's municipal incinerators, industrial waste burning, complaints, ash destinations and continuing cleanup records.", "/research/burning-years", "/social/research/burning-years").openGraph!.images, type: "article", url: "/research/burning-years", title: "The Burning Years | WNYAtlas", description: "How Western New York burned its waste and buried the ash." },
 };
 
 function Citation({ source }: { source: AtlasSource }) {

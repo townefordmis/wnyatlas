@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     "Trace radioactive industrial slag, uranium-production residues, historical fill locations, DOE/ORNL surveys, storage, and cleanup in Niagara and Erie counties.",
   alternates: { canonical: "/research/radiological-industry-fill" },
   openGraph: {
+    images: socialMetadata("Radiological Places & Research", "Trace radioactive industrial slag, uranium-production residues, historical fill locations, DOE/ORNL surveys, storage, and cleanup in Niagara and Erie counties.", "/research/radiological-industry-fill", "/social/research/radiological-industry-fill").openGraph!.images,
     type: "article",
     url: "/research/radiological-industry-fill",
     title: "Radioactive Industrial Slag, Uranium Residues & Fill | WNYAtlas",

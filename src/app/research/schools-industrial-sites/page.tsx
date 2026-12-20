@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     canonical: "/research/schools-industrial-sites",
   },
   openGraph: {
+    images: socialMetadata("Schools and Documented Environmental Property History", "A carefully sourced map of Western New York school campuses with documented cleanup-property, former federal-property, infrastructure, adjacency, or 500-foot relationships.", "/research/schools-industrial-sites", "/social/research/schools-industrial-sites").openGraph!.images,
     type: "article",
     url: "/research/schools-industrial-sites",
     title: "Schools and Documented Environmental Property History | WNYAtlas",
