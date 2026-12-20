@@ -1,3 +1,4 @@
+import { hasResearchSection, publicResearchLimits } from "@/lib/research-section";
 import { PilotIntroduction } from "@/components/pilot-introduction";
 import { PlaceIntroduction } from "@/components/place-introduction";
 import { pilotPresentations } from "@/data/pilot-presentations";
@@ -746,12 +747,12 @@ export default async function SitePage({ params }: SitePageProps) {
               </section>
             )}
 
-            {site.evidenceStatus !== "well-documented" && story.researchNotes.length > 0 && (
+            {hasResearchSection(site, story) && (
               <section id="research">
                 <p className="eyebrow">Research status</p>
                 <h2>Open questions</h2>
                 <ul>
-                  {story.researchNotes.map((note) => (
+                  {publicResearchLimits[site.id] ? <li>{publicResearchLimits[site.id].text} <a href={publicResearchLimits[site.id].href}>{publicResearchLimits[site.id].label} ↗</a></li> : story.researchNotes.map((note) => (
                     <li key={note}>{note}</li>
                   ))}
                 </ul>

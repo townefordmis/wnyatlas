@@ -67,7 +67,7 @@ export default function FormerWaterwaysResearchPage() {
         <div className="waterway-research-index-list">
           {formerWaterwayRecords.map((record, index) => (
             <details key={record.id} id={`research-${record.id}`}>
-              <summary>
+              <summary id={`waterway-${record.id}`}>
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <strong>{record.name}</strong>
               </summary>

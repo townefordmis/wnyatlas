@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+export const metadata: Metadata = {"title":"County health profiles","description":"Choose a county to read its health data, comparisons, sources and limitations.","alternates":{"canonical":"/health/county"}};
+export default function IndexPage(){return <main className="index-page"><SiteHeader/><article className="methodology-page"><p className="eyebrow">Explore the Atlas</p><h1>County health profiles</h1><p>Choose a county to read its health data, comparisons, sources and limitations.</p><ul>{[["Allegany","/health/county/allegany"],["Cattaraugus","/health/county/cattaraugus"],["Chautauqua","/health/county/chautauqua"],["Erie","/health/county/erie"],["Genesee","/health/county/genesee"],["Niagara","/health/county/niagara"],["Orleans","/health/county/orleans"],["Wyoming","/health/county/wyoming"]].map(([label,href])=><li key={href}><Link href={href}>{label}</Link></li>)}</ul></article></main>;}

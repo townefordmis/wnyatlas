@@ -4391,15 +4391,14 @@ footer {
   }
 
   .historical-aerial-years {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(104px, 1fr));
+    overflow: visible;
   }
 
   .historical-aerial-years button {
-    flex: 0 0 auto;
-    min-width: 104px;
-    scroll-snap-align: start;
+    min-width: 0;
+    white-space: normal;
   }
 
   .historical-aerial-explorer figure {
