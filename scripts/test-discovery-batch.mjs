@@ -1,0 +1,25 @@
+import './phase-two-audit.mjs';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {createHash} from 'node:crypto';
+const require=createRequire(import.meta.url);
+const {atlasFacts}=require('../src/data/atlas-facts.ts');
+const {featuredSites}=require('../src/data/featured-sites.ts');
+const {discoveryTitle,discoveryPath,discoveryReview,publishedDiscoveries}=require('../src/lib/discoveries.ts');
+const {eligibleFacts,dailyFactIndex,westernNewYorkDay}=require('../src/lib/daily-facts.ts');
+const original=JSON.parse(fs.readFileSync('tmp/discoveries/original-facts.json'));
+for(const fact of original)assert.deepEqual(atlasFacts.find(f=>f.id===fact.id),fact,'Original discovery changed');
+assert.equal(atlasFacts.length,original.length+5);
+assert.equal(new Set(atlasFacts.map(f=>f.id)).size,atlasFacts.length);
+assert.equal(new Set(atlasFacts.map(f=>f.citationId)).size,atlasFacts.length);
+for(const f of atlasFacts){const site=featuredSites.find(s=>s.id===f.recordId);assert(site,f.id);assert(site.sources.some(s=>s.url===f.sourceUrl),f.id);assert.equal(createHash('sha256').update(JSON.stringify(site)).digest('hex'),f.recordRevision);assert.equal(f.href,`/sites/${site.id}`);assert(f.limitation&&f.sourceTitle);assert.equal(discoveryReview(f,new Date('2026-12-20T02:00:00Z')),'source checked');assert(discoveryPath(f.id).endsWith(f.id));assert(discoveryTitle(f).length<100);}
+assert.equal(new Set(atlasFacts.map(discoveryTitle)).size,atlasFacts.length);
+assert.equal(publishedDiscoveries().length,6);
+const day='2026-12-19';assert.equal(eligibleFacts([],day).length,0);assert.equal(eligibleFacts([atlasFacts[0]],day).length,1);assert.equal(eligibleFacts(atlasFacts,day).length,6);
+for(const change of [{status:'draft'},{status:'withdrawn'},{sourceStatus:'withdrawn'},{expires:'2026-12-18'},{reviewed:'2026-12-20'}])assert.equal(eligibleFacts([{...atlasFacts[1],...change}],day).length,0);
+assert.equal(discoveryReview({...atlasFacts[1],status:'withdrawn'}),'withdrawn');assert.equal(discoveryReview({...atlasFacts[1],recordRevision:'changed'}),'needs review');assert.equal(discoveryReview(atlasFacts[1],new Date('2028-01-01')),'review overdue');
+assert.equal(westernNewYorkDay(new Date('2026-12-20T04:59:59Z')),'2026-12-19');assert.equal(westernNewYorkDay(new Date('2026-12-20T05:00:00Z')),'2026-12-20');assert.notEqual(dailyFactIndex(6,'2026-12-19'),dailyFactIndex(6,'2026-12-20'));
+assert.equal(westernNewYorkDay(new Date('2027-03-14T06:59:59Z')),westernNewYorkDay(new Date('2027-03-14T07:00:00Z')));assert.equal(westernNewYorkDay(new Date('2027-11-07T05:59:59Z')),westernNewYorkDay(new Date('2027-11-07T06:00:00Z')));
+fs.writeFileSync('tmp/discoveries/unit-results.json',JSON.stringify({originalPreserved:original.length,newDiscoveries:5,total:6,allRecordFingerprintsAndCitationsValid:true,eligibilityAndNewYorkCalendarPassed:true},null,2));
+console.log('PASS: original discovery unchanged; five additions, all record/citation fingerprints, unique links/titles, review/withdrawal/expiry and New York midnight/DST checks.');
