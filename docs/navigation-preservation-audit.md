@@ -1,6 +1,6 @@
 # Navigation repairs and preservation preview
 
-Local review branch only. Do not publish until the owner approves.
+The owner approved publication in chat after reviewing the repair preview. Runtime changes were validated at `8ea8cd2`; the approval update changes this document only. Private audit captures remain outside the published site.
 
 ## Changes
 
