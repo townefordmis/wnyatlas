@@ -5,6 +5,7 @@ import "./redesign.css";
 import "./reading-layout.css";
 import "./communities.css";
 import "./phase-two.css";
+import "./phase-three.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
 import { NearbySearchProvider } from "@/components/nearby-search-context";
 
