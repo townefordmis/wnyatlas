@@ -1,3 +1,4 @@
+import { publishedDiscoveries, discoveryPath } from "@/lib/discoveries";
 import type { MetadataRoute } from "next";
 
 import { accountabilityStories } from "@/data/accountability";
@@ -11,6 +12,8 @@ const BASE_URL = "https://www.wnyatlas.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const publicPages: MetadataRoute.Sitemap = [
+    {url:`${BASE_URL}/discoveries`,changeFrequency:"monthly",priority:0.7},
+    ...publishedDiscoveries().map(f=>({url:`${BASE_URL}${discoveryPath(f.id)}`,lastModified:f.reviewed,changeFrequency:"monthly" as const,priority:0.7})),
     { url: `${BASE_URL}/communities`, changeFrequency: "monthly", priority: 0.85 },
     ...communities.map((community) => ({ url: `${BASE_URL}/communities/${community.slug}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${BASE_URL}/accountability`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.9 },
@@ -118,5 +121,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const trailPages: MetadataRoute.Sitemap = trails.map((trail) => ({ url: `${BASE_URL}/trails/${trail.slug}`, changeFrequency: "monthly", priority: 0.7 }));
-  return [...publicPages, ...trailPages, ...healthPages, ...chemicalPages, ...placePages];
+  return [
+    ...publicPages, ...trailPages, ...healthPages, ...chemicalPages, ...placePages];
 }

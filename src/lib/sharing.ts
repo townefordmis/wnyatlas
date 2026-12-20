@@ -1,0 +1,4 @@
+export const PUBLIC_ORIGIN="https://www.wnyatlas.com";
+// Callers supply canonical public paths, never window.location or search history.
+export function publicShareUrl(path:string){const url=new URL(path,PUBLIC_ORIGIN);if(url.origin!==PUBLIC_ORIGIN||!path.startsWith("/")||path.startsWith("//"))throw new Error("Expected an Atlas public path");const community=url.searchParams.get("community"),regional=url.searchParams.get("regional");url.search="";url.hash="";if(url.pathname==="/communities/browse"){if(community&&/^\d{7,10}$/.test(community))url.searchParams.set("community",community);else if(regional==="1")url.searchParams.set("regional","1");}return url.href;}
+export function facebookShareUrl(path:string){return `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(publicShareUrl(path))}`;}

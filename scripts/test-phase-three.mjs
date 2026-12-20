@@ -1,0 +1,9 @@
+import './phase-two-audit.mjs';
+import assert from 'node:assert/strict';import{createRequire}from'node:module';
+const require=createRequire(import.meta.url),{publicShareUrl,facebookShareUrl}=require('../src/lib/sharing.ts'),{discoveryReview,discoveryPath}=require('../src/lib/discoveries.ts'),{atlasFacts}=require('../src/data/atlas-facts.ts');
+for(const path of ['/sites/bethlehem-steel','/communities/hamburg','/accountability/love-canal-disclosure',discoveryPath(atlasFacts[0].id)]){assert.equal(publicShareUrl(path+'?address=private&utm_source=foo#private'),'https://www.wnyatlas.com'+path);const facebook=new URL(facebookShareUrl(path));assert.equal(facebook.hostname,'www.facebook.com');assert.equal(facebook.searchParams.get('u'),publicShareUrl(path));}
+for(const bad of ['https://evil.example/x','//evil.example/x','javascript:alert(1)'])assert.throws(()=>publicShareUrl(bad));
+assert.equal(discoveryReview({...atlasFacts[0],status:'withdrawn'}),'withdrawn');assert.equal(discoveryReview({...atlasFacts[0],sourceStatus:'withdrawn'}),'withdrawn');assert.equal(discoveryReview({...atlasFacts[0],recordRevision:'changed'}),'needs review');assert.equal(discoveryReview(atlasFacts[0],new Date('2028-01-01')),'review overdue');assert.equal(discoveryReview(atlasFacts[0],new Date('2026-12-20')),'source checked');
+const {placeJumpLinks}=require('../src/lib/place-jump-links.ts'),{featuredSites}=require('../src/data/featured-sites.ts'),{getSiteStory}=require('../src/lib/site-story.ts');
+for(const site of featuredSites){const links=placeJumpLinks(site,getSiteStory(site),false,false);assert.equal(new Set(links.map(l=>l.href)).size,links.length,site.id);assert(links.some(l=>l.href==='#full-research-record'));assert(links.some(l=>l.href==='#sources'));}
+console.log('PASS Phase 3: canonical sharing URLs/privacy, Facebook destinations, discovery review/withdrawal/expiry and all-record section-link deduplication.');

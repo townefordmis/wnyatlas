@@ -1,6 +1,9 @@
 import { PilotIntroduction } from "@/components/pilot-introduction";
 import { PlaceIntroduction } from "@/components/place-introduction";
 import { pilotPresentations } from "@/data/pilot-presentations";
+import { socialMetadata } from "@/lib/social-metadata";
+import { MobilePlaceSections } from "@/components/mobile-place-sections";
+import { placeJumpLinks } from "@/lib/place-jump-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -77,26 +80,7 @@ export async function generateMetadata({
     alternates: {
       canonical: `/sites/${site.id}`,
     },
-    openGraph: {
-      type: "article",
-      url: `/sites/${site.id}`,
-      title: `${publicName} | WNYAtlas`,
-      description: site.summary,
-      images: site.image
-        ? [
-            {
-              url: site.image.src,
-              alt: site.image.alt,
-            },
-          ]
-        : ["/opengraph-image"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${publicName} | WNYAtlas`,
-      description: site.summary,
-      images: [site.image?.src ?? "/opengraph-image"],
-    },
+    ...socialMetadata(publicName, site.summary, `/sites/${site.id}`, `/social/places/${site.id}`),
   };
 }
 
@@ -232,6 +216,7 @@ export default async function SitePage({ params }: SitePageProps) {
       <StructuredData data={structuredData} />
       <SiteHeader />
 
+      <MobilePlaceSections links={placeJumpLinks(site, story, hasAerials, integratesTimeline)} />
       {pilot ? <PilotIntroduction site={site} /> : <PlaceIntroduction site={site} />}
       <div className="pilot-full-heading" id="full-research-record"><p className="eyebrow">The complete archive</p><h2>Full research record</h2><p>The original research, citations, technical findings and qualifications remain here in full.</p></div>
       <article className="pilot-original">

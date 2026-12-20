@@ -1,3 +1,5 @@
+import { socialMetadata } from "@/lib/social-metadata";
+import { ShareControl } from "@/components/share-control";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -9,7 +11,7 @@ type Props = { params: Promise<{ id: string }> };
 export function generateStaticParams() { return accountabilityStories.map(({ id }) => ({ id })); }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params; const story = accountabilityStories.find((item) => item.id === id);
-  return story ? { title: `${story.title} | Accountability`, description: story.summary, alternates: { canonical: `/accountability/${story.id}` } } : {};
+  return story ? { title: `${story.title} | Accountability`, description: story.summary, alternates: { canonical: `/accountability/${story.id}` }, ...socialMetadata(story.title, story.summary, `/accountability/${story.id}`, `/social/investigations/${story.id}`) } : {};
 }
 
 export default async function AccountabilityStoryPage({ params }: Props) {
@@ -20,7 +22,7 @@ export default async function AccountabilityStoryPage({ params }: Props) {
     return <span className="accountability-citations">{indexes.map((index) => <a key={index} href={story!.sources[index].url} title={story!.sources[index].title}>[{index + 1}]</a>)}</span>;
   }
   return <main className="accountability-page accountability-article"><SiteHeader />
-    <header className="accountability-hero"><p className="eyebrow"><Link href="/accountability">Accountability</Link> · {story.counties.join(" / ")} County</p><h1>{story.title}</h1><p>{story.summary}</p><div className="accountability-tags"><span>{story.outcome}</span><span>{story.evidence}</span></div><p className="accountability-dates">Event: <time dateTime={story.eventDate}>{story.eventDateLabel ?? story.eventDate}</time> · Source published: {story.publishedDate} · Last checked: {story.checkedDate}</p></header>
+    <header className="accountability-hero"><p className="eyebrow"><Link href="/accountability">Accountability</Link> · {story.counties.join(" / ")} County</p><h1>{story.title}</h1><p>{story.summary}</p><ShareControl path={`/accountability/${story.id}`} title={story.title} /><div className="accountability-tags"><span>{story.outcome}</span><span>{story.evidence}</span></div><p className="accountability-dates">Event: <time dateTime={story.eventDate}>{story.eventDateLabel ?? story.eventDate}</time> · Source published: {story.publishedDate} · Last checked: {story.checkedDate}</p></header>
     <div className="accountability-article-layout"><article>
       <section className="accountability-significance"><h2>Why this matters</h2><p>{story.significance}</p></section>
       {story.upcoming && <aside className="accountability-deadline"><strong>{story.upcoming.date}</strong><p>{story.upcoming.label}</p><a href={story.upcoming.sourceUrl}>Official case notice ↗</a></aside>}
