@@ -2,9 +2,10 @@
 import Link from "next/link";
 import { useId, useMemo, useRef, useState } from "react";
 import { communityDiscoveryResults as discoveryResults } from "@/lib/community-search";
-export function AtlasSearch({ prominent = false }: { prominent?: boolean }) {
+export function AtlasSearch({ prominent = false, query: controlledQuery, onQueryChange }: { prominent?: boolean; query?: string; onQueryChange?: (query:string)=>void }) {
   const id = useId(), input = useRef<HTMLInputElement>(null);
-  const [query, setQuery] = useState(""), [focused, setFocused] = useState(false);
+  const [localQuery, setLocalQuery] = useState(""), [focused, setFocused] = useState(false);
+  const query=controlledQuery??localQuery,setQuery=onQueryChange??setLocalQuery;
   const results = useMemo(() => discoveryResults(query), [query]);
   return <form className={`discovery-search${prominent ? " discovery-search-prominent" : ""}`} role="search" action="/search" method="get" onFocus={() => setFocused(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }} onKeyDown={(event) => { if (event.key === "Escape") { setFocused(false); input.current?.focus(); } }}>
     <label className={prominent ? "" : "visually-hidden"} htmlFor={id}>{prominent ? "Search by town, street, school or place" : "Search the atlas"}</label>

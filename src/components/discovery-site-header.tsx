@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MobileSearch } from "@/components/mobile-search";
 import { AtlasSearch } from "@/components/atlas-search";
 import { PageReadingTools } from "@/components/page-reading-tools";
@@ -11,6 +11,7 @@ import { getPublicSiteName } from "@/lib/site-name";
 const routeLabels: Record<string, string> = { communities: "Communities", sites: "Places", research: "Research", trails: "Connected Stories", accountability: "Accountability", "radiological-industry-fill": "Radiological research" };
 export function SiteHeader() {
   const pathname = usePathname(), header = useRef<HTMLElement>(null);
+  const [headerQuery,setHeaderQuery]=useState("");
   const segments = pathname.split("/").filter(Boolean);
   useEffect(() => { function closeOutside(event: PointerEvent) { if (!header.current?.contains(event.target as Node)) header.current?.querySelectorAll("details[open]").forEach((element) => element.removeAttribute("open")); } document.addEventListener("pointerdown", closeOutside); return () => document.removeEventListener("pointerdown", closeOutside); }, []);
   function closeMenus() { header.current?.querySelectorAll("details[open]").forEach((element) => element.removeAttribute("open")); }
@@ -18,7 +19,7 @@ export function SiteHeader() {
   return <><header className="discovery-header" ref={header} onKeyDown={(event) => { if (event.key !== "Escape") return; const open = (event.target as HTMLElement).closest("details[open]") as HTMLDetailsElement | null; if (open) { open.open = false; open.querySelector("summary")?.focus(); event.stopPropagation(); } }}>
     <Link className="brand" href="/" aria-label="WNYAtlas home"><span className="brand-mark">WNY</span><span>ATLAS<small>Western New York</small></span></Link>
     <nav className="discovery-desktop-nav" aria-label="Main navigation">{groups()}</nav>
-    <div className="discovery-header-search">{pathname === "/" ? <a className="discovery-search-jump" href="#home-search">Search the atlas <span aria-hidden="true">⌕</span></a> : <><AtlasSearch /><MobileSearch /></>}</div>
+    <div className="discovery-header-search">{pathname === "/" ? <a className="discovery-search-jump" href="#home-search">Search the atlas <span aria-hidden="true">⌕</span></a> : <><AtlasSearch query={headerQuery} onQueryChange={setHeaderQuery}/><MobileSearch query={headerQuery} onQueryChange={setHeaderQuery}/></>}</div>
     <details className="discovery-mobile-nav"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile navigation">{groups()}</nav></details>
   </header>{segments.length > 1 && <nav className="site-breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{segments.map((segment, index) => { const current = index === segments.length - 1, site = current ? featuredSites.find((site) => site.id === segment) : undefined, href = `/${segments.slice(0, index + 1).join("/")}`; return <span className="breadcrumb-item" key={href}>{current ? <span aria-current="page">{site ? getPublicSiteName(site.name) : routeLabels[segment] ?? segment.replaceAll("-", " ")}</span> : <Link href={href}>{routeLabels[segment] ?? segment.replaceAll("-", " ")}</Link>}{!current && <span aria-hidden="true">/</span>}</span>; })}</nav>}<PageReadingTools /></>;
 }
