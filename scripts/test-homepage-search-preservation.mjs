@@ -13,6 +13,10 @@ const setFields = ['aliases', 'counties', 'municipalities', 'groups', 'addresses
 function canonical(record) {
   const copy = structuredClone(record);
   for (const field of setFields) if (copy[field]) copy[field].sort();
+  // Git checkouts may use different line endings in verbatim local documents.
+  if (copy.sourceMode === "local-document-text") {
+    copy.sections = copy.sections.map(section => ({...section, text: section.text.replace(/\r\n/g, "\n")}));
+  }
   return copy;
 }
 assert.deepEqual(after.records.map(canonical), before.records.map(canonical), 'Searchable content or metadata changed');
