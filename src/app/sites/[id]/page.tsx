@@ -1,3 +1,4 @@
+import { ReadingDisclosure } from "@/components/reading-disclosure";
 import { ExploreNext } from "@/components/explore-next";
 import { hasResearchSection, publicResearchLimits } from "@/lib/research-section";
 import { PilotIntroduction } from "@/components/pilot-introduction";
@@ -97,6 +98,7 @@ export default async function SitePage({ params }: SitePageProps) {
   const publicName = getPublicSiteName(site.name);
   const pilot = pilotPresentations[site.id];
   const OriginalHeading = "h2";
+  const streamlineReading = ["love-canal", "bethlehem-steel", "buffalo-river"].includes(site.id);
   const story = getSiteStory(site);
   const deepHistory = deepHistoryFeatures[site.id];
   const streamlinedStoryTitle =
@@ -105,6 +107,28 @@ export default async function SitePage({ params }: SitePageProps) {
   const preservesCustomTimeline = ["love-canal", "buffalo-river", "bethlehem-steel"].includes(site.id);
   const integratesTimeline = !deepHistory && !preservesCustomTimeline && story.timeline.length > 0;
   const hasAerials = hasHistoricalAerialEvidence(site.id);
+  const sectionLinks = placeJumpLinks(site, story, hasAerials, integratesTimeline);
+  const readingLinks = streamlineReading ? [
+    ...sectionLinks.filter(link => link.group !== "Introduction"),
+    ...sectionLinks.filter(link => link.group === "Introduction").map(link => ({...link, group: "Optional short guide"})),
+  ] : sectionLinks;
+  const archiveImage = site.image ? (
+<figure className="story-image">
+                <Image
+                  src={site.image.src}
+                  alt={site.image.alt}
+                  width={1200}
+                  height={760}
+                  priority={!streamlineReading}
+                />
+                <figcaption>
+                  <span>{site.image.caption}</span>
+                  <a href={site.image.sourceUrl} target="_blank" rel="noreferrer">
+                    {site.image.date} · {site.image.credit} · {site.image.rights}
+                  </a>
+                </figcaption>
+              </figure>
+  ) : null;
   const namedChemicals = findChemicalsInText(
     [
       site.summary,
@@ -218,10 +242,11 @@ export default async function SitePage({ params }: SitePageProps) {
       <StructuredData data={structuredData} />
       <SiteHeader />
 
-      <MobilePlaceSections links={placeJumpLinks(site, story, hasAerials, integratesTimeline)} />
-      {pilot ? <PilotIntroduction site={site} /> : <PlaceIntroduction site={site} />}
-      <div className="pilot-full-heading" id="full-research-record"><p className="eyebrow">The complete archive</p><h2>Full research record</h2><p>The original research, citations, technical findings and qualifications remain here in full.</p></div>
+      <MobilePlaceSections links={readingLinks} />
+      {pilot ? <PilotIntroduction site={site} compact={streamlineReading} /> : <PlaceIntroduction site={site} />}
+      <div className={`pilot-full-heading${streamlineReading ? " research-transition-compact" : ""}`} id="full-research-record"><p className="eyebrow">The complete archive</p><h2>Full research record</h2><p>The original research, citations, technical findings and qualifications remain here in full.</p></div>
       <article className="pilot-original">
+        <ReadingDisclosure enabled={streamlineReading} id="archive-introduction" className="archive-opening-disclosure" label="Original introduction and review notes">
         <section className="story-hero">
           <div>
             <p className="eyebrow">
@@ -230,23 +255,7 @@ export default async function SitePage({ params }: SitePageProps) {
             <OriginalHeading>{publicName}</OriginalHeading>
             <p className="story-location">{site.municipality}</p>
             <p className="story-summary">{site.summary}</p>
-            {site.image && (
-              <figure className="story-image">
-                <Image
-                  src={site.image.src}
-                  alt={site.image.alt}
-                  width={1200}
-                  height={760}
-                  priority
-                />
-                <figcaption>
-                  <span>{site.image.caption}</span>
-                  <a href={site.image.sourceUrl} target="_blank" rel="noreferrer">
-                    {site.image.date} · {site.image.credit} · {site.image.rights}
-                  </a>
-                </figcaption>
-              </figure>
-            )}
+            {!(streamlineReading && site.id === "buffalo-river") && archiveImage}
           </div>
           <aside className="story-status">
             <p className="field-label">Evidence status</p>
@@ -262,6 +271,8 @@ export default async function SitePage({ params }: SitePageProps) {
             )}
           </aside>
         </section>
+        </ReadingDisclosure>
+        {streamlineReading && site.id === "buffalo-river" && <div className="retained-river-image">{archiveImage}</div>}
 
         <nav className="story-section-nav" aria-label="Explore this place">
           <span>Explore this place</span>
