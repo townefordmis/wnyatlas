@@ -13,6 +13,6 @@ export function publicPage(html){
  const headings=new Map();for(const n of nodes)if(['h2','h3','h4'].includes(n.tagName))for(const p of ancestors(n))if(!headings.has(p))headings.set(p,text(n));
  const citations=new Map();for(const link of links)if(/^https?:/.test(link.href)){if(!citations.has(link.section))citations.set(link.section,new Set());citations.get(link.section).add(link.href);}
  function inlineSources(n){const found=[];function visit(p){if(p.tagName==='a'&&/^https?:/.test(p.attributes.href??''))found.push(p.attributes.href);for(const c of p.childNodes??[])visit(c);}visit(n);return [...new Set(found)];}
- const sections=blocks.filter(n=>text(n)).map(n=>{const parent=ancestors(n).find(p=>p.attributes?.id&&!/^_R_/.test(p.attributes.id));const id=parent?.attributes.id??'';return {id,title:headings.get(parent)??'',text:text(n),sources:inlineSources(n)};});
+ const sections=blocks.filter(n=>text(n)).map(n=>{const parent=ancestors(n).find(p=>p.attributes?.id&&!/^_R_/.test(p.attributes.id));const id=parent?.attributes.id??'';return {id,title:parent?.attributes?.['data-archive-heading']??(id==='main-content'?ancestors(n).find(p=>p.tagName==='main')?.attributes?.['data-archive-heading']:undefined)??headings.get(parent)??'',text:text(n),sources:inlineSources(n)};});
  return {title:text(nodes.find(n=>n.tagName==='h1')??{}),description:nodes.find(n=>n.tagName==='meta'&&n.attributes.name==='description')?.attributes.content??'',sections,links,ids:nodes.map(n=>n.attributes?.id).filter(Boolean)};
 }
