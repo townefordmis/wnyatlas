@@ -8,6 +8,7 @@ import "./phase-two.css";
 import "./phase-three.css";
 import "./phase-four.css";
 import "./phase-six.css";
+import "./group-pages.css";
 import { AnchorNavigation } from "@/components/anchor-navigation";
 import { NearbySearchProvider } from "@/components/nearby-search-context";
 
