@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { hasResearchSection, publicResearchLimits } from "@/lib/research-section";
 import { PilotIntroduction } from "@/components/pilot-introduction";
 import { PlaceIntroduction } from "@/components/place-introduction";
@@ -811,6 +812,7 @@ export default async function SitePage({ params }: SitePageProps) {
         </div>
       </article>
 
+      {site.id === "buffalo-river" && <ExploreNext story="buffalo-river" />}
       <footer className="story-footer">
         <p>Evidence-based public history for Western New York.</p>
         <Link href="/#sites">Browse all {featuredSites.length} places</Link>
