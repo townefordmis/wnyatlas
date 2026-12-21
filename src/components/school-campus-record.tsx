@@ -47,8 +47,8 @@ function storyRelationshipLabel(
 }
 
 
-export function SchoolCampusRecord({campus:selected,headingLevel=3}:{campus:BuffaloSchoolCampus;headingLevel?:2|3}){ const Heading=headingLevel===2?"h2":"h3";const Subheading=headingLevel===2?"h3":"h4"; const history=documentedCampusHistory[selected.address];const nearbyStories=consolidateNearbyCleanupStories(selected.nearbyRemediationSites);return (        <article className="school-record">
-          <p className="record-label">Campus record</p><p><a href={`/schools/${selected.id}`}>Open full school record →</a></p>
+export function SchoolCampusRecord({campus:selected,headingLevel=3,showFullRecordLink=true}:{campus:BuffaloSchoolCampus;headingLevel?:2|3;showFullRecordLink?:boolean}){ const Heading=headingLevel===2?"h2":"h3";const Subheading=headingLevel===2?"h3":"h4"; const history=documentedCampusHistory[selected.address];const nearbyStories=consolidateNearbyCleanupStories(selected.nearbyRemediationSites);return (        <article className="school-record">
+          <p className="record-label">Campus record</p>{showFullRecordLink&&<p><a href={`/schools/${selected.id}`}>Open full school record →</a></p>}
           <Heading>{campusLabel(selected)}</Heading>
           <p>
             {selected.address}, {locationLabel(selected.city)}, NY {selected.zip}
