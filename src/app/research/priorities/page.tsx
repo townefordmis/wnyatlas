@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -87,6 +88,6 @@ export default function ResearchPrioritiesPage() {
         <div><p className="eyebrow">A changing agenda</p><h2>Better evidence changes the order.</h2></div>
         <div><p>A new investigation result, agency decision, verified boundary, completed remedy, or source that connects several sites can move a question up. Repeatedly finding the same undated lead, duplicating an existing page, or lacking an identifiable next record moves it down. Lower priority describes the expected return from research, not the importance of a community.</p><Link href="/methodology">Read the Atlas evidence standards</Link></div>
       </section>
-    </main>
+    <ExploreNext path="/research/priorities"/></main>
   );
 }

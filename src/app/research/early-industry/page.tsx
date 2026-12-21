@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -52,5 +53,5 @@ export default function EarlyIndustryPage() {
         <p><strong>Seneca Oil Spring and Niagara trade, 1767.</strong> DEC&apos;s history records Seneca use of oil and trade at Fort Niagara by 1767, citing Herrick. Seneca-authored accounts and the original historical references should guide further work. A natural seep is distinct from an industrial release. <a href={earlyIndustrySources.oil.url}>DEC, printed page 4-1 / PDF page 365 ↗</a></p>
       </div>
     </section>
-  </main>;
+  <ExploreNext path="/research/early-industry"/></main>;
 }

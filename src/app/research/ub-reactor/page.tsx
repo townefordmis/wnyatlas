@@ -23,5 +23,5 @@ export default function UbReactorPage() {
     <p>The NRC released the former reactor site for unrestricted use in 2018. Historical discharge records do not establish current exposure.</p>
     <p><a href="https://www.buffalo.edu/buildings/building?id=bmrc">UB’s former facility location</a> · <Link href="/research/waste-infrastructure#bird-island">Bird Island’s separate leachate and PFAS record</Link> · <Link href="/sites/niagara-erie-radiological-assessment">Regional radiological assessment</Link></p>
     <p>These related histories do not establish a common contamination source. The campus-to-interceptor sewer connection remains unresolved; no confirmed route to the Niagara River is mapped.</p>
-  </header><article id="reactor-research" className={styles.content}><DatedEvidence section="1" showTitle={false} /><ExploreNext story="ub-reactor"/></article></main>;
+  </header><article id="reactor-research" className={styles.content}><DatedEvidence section="1" showTitle={false} /><ExploreNext path="/research/ub-reactor"/></article></main>;
 }

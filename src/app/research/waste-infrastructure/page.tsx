@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
@@ -72,5 +73,5 @@ export default function WasteInfrastructurePage() {
       <p>Priorities incorporate the December 14 follow-up. A located draft, historical registration or proposed work plan resolves only the claim it actually documents.</p>
       {decemberResearchQueue.map(item => <article key={item.subject} className={styles.record}><p className="eyebrow">Priority {item.priority} · Research lead</p><h3>{item.subject}</h3><p>{item.task}</p>{item.subject === "Niagara County school water" && <p><a href={s.schools.url}>{s.schools.publisher}: {s.schools.title}</a></p>}</article>)}
     </section>
-  </div></main>;
+  </div><ExploreNext path="/research/waste-infrastructure"/></main>;
 }

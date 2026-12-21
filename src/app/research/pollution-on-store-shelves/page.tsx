@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -66,5 +67,5 @@ export default function StoreShelvesPage() {
       <p>Food preparation includes older and modern cookware. Toys, furniture and unrelated general merchandise are outside this project.</p>
       <p><Link href="/methodology">Read the Atlas evidence standard</Link></p>
     </section>
-  </main>;
+  <ExploreNext path="/research/pollution-on-store-shelves"/></main>;
 }

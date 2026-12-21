@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -148,6 +149,6 @@ export default function BuffaloSchoolsResearchPage() {
         </p>
         <Link href="/">Return to the regional atlas →</Link>
       </section>
-    </main>
+    <ExploreNext path="/research/schools-industrial-sites"/></main>
   );
 }

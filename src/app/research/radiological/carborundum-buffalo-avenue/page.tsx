@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -42,6 +43,6 @@ export default function CarborundumBuffaloAvenuePage() {
       <p>No precise Building 1 map pin is assigned while the footprint remains unverified.</p>
     </section>
     <section><h2>Related histories</h2><p><Link href="/sites/carborundum-globar-site">Globar’s solvent cleanup</Link> is a distinct property record. <Link href="/sites/bethlehem-steel">Bethlehem Steel</Link> and <Link href="/sites/bliss-laughlin-steel">Bliss &amp; Laughlin</Link> document parallel regional uranium operations; these links assert no shipments between them and Carborundum.</p></section>
-  </article></main>;
+  </article><ExploreNext path="/research/radiological/carborundum-buffalo-avenue"/></main>;
 }
 

@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -89,6 +90,6 @@ export default function AirborneExposurePage() {
           </article>
         </div>
       </section>
-    </main>
+    <ExploreNext path="/risks/airborne-exposure"/></main>
   );
 }

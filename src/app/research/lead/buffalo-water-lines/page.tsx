@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -99,5 +100,5 @@ export default function BuffaloWaterLinesPage() {
         <Link className={styles.source} href="/research/lead">Return to Lead in Western New York →</Link>
       </section>
     </div>
-  </main>;
+  <ExploreNext path="/research/lead/buffalo-water-lines"/></main>;
 }

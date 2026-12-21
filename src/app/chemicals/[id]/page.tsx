@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -182,6 +183,6 @@ export default async function ChemicalPage({ params }: ChemicalPageProps) {
           </aside>
         </div>
       </article>
-    </main>
+    <ExploreNext path={`/chemicals/${chemical.id}`}/></main>
   );
 }

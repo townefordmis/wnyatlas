@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -113,5 +114,5 @@ export default function BurningYearsPage() {
         <Link href="/risks/airborne-exposure">Explore documented airborne histories →</Link>
       </section>
     </div>
-  </main>;
+  <ExploreNext path="/research/burning-years"/></main>;
 }

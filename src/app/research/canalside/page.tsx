@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -83,5 +84,5 @@ export default function CanalsideResearchPage() {
       <p>Recover the original approved soil-management plan, sampling maps, cover specifications, as-built sections, imported-soil certifications and disposal manifests for the lawn and wharf. Slip dredging/sediment analyses and outfall-specific activation logs answer separate questions. The confirmed BSA GIS outlet point does not define a pipe route or discharge footprint.</p>
       <p>The two cleanup markers and their agency outlines remain separate from the certificate and decision surveys. No summer-event exposure or current water-quality conclusion follows from this account.</p>
     </section>
-  </article></main>;
+  </article><ExploreNext path="/research/canalside"/></main>;
 }

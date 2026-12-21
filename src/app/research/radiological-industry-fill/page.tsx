@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
@@ -761,6 +762,6 @@ export default function RadiologicalInvestigationPage() {
         <Link href="/">Return to the regional atlas →</Link>
       </section>
       </details>
-    </main>
+    <ExploreNext path="/research/radiological-industry-fill"/></main>
   );
 }

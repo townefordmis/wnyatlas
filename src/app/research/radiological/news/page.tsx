@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -44,5 +45,5 @@ export default function RadiologicalNewsPage() {
         <div><p>{item.topic} · {item.publisher}</p><h2><a href={item.url}>{item.title} ↗</a></h2><p>{item.summary}</p></div>
       </article>)}
     </section>
-  </main>;
+  <ExploreNext path="/research/radiological/news"/></main>;
 }

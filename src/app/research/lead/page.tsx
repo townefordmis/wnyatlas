@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import { AccountabilityLinks } from "@/components/accountability-links";
 import type { Metadata } from "next";
@@ -196,5 +197,5 @@ export default function LeadResearchPage() {
         <Link className={styles.source} href="/chemicals/lead">Lead exposure and effects profile →</Link>
       </section>
     </div>
-  </main>;
+  <ExploreNext path="/research/lead"/></main>;
 }

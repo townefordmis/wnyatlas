@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -72,5 +73,5 @@ export default function TeflonLegacyPage() {
       <ul className={styles.sources}>{Object.values(sources).map(source => <li key={source.url}><a href={source.url}>{source.title}</a></li>)}</ul>
       <p>Future litigation entries will distinguish complaints, evidence, rulings and settlements. The 2005 agreement above is a historical regulatory record; it is not a tracker of every active PFAS case.</p>
     </section>
-  </main>;
+  <ExploreNext path="/research/pollution-on-store-shelves/teflon-legacy"/></main>;
 }

@@ -1,0 +1,38 @@
+{
+  "/sites/buffalo-river": [
+    {
+      "href": "/sites/bethlehem-steel",
+      "title": "How did steelmaking change the lakeshore?",
+      "description": "Explore a separate industrial landscape: the former Bethlehem Steel works."
+    },
+    {
+      "href": "/research/former-waterways",
+      "title": "Where did Buffalo’s old waterways go?",
+      "description": "Follow the history of buried slips, canals and changing shorelines."
+    }
+  ],
+  "/schools/140600010119": [
+    {
+      "href": "/research/former-waterways",
+      "title": "Where did Buffalo’s old waterways go?",
+      "description": "Follow the waterway theme beyond the school’s former canal slip."
+    },
+    {
+      "href": "/research/waterfront-school-blue-cross",
+      "title": "What happened next door?",
+      "description": "Read the separate school and former office-property records, with their distinct cleanup boundaries."
+    }
+  ],
+  "/research/ub-reactor": [
+    {
+      "href": "/research/radiological-industry-fill",
+      "title": "Where else did the region work with radioactive materials?",
+      "description": "Compare Western New York’s separate industrial and research histories."
+    },
+    {
+      "href": "/research/waste-infrastructure#bird-island",
+      "title": "What does Bird Island treat?",
+      "description": "Explore a separate wastewater story. This link does not establish a route from the UB reactor."
+    }
+  ]
+}

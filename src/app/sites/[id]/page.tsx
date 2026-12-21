@@ -812,7 +812,7 @@ export default async function SitePage({ params }: SitePageProps) {
         </div>
       </article>
 
-      {site.id === "buffalo-river" && <ExploreNext story="buffalo-river" />}
+      <ExploreNext path={`/sites/${site.id}`} />
       <footer className="story-footer">
         <p>Evidence-based public history for Western New York.</p>
         <Link href="/#sites">Browse all {featuredSites.length} places</Link>

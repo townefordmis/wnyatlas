@@ -1,3 +1,4 @@
+import { ExploreNext } from "@/components/explore-next";
 import { socialMetadata } from "@/lib/social-metadata";
 import { ShareControl } from "@/components/share-control";
 import type { Metadata } from "next";
@@ -34,5 +35,5 @@ export default async function AccountabilityStoryPage({ params }: Props) {
       <section><h2>Response and disposition</h2><p>{story.response} {refs(story.sources.map((_, index) => index))}</p></section>
       {story.unresolved.length > 0 && <section><h2>What remains unresolved</h2><ul>{story.unresolved.map((item) => <li key={item}>{item}</li>)}</ul></section>}
     </article><aside className="accountability-evidence"><p className="eyebrow">The record</p><h2>Authority and responsibility</h2><ul>{story.actors.map((actor) => <li key={actor}>{actor}</li>)}</ul><h2>Sources</h2><ol>{story.sources.map((source) => <li key={source.url}><a href={source.url}>{source.publisher}: {source.title} ↗</a></li>)}</ol>{relatedSites.length > 0 && <><h2>Related places</h2>{relatedSites.map((site) => <p key={site.id}><Link href={`/sites/${site.id}`}>{site.name} →</Link></p>)}</>}<p><Link href="/accountability">All accountability stories →</Link></p></aside></div>
-  </main>;
+  <ExploreNext path={`/accountability/${story.id}`}/></main>;
 }
