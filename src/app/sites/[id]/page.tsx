@@ -98,7 +98,9 @@ export default async function SitePage({ params }: SitePageProps) {
   const publicName = getPublicSiteName(site.name);
   const pilot = pilotPresentations[site.id];
   const OriginalHeading = "h2";
-  const streamlineReading = ["love-canal", "bethlehem-steel", "buffalo-river"].includes(site.id);
+  // Each current place has a separate reader introduction above its archive.
+  const streamlineReading = Boolean(pilot || site.summary.trim());
+  const keepArchiveImageVisible = !pilot || site.id === "canalside-north-aud-block";
   const story = getSiteStory(site);
   const deepHistory = deepHistoryFeatures[site.id];
   const streamlinedStoryTitle =
@@ -255,7 +257,7 @@ export default async function SitePage({ params }: SitePageProps) {
             <OriginalHeading>{publicName}</OriginalHeading>
             <p className="story-location">{site.municipality}</p>
             <p className="story-summary">{site.summary}</p>
-            {!(streamlineReading && site.id === "buffalo-river") && archiveImage}
+            {!(streamlineReading && keepArchiveImageVisible) && archiveImage}
           </div>
           <aside className="story-status">
             <p className="field-label">Evidence status</p>
@@ -272,7 +274,7 @@ export default async function SitePage({ params }: SitePageProps) {
           </aside>
         </section>
         </ReadingDisclosure>
-        {streamlineReading && site.id === "buffalo-river" && <div className="retained-river-image">{archiveImage}</div>}
+        {streamlineReading && keepArchiveImageVisible && <div className="retained-place-image">{archiveImage}</div>}
 
         <nav className="story-section-nav" aria-label="Explore this place">
           <span>Explore this place</span>

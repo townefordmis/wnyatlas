@@ -1,3 +1,4 @@
+import { ReadingDisclosure } from "@/components/reading-disclosure";
 import { consolidateNearbyCleanupStories, documentedCampusHistory, existingAtlasSiteByCleanupCode, nearbySiteHistoryByCode, relationshipLabels, type BuffaloSchoolCampus } from "@/data/buffalo-school-research";
 function campusLabel(campus: BuffaloSchoolCampus) {
   return campus.displayName ?? campus.schools.map((school) => school.name).join(" / ");
@@ -47,12 +48,16 @@ function storyRelationshipLabel(
 }
 
 
-export function SchoolCampusRecord({campus:selected,headingLevel=3,showFullRecordLink=true}:{campus:BuffaloSchoolCampus;headingLevel?:2|3;showFullRecordLink?:boolean}){ const Heading=headingLevel===2?"h2":"h3";const Subheading=headingLevel===2?"h3":"h4"; const history=documentedCampusHistory[selected.address];const nearbyStories=consolidateNearbyCleanupStories(selected.nearbyRemediationSites);return (        <article className="school-record">
+export function SchoolCampusRecord({campus:selected,headingLevel=3,showFullRecordLink=true,compactIdentity=false}:{campus:BuffaloSchoolCampus;headingLevel?:2|3;showFullRecordLink?:boolean;compactIdentity?:boolean}){ const Heading=headingLevel===2?"h2":"h3";const Subheading=headingLevel===2?"h3":"h4"; const history=documentedCampusHistory[selected.address];const nearbyStories=consolidateNearbyCleanupStories(selected.nearbyRemediationSites);return (        <article className="school-record">
+          <ReadingDisclosure enabled={compactIdentity} id="campus-identification" className="archive-campus-identity" label="Original campus identification">
           <p className="record-label">Campus record</p>{showFullRecordLink&&<p><a href={`/schools/${selected.id}`}>Open full school record →</a></p>}
           <Heading>{campusLabel(selected)}</Heading>
           <p>
             {selected.address}, {locationLabel(selected.city)}, NY {selected.zip}
           </p>
+
+          </ReadingDisclosure>
+          {compactIdentity && <Heading>Property history and evidence</Heading>}
 
           {history ? (
             <section>
