@@ -1,3 +1,5 @@
+import { buffaloSchoolCampuses } from "@/data/buffalo-school-research";
+import { schoolTitle } from "@/lib/archive-metadata";
 import {featuredSites} from "@/data/featured-sites";
 import {communities} from "@/data/communities";
 import {accountabilityStories} from "@/data/accountability";
@@ -7,6 +9,7 @@ import {trails} from "@/data/trails";
 import directory from "@/data/community-directory.json";
 import researchSocial from "@/data/research-social-catalog.json";
 export function socialCardContent(kind:string,id:string){
+ if(kind==="schools"){const c=buffaloSchoolCampuses.find(c=>c.id===id);if(c)return {title:schoolTitle(c),description:`${c.address}, ${c.city}. School property history, neighboring cleanup records and evidence limits remain distinct.`,label:"School history · Read the original evidence"};}
  if(kind==="research"){const article=researchSocial.find(a=>a.id===id);if(article)return {title:article.title,description:article.description,label:"Research investigation · Read the evidence"};}
  if(kind==="stories"){const trail=trails.find(t=>t.slug===id);if(trail)return {title:trail.title,description:trail.intro,label:"Connected Stories · Follow the evidence"};}
  if(kind==="communities"&&id==="index")return {title:"Explore your community",description:"Find local history, documented places and the evidence behind them. Keep towns, cities and villages distinct.",label:"Western New York · Community guides"};

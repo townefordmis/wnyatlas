@@ -1,0 +1,27 @@
+import fs from'node:fs';import assert from'node:assert/strict';
+const dir='tmp/phase-four',read=f=>JSON.parse(fs.readFileSync(dir+'/'+f,'utf8'));
+const before=read('before/pages.json'),after=read('after/pages.json'),oldSource=read('before-source.json'),source=read('after-source.json'),index=JSON.parse(fs.readFileSync('src/data/generated/archive-index.json','utf8'));
+const current=new Map(after.map(p=>[p.url,p])),rows=[],links=[],assets=[];
+function csv(file,items){const keys=[...new Set(items.flatMap(Object.keys))],quote=v=>'"'+String(typeof v==='object'?JSON.stringify(v):v??'').replaceAll('"','""')+'"';fs.writeFileSync(dir+'/'+file,[keys.map(quote).join(','),...items.map(r=>keys.map(k=>quote(r[k])).join(','))].join('\n')+'\n');}
+const uiHeadings=new Set(['Factories & Industry','Nuclear History','Dumping & Landfills','Schools & Parks','Air & Health','Everyday Products','What are you interested in?']);
+for(const page of before.filter(p=>p.status===200)){
+ const now=current.get(page.url);assert(now&&now.status===200,'Original public URL: '+page.url);
+ for(const [i,block]of page.blocks.entries()){
+  if(block.scope!=='content')continue;
+  let status=now.blocks.some(n=>n.scope==='content'&&n.text===block.text&&block.links.every(l=>n.links.includes(l)))?'unchanged':'unresolved';
+  const home=page.url==='/'||page.url.startsWith('/?');
+  if(status==='unresolved'&&(page.url.startsWith('/search')||(home&&(block.section==='home-search'||uiHeadings.has(block.text)||block.text==='Start with a subject. Follow it to the places, people and public records behind it.'))))status='approved search/navigation presentation change';
+  rows.push({url:page.url,section:block.section,index:i,text:block.text,citations:block.links,status});
+ }
+ for(const id of page.ids.filter(id=>!/^_R_/.test(id)))rows.push({url:page.url,section:id,status:now.ids.includes(id)?'anchor preserved':'missing anchor'});
+ for(const table of page.tables.filter(t=>t.scope==='content'))rows.push({url:page.url,section:table.section,tableHash:table.hash,status:now.tables.some(t=>t.hash===table.hash&&table.links.every(l=>t.links.includes(l)))?'table preserved':'missing table'});
+ for(const image of page.images)assets.push({url:page.url,original:image.original,alt:image.alt,caption:image.caption,status:now.images.some(i=>i.original===image.original&&i.alt===image.alt&&i.caption===image.caption)?'image reference preserved':'unresolved image reference'});
+ for(const link of page.links)if(link.scope==='content'&&/^https?:/.test(link.href)&&!new URL(link.href).hostname.endsWith('wnyatlas.com'))links.push({origin:page.url,section:link.section,href:link.href,label:link.label,status:now.links.some(l=>l.href===link.href)?'reference preserved; availability unchecked':'missing external reference'});
+}
+for(const old of oldSource.controlled.filter(f=>/^(src\/(data|types)\/|public\/|database\/)/.test(f.file))){const now=source.controlled.find(f=>f.file===old.file);assets.push({original:old.file,bytes:old.bytes,sha256:old.sha256,status:now?.sha256===old.sha256?'original bytes preserved':'missing/changed original bytes'});}
+for(const old of oldSource.records){const now=source.records.find(r=>r.key===old.key);rows.push({record:old.key,status:now?.hash===old.hash?'record preserved':'missing/changed research record'});}
+const internal=[],targets=new Map(after.map(p=>[p.url,p]));for(const p of after)for(const link of p.links){let u;try{u=new URL(link.resolved);}catch{continue;}if(!['wnyatlas.com','www.wnyatlas.com'].includes(u.hostname))continue;const target=targets.get(u.pathname+u.search);if(!target){if(/\.(png|jpg|jpeg|webp|svg|pdf)$/i.test(u.pathname))continue;internal.push({origin:p.url,target:u.pathname+u.search+u.hash,status:'uncrawled target'});continue;}const hash=decodeURIComponent(u.hash.slice(1));internal.push({origin:p.url,target:u.pathname+u.search+u.hash,status:target.status!==200?'broken route':hash&&!target.ids.includes(hash)&&!target.namedAnchors.includes(hash)?'missing fragment':'verified internal target'});}
+const failures=[...rows,...links,...assets].filter(r=>/^(unresolved|missing)/.test(r.status)),broken=internal.filter(r=>r.status!=='verified internal target');
+csv('content-diff.csv',rows);csv('citation-diff.csv',links);csv('attachment-and-image-diff.csv',assets);csv('internal-links.csv',internal);
+const summary={startingRevision:oldSource.revision,knownBeforeUrls:before.length,knownAfterUrls:after.length,protectedRecordCount:oldSource.records.length,originalLocalFiles:oldSource.controlled.filter(f=>f.file.startsWith('public/')).length,contentComparisons:rows.length,sourceReferenceOccurrences:links.length,internalLinkOccurrences:internal.length,failures,brokenInternalTargets:broken,indexVersion:index.version,indexedRecords:index.records.length,indexCoverage:index.coverage,schoolMunicipalitiesUnassigned:index.records.filter(r=>r.type==='school'&&!r.municipalities.length).map(r=>({id:r.id,title:r.title,address:r.addresses,county:r.counties})),externalAvailability:'Not exhaustively rechecked; unchanged citations are preserved, not labeled reachable.'};
+fs.writeFileSync(dir+'/preservation-summary.json',JSON.stringify(summary,null,2));console.log(JSON.stringify({...summary,failures:failures.slice(0,15),brokenInternalTargets:broken.slice(0,15)},null,2));assert.deepEqual(failures,[],'Preservation differences require review; see CSVs');assert.deepEqual(broken,[],'Internal targets must remain meaningful and reachable');

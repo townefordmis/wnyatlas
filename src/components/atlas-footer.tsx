@@ -2,7 +2,7 @@ import Link from "next/link";
 import { MaskedContactEmail } from "@/components/masked-contact-email";
 import { HomeVisitorCount } from "@/components/home-visitor-count";
 const groups=[
- {title:"Explore",links:[["Regional map","/#map"],["Places A–Z","/places"],["Community guides","/communities"],["Connected Stories (Trails)","/trails"],["Updates","/updates"],["Additional landmarks","/#landmarks"]]},
+ {title:"Explore",links:[["Browse groups","/groups"],["Search all records","/search"],["Regional map","/#map"],["Places A–Z","/places"],["Community guides","/communities"],["Connected Stories (Trails)","/trails"],["Updates","/updates"],["Additional landmarks","/#landmarks"]]},
  {title:"Research topics",links:[["Chemical guide","/chemicals"],["Schools","/research/schools-industrial-sites"],["Changed waters","/research/former-waterways"],["Radiological history","/research/radiological-industry-fill"],["Public Health Atlas","/health"]]},
  {title:"About the Atlas",links:[["Mission","/#mission"],["About","/#about"],["Evidence standards","/methodology"],["Review process","/methodology#research-transparency"],["Coverage and research status","/research-status"],["Accountability","/accountability"],["Enforcement","/enforcement"]]},
 ];

@@ -32,3 +32,6 @@ Thumbs.db
 research/dec-fact-sheet-extracts.json
 research/dec-fact-sheet-history-excerpts.json
 next-env.d.ts
+
+# Built from published content by the Phase 4 build pipeline.
+/src/data/generated/

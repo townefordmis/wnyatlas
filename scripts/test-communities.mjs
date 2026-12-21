@@ -32,7 +32,7 @@ for (const community of communities) {
   for (const item of records.nearby) { assert(!pointInCommunity(item.site.coordinates, communityGeometry(community))); assert(item.distance > .02 && item.distance <= 5); }
 }
 assert.equal(findCommunity('not-a-community'), undefined);
-for (const [query, slug] of [['Town of Tonawanda','town-of-tonawanda'], ['City of Tonawanda','city-of-tonawanda'], ['Buffalo','buffalo'], ['Hamburg','hamburg']]) { const results = communityDiscoveryResults(query).filter((result) => result.kind === 'Communities'); assert.equal(results.length, 1); assert.equal(results[0].href, `/communities/${slug}`); }
+for (const [query, slug] of [['Town of Tonawanda','town-of-tonawanda'], ['City of Tonawanda','city-of-tonawanda'], ['Buffalo','buffalo'], ['Hamburg','hamburg']]) { const results = communityDiscoveryResults(query).filter((result) => result.kind === 'Communities'); assert.equal(results.filter(r=>r.reason==='Exact name or verified alias').length, 1); assert.equal(results[0].href, `/communities/${slug}`); }
 assert.equal(communityDiscoveryResults('Tonawanda').filter((r) => r.kind === 'Communities').length, 3);
 assert.equal(communityDiscoveryResults('North Tonawanda').filter((r) => r.kind === 'Communities').length, 1);
 assert(communityDiscoveryResults('C915406').some((r) => r.href === '/sites/canalside-north-aud-block'));

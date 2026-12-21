@@ -1,4 +1,6 @@
 "use client";
+import { matchesSiteSearch } from "@/lib/site-search";
+import { useArchiveSearch } from "@/components/use-archive-search";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -9,7 +11,7 @@ import type { Map as MapLibreMap, Marker } from "maplibre-gl";
 import { featuredSites } from "@/data/featured-sites";
 import { canalsideBoundaryUrl, canalsideOutfallUrl, canalsideOutfallCoordinates, canalsideBounds, canalsideSiteBounds, canalsideCodeToSite } from "@/data/canalside-geometry";
 import { getPublicSiteName } from "@/lib/site-name";
-import { matchesSiteSearch } from "@/lib/site-search";
+
 import { distanceMiles, formatNearbyDistance, nearbyCircle, nearbyRadii, nearbySites, validNearbyPoint, type NearbyOrigin, type NearbyRadius } from "@/lib/nearby-search";
 import { useNearbySearch } from "@/components/nearby-search-context";
 import { NearbyAddressSearch } from "@/components/nearby-address-search";
@@ -79,6 +81,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
   const [selectedSite, setSelectedSite] = useState<AtlasSite>(featuredSites[0]);
   const [highlightedSiteId, setHighlightedSiteId] = useState<string | null>(null);
   const [query, setQuery] = useState(nearbyOrigin ? "" : initialCommunity);
+  const [legacyCommunity, setLegacyCommunity] = useState(Boolean(initialCommunity));
   const [county, setCounty] = useState("all");
   const [category, setCategory] = useState("all");
   const [evidence, setEvidence] = useState("all");
@@ -147,9 +150,10 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
     agencyPopup.current = new maplibregl.Popup({ maxWidth: "310px" }).setLngLat(canalsideOutfallCoordinates).setDOMContent(content).addTo(map.current);
   }, []);
 
+  const archiveQuery = useArchiveSearch(query, { type: "place", mode: "ids", minimum: 1 });
   const filteredSites = useMemo(() => {
     const matches = featuredSites.filter((site) => {
-      const matchesQuery = matchesSiteSearch(site, query, [categoryLabels[site.category]]);
+      const matchesQuery = !query.trim() || (legacyCommunity && query === initialCommunity ? matchesSiteSearch(site, initialCommunity, [categoryLabels[site.category]]) : archiveQuery.status === "ready" && archiveQuery.ids?.includes(site.id));
       const matchesCounty = county === "all" || site.county === county;
       const matchesCategory =
         category === "all" ||
@@ -161,7 +165,7 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
       return matchesQuery && matchesCounty && matchesCategory && matchesEvidence;
     });
     return nearbyOrigin ? nearbySites(matches, nearbyOrigin.coordinates, nearbyRadius).map((record) => record.site) : matches;
-  }, [category, county, evidence, query, nearbyOrigin, nearbyRadius]);
+  }, [category, county, evidence, query, nearbyOrigin, nearbyRadius, archiveQuery.ids, archiveQuery.status, legacyCommunity, initialCommunity]);
   const listedSites = filteredSites.slice(0, visibleSiteCount);
   const displayedSite =
     filteredSites.find((site) => site.id === selectedSite.id) ??
@@ -492,12 +496,13 @@ export function AtlasMap({ initialCommunity = "" }: { initialCommunity?: string 
             <details className="nearby-privacy"><summary>Location privacy</summary><p>Choose device location only if you want to share it with this open tab. Distance calculations run in your browser. The Atlas does not put your point in the URL, save it to browser storage or send it to analytics. It stays in this tab’s memory so you can return from a story; reload or clear the search to remove it. The basemap provider receives tile requests for the area you view. Address and ZIP lookup text is sent directly to Photon only when you submit that form. The lookup provider receives your query and network information; the Atlas does not store it.</p></details>
           </fieldset>
           <div className="atlas-filters">
-            <label htmlFor="atlas-search">Search places</label>
+            <label htmlFor="atlas-search">Search places</label>{query.trim() && archiveQuery.status === "loading" && <p role="status">Searching published place records…</p>}{archiveQuery.error && <p role="alert">Map search could not load. <a href={`/search?q=${encodeURIComponent(query)}`}>Try full archive search</a>.</p>}
             <input
               id="atlas-search"
               type="search"
               value={query}
               onChange={(event) => {
+                setLegacyCommunity(false);
                 setQuery(event.target.value);
                 setVisibleSiteCount(SITE_LIST_PAGE_SIZE);
               }}

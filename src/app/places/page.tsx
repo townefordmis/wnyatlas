@@ -21,7 +21,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PlacesPage() {
+export default async function PlacesPage({searchParams}:{searchParams:Promise<{q?:string}>}) {
+  const params=await searchParams;
   const coveredCounties = new Set(featuredSites.map((site) => site.county));
 
   return (
@@ -45,7 +46,7 @@ export default function PlacesPage() {
         </div>
 
         <p className="collection-scope-note"><Link href="/research/early-industry">Explore early industry, 1750–1900 →</Link> Historical investigations include places whose exact footprints are still under research.</p>
-        <PlacesIndexList />
+        <PlacesIndexList query={params.q??""}/>
       </section>
     </main>
   );

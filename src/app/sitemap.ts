@@ -1,3 +1,5 @@
+import { buffaloSchoolCampuses } from "@/data/buffalo-school-research";
+import { archiveGroups } from "@/lib/archive-groups";
 import { publishedDiscoveries, discoveryPath } from "@/lib/discoveries";
 import type { MetadataRoute } from "next";
 
@@ -12,6 +14,9 @@ const BASE_URL = "https://www.wnyatlas.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const publicPages: MetadataRoute.Sitemap = [
+    {url:`${BASE_URL}/groups`,changeFrequency:"monthly",priority:0.8},
+    ...archiveGroups.map(g=>({url:`${BASE_URL}/groups/${g.id}`,changeFrequency:"monthly" as const,priority:0.75})),
+    ...buffaloSchoolCampuses.map(c=>({url:`${BASE_URL}/schools/${c.id}`,changeFrequency:"monthly" as const,priority:0.75})), 
     {url:`${BASE_URL}/discoveries`,changeFrequency:"monthly",priority:0.7},
     ...publishedDiscoveries().map(f=>({url:`${BASE_URL}${discoveryPath(f.id)}`,lastModified:f.reviewed,changeFrequency:"monthly" as const,priority:0.7})),
     { url: `${BASE_URL}/communities`, changeFrequency: "monthly", priority: 0.85 },

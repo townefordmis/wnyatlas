@@ -36,7 +36,7 @@ function ReadingTools() {
   }, []);
   return <div className="page-reading-tools" ref={container}>
     {article&&<ShareControl path={article.path} title={article.title}/>}
-    <div className="reading-tool-links"><Link href="/#map">← Back to map</Link><Link href="/places">Browse places</Link><Link href="/methodology">Evidence standards</Link><a href="#corrections">Corrections</a></div>
+    <div className="reading-tool-links"><button type="button" onClick={()=>window.history.back()}>← Previous page</button><Link href="/#map">← Back to map</Link><Link href="/places">Browse places</Link><Link href="/methodology">Evidence standards</Link><a href="#corrections">Corrections</a></div>
     {sections.length > 0 && <details className="reading-contents" onKeyDown={(event) => { if (event.key === "Escape") { event.currentTarget.open = false; event.currentTarget.querySelector("summary")?.focus(); } }}><summary>On this page <span>{sections.length} sections</span></summary><nav aria-label="Page contents"><ol>{sections.map((section) => <li key={section.id}><a href={`#${section.id}`}>{section.title}</a></li>)}</ol></nav></details>}
   </div>;
 }
