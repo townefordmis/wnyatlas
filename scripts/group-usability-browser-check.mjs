@@ -22,6 +22,8 @@ function stableLocation(text) {
   const prefix='Referenced by records in: ';
   if (!text.startsWith(prefix)) return text;
   let towns=text.slice(prefix.length), counties='';
+  // Parsed text trims the blank municipality before a county-only separator.
+  if (towns.startsWith('· ')) towns=' '+towns;
   if (towns.endsWith(' County')) {
     const split=towns.lastIndexOf(' · ');
     counties=(split>=0?towns.slice(split+3):towns).replace(/ County$/,'').split(' / ').sort().join(' / ');
