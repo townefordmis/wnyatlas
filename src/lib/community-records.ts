@@ -1,3 +1,4 @@
+import coordinateReviews from "@/data/coordinate-reviews.json";
 import boundaries from "@/data/community-boundaries.json";
 import { communities, communityBoundarySource, sharedCommunityRecords, type Community } from "@/data/communities";
 import { featuredSites } from "@/data/featured-sites";
@@ -17,7 +18,15 @@ export function communityGeometry(community: Community) {
 export function communityRecords(community: Community) {
   const geometry = communityGeometry(community);
   const records = featuredSites.map((site) => ({ site, inside: pointInCommunity(site.coordinates, geometry), distance: communityBoundaryMiles(site.coordinates, geometry) }));
-  const review = records.filter(({ site, inside, distance }) => distance < .02 || (["town-of-tonawanda", "city-of-tonawanda"].includes(community.slug) && site.municipality === community.name && !inside));
+  // A reviewed shoreline point can be close to an administrative outline without
+  // having unresolved jurisdiction. An override applies only to the reviewed point
+  // while it remains inside that community; moving it requires a new review.
+  const membershipReviews = coordinateReviews as Record<string, {verifiedCommunityId?:string;coordinates:number[]}>;
+  const review = records.filter(({ site, inside, distance }) => {
+    const checked = membershipReviews[site.id];
+    const verified = inside && checked?.verifiedCommunityId === community.id && checked.coordinates.every((value,index) => value === site.coordinates[index]);
+    return !verified && (distance < .02 || (["town-of-tonawanda", "city-of-tonawanda"].includes(community.slug) && site.municipality === community.name && !inside));
+  });
   const reviewIds = new Set(review.map(({ site }) => site.id));
   const shared = records.filter(({ site }) => sharedCommunityRecords[site.id]?.includes(community.id));
   const sharedIds = new Set(shared.map(({ site }) => site.id));

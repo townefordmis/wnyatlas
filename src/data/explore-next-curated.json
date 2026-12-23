@@ -34,5 +34,53 @@
       "title": "What does Bird Island treat?",
       "description": "Explore a separate wastewater story. This link does not establish a route from the UB reactor."
     }
+  ],
+  "/sites/ashland-tank-75": [
+    {
+      "href": "/sites/4630-river-road",
+      "title": "What changed at the former refinery ponds?",
+      "description": "Read the separate 2016 certified cleanup and documented soil destination at 4630 River Road."
+    },
+    {
+      "href": "/sites/3701-river-road",
+      "title": "Another petroleum property, another investigation",
+      "description": "Follow 3701 River Road’s separately documented petroleum findings and brownfield process."
+    }
+  ],
+  "/sites/riverview-industrial-center-5335": [
+    {
+      "href": "/sites/ashland-tank-75",
+      "title": "The wartime basin inside a larger oil property",
+      "description": "Explore Tank 75’s separate structure, investigation findings and unresolved cleanup questions."
+    },
+    {
+      "href": "/sites/4630-river-road",
+      "title": "A completed cleanup with a defined footprint",
+      "description": "Compare the 2016 certification at 4630 with Riverview’s differently dated cleanup record."
+    }
+  ],
+  "/sites/4630-river-road": [
+    {
+      "href": "/sites/ashland-tank-75",
+      "title": "A neighboring petroleum history with different findings",
+      "description": "Tank 75 is a separate inland structure; the pond property’s certificate does not extend to it."
+    },
+    {
+      "href": "/sites/riverview-industrial-center-5335",
+      "title": "Fourteen underground tanks at 5335 River Road",
+      "description": "Read another property’s removal history, keeping its work and remaining questions separate."
+    }
+  ],
+  "/accountability/financial-tonawanda-coke-oil-spill-prevention-settlement": [
+    {
+      "href": "/sites/tonawanda-coke",
+      "title": "The wider Tonawanda Coke history",
+      "description": "Place the 1999 prevention case alongside the separate later prosecution, closure and cleanup."
+    },
+    {
+      "href": "/sites/roblin-steel-tonawanda",
+      "title": "Envirotek’s separate consent-order cleanup",
+      "description": "Explore another River Road property’s waste removals and groundwater remedy without merging the cases."
+    }
   ]
 }

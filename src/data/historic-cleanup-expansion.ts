@@ -1844,11 +1844,14 @@ export const historicCleanupExpansion: AtlasSite[] = [
   {
     id: "roblin-steel-tonawanda",
     name: "Roblin Steel — Tonawanda",
+    aliases: ["Envirotek II", "Envirotek", "Wickwire Spencer", "4000 River Road"],
+    decSiteNumbers: ["915056"],
+    updateNote: "Expanded the separate Envirotek waste-removal history, remedy units and dated 2020 groundwater findings.",
     municipality: "Town of Tonawanda",
     county: "Erie",
     category: "cleanup",
     summary:
-      "Former steel property in the River Road industrial corridor. This is a different cleanup record from Former Roblin Steel in Dunkirk and is presented as its own site to prevent two similarly named histories from being conflated.",
+      "Former steel property in the River Road industrial corridor. This is a different cleanup record from Former Roblin Steel in Dunkirk and is presented as its own site to prevent two similarly named histories from being conflated. Its Envirotek II subsite has a separate solvent-recovery waste history, removal actions and groundwater monitoring.",
     evidenceStatus: "well-documented",
     coordinates: [-78.9371, 42.9808],
     newsEvents: [{ date: "1908-1964", headline: "An integrated steelworks is dismantled after shutdown", summary: "Industrial history traces blast furnaces, open-hearth steelmaking, wire and nail mills at the former Wickwire property; after closure, Roblin acquired the site and salvaged steel equipment for its Dunkirk operation.", publisher: "Society for Industrial Archeology", url: "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIA-Buffalo-Guidebook-1992.pdf", reach: "Regional" }, { date: "Current remedial record", headline: "Roblin and Envirotek units require boundary-by-boundary interpretation", summary: "Community mapping and state records describe overlapping operable-unit geography and separate responsible parties; the atlas therefore preserves each waste source and remedy rather than presenting a single corridor-wide plume.", publisher: "Clean Air Coalition of Western New York", url: "https://www.cacwny.org/tonawanda-coke-bcp/area-map/", reach: "Local" }],
@@ -1868,6 +1871,8 @@ export const historicCleanupExpansion: AtlasSite[] = [
         publisher: "New York State Department of Environmental Conservation",
         url: "https://extapps.dec.ny.gov/cfmx/extapps/derexternal/haz/details.cfm?ProgNo=915056",
       },
+      {"title": "February 2008 Envirotek II / Roblin cleanup notice — removal inventories, remedy units and easement", "publisher": "NYSDEC", "url": "https://extapps.dec.ny.gov/data/DecDocs/915056/Fact%20Sheet.HW.915056.2008-02-01.Completion_of_Cleanup.pdf"},
+      {"title": "2020 periodic review, published February 15, 2021 — history, management and dated groundwater findings", "publisher": "GHD / Envirotek II PRP Group, DEC repository", "url": "https://extapps.dec.ny.gov/data/DecDocs/915056/Report.HW.915056.2021-02-15.2020%20Periodic%20Review.pdf"},
     ],
   },
   {

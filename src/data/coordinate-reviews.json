@@ -348,5 +348,39 @@
     ],
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=V00195",
     "reason": "Official DEC V00195 point at 365 Mineral Springs Road, inside its DEC site polygon and Erie County parcel 123.16-2-8. Both county and Census municipal checks place it in West Seneca. The March 2025 work-plan site plan corroborates the operating facility between Mineral Springs Road and the eastern railroad. Replaces an older generalized marker in Buffalo; this point does not depict the whole property, remaining contamination or a sampling location."
+  },
+  "ashland-tank-75": {
+    "kind": "dec-site",
+    "siteCode": "915008B",
+    "reviewed": "2026-12-23",
+    "coordinates": [
+      -78.92146955429627,
+      42.993263648285975
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915008B",
+    "reason": "DEC 915008B representative point, checked within the official site polygon and the February 2026 fact-sheet Figure 1-1. The tank lies inland within the larger United Refining property accessed at 4625 River Road. Checked against the corrected Town/City municipal outlines. This point does not represent the terminal boundary, a river discharge or nearby radiological sites."
+  },
+  "riverview-industrial-center-5335": {
+    "kind": "dec-site",
+    "siteCode": "915225",
+    "reviewed": "2026-12-23",
+    "coordinates": [
+      -78.91420987176956,
+      43.005228387958155
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915225",
+    "reason": "DEC 915225 representative point corroborated against Figure 2 of the October 2010 DEC report and the 2008 boundary maps for historical parcel 52.06-3-10, 5335 River Road. Checked in the Town, outside the separate City of Tonawanda. No DEC boundary polygon for this code was returned by the checked service; the public map uses a representative point, not a plume or a current legal parcel boundary."
+  },
+  "4630-river-road": {
+    "kind": "dec-site",
+    "siteCode": "C915258",
+    "reviewed": "2026-12-23",
+    "coordinates": [
+      -78.92765565520338,
+      43.00115157891366
+    ],
+    "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915258",
+    "reason": "DEC C915258 representative point falls within its official site polygon. Independently corroborated by the state COC dataset point approximately one metre away, and visually checked against the December 2016 final engineering report Figure 4 and Appendix A boundary survey (the report and COC dataset describe a 2.15-acre site). Checked in the Town, outside the City. The marker does not certify adjacent land or map off-site contamination. The independently corroborated shoreline location is approved for the Town guide despite being near the administrative outline.",
+    "verifiedCommunityId": "3602975000"
   }
 }

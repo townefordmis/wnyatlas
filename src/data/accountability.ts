@@ -5,6 +5,7 @@ import type { AccountabilityStory } from "@/types/accountability";
 
 export const accountabilityCheckedDate = "2026-12-17";
 const financialDates: Record<string, string> = {
+  "Tonawanda Coke oil-spill prevention settlement": "1999-01-21",
   "Love Canal cost recovery": "1995-12-21", "Tonawanda Coke civil settlement": "2015-05-11",
   "102nd Street Landfill settlement": "1999-07-19", "Buffalo River natural-resource settlement": "2021-11-15",
   "Battaglia Demolition": "2022-08-25", "Allied Waste Niagara Falls Landfill": "2024-01-08",
@@ -37,7 +38,7 @@ const financialStories: AccountabilityStory[] = enforcementActions
       id: getEnforcementStoryId(action), title: action.name, place: action.place,
       counties: [isNiagara ? "Niagara" : isCheese ? "Cattaraugus" : "Erie"],
       siteIds: action.relatedSiteId ? [action.relatedSiteId] : [], topics: ["Public money", "Enforcement"],
-      eventDate: financialDates[action.name], publishedDate: financialDates[action.name], checkedDate: accountabilityCheckedDate,
+      eventDate: financialDates[action.name], publishedDate: financialDates[action.name], checkedDate: action.name === "Tonawanda Coke oil-spill prevention settlement" ? "2026-12-23" : accountabilityCheckedDate,
       evidence: "Primary records reviewed", outcome: isBmha ? "Penalty waived" : proposed ? "Final status unverified" : "Announced financial terms",
       enforcement: true, summary: action.note,
       significance: "The amount, legal purpose and disposition matter: a fine, reimbursement, land value, suspended obligation and waived penalty are different things.",

@@ -380,34 +380,46 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "roblin-steel-tonawanda": {
-    lastReviewed: "July 27, 2026",
+    lastReviewed: "December 23, 2026",
     background: [
       "The Tonawanda Roblin Steel site is a former steel property in the River Road industrial corridor. Its name can easily be confused with Former Roblin Steel in Dunkirk, but the two properties occupy different cities, regulatory records, and industrial settings.",
       "Steel handling and processing occurred amid neighboring coke, plastics, landfill, rail, and bulk-terminal operations. That crowded landscape makes verified parcel boundaries and source attribution especially important.",
       "DEC assigns the Tonawanda property its own remediation identifier, Site 915056, while neighboring areas and operable units carry different identifiers and responsible-party histories. That administrative separation is useful evidence: even where industrial parcels touch or groundwater questions overlap, a finding from Tonawanda Coke, Envirotek, or another River Road property cannot automatically be assigned to Roblin Steel without the supporting site-specific record.",
+      "Within the larger former steel complex, Envirotek II operated a solvent-recovery and hazardous-waste facility on a roughly 2.5-acre subsite. The 2020 periodic review dates operations to August 1981–June 1989. Its history includes waste handling, abandonment, removal actions and a separate groundwater remedy; it is not the Roblin property in Dunkirk.",
     ],
     timeline: [
       { period: "Steel-industry era", event: "Roblin-related steel operations occupied the Tonawanda property." },
       { period: "Industrial decline and transition", event: "Changing operations left former production, storage, and waste areas requiring investigation." },
       { period: "State cleanup record", event: "DEC established Site 915056 for the defined Tonawanda property." },
+      {"period": "1981–1989 — Envirotek II", "event": "A solvent-recovery facility operated within the Roblin property. DEC revoked its hazardous-waste operating permit in November 1989 after bankruptcy, abandonment and failure to develop an acceptable closure plan, according to the 2020 review."},
+      {"period": "1993 — consent-order removal", "event": "Under an EPA consent order, former Envirotek customers acting as potentially responsible parties completed a removal of drums, liquids, solids, lab packs and affected soil."},
+      {"period": "2003–2008 — separate remedy units", "event": "Additional soil/waste removals preceded a 2005 decision separating completed soil units from groundwater attenuation. DEC announced Class 4 reclassification and management controls in 2008."},
+      {"period": "November 3, 2020 sampling", "event": "The review published February 15, 2021 records groundwater criteria exceedances in four of ten sampled wells, with qualifications on interpreting individual increases."},
       { period: "Present", event: "The site's status and remedy remain distinct from both Tonawanda Coke and Roblin Steel in Dunkirk." },
     ],
     documentedImpacts: [
       "Former steel operations and industrial fill created soil and groundwater concerns within the defined site.",
       "Neighboring facilities complicate interpretation of groundwater and fill conditions.",
       "Similar company names do not establish a shared disposal history between Tonawanda and Dunkirk.",
+      "DEC’s February 2008 notice describes chlorinated-solvent impacts associated with Envirotek handling, storage, leaks and spills, and lead-contaminated ink waste in the Boiler House. The later review treats Envirotek groundwater as Operable Unit 3.",
+      "The 2020 sampling review reports applicable groundwater-criteria exceedances at four of ten wells. It described overall improvement while noting several increases relative to 2015 and explaining that an individual detection did not establish an increasing trend. These are dated monitoring results, not a new 2026 exposure assessment.",
     ],
     cleanupAndControls: [
       "State investigation and remedy decisions address the Tonawanda parcel on its own evidence.",
       "Source removal, cover, monitoring, or institutional controls apply only where established by the site record.",
       "Regional studies help test possible connections but do not replace parcel-specific sampling.",
+      "DEC’s 2008 summary attributes to the 1993 removal approximately 980 drums, 3,500 gallons of liquid waste, 725,000 pounds of solid waste, 146 laboratory-pack containers and 175 tons of contaminated soil, along with cleaning/removal of material in tanks, pits and process equipment. These are removal inventories, not quantities proven to have escaped off-site.",
+      "After additional 2003 work, the 2005 decision required no further action for the addressed soil/waste units and selected monitored natural attenuation for groundwater. DEC’s 2008 notice documents a recorded easement, commercial/industrial-use limits, groundwater-use restrictions, a management plan and evaluation of vapor intrusion for future buildings.",
+      "The 2020 periodic review confirms continuing management obligations and monitored groundwater at that time. Its reference to a monitoring program through 2025 is not evidence that monitoring actually ended in 2025. Current DEC mapping retrieved December 23, 2026 continues to code 915056 as Class 4.",
     ],
     presentDay: [
       "Roblin Steel–Tonawanda is retained as its own atlas entry to prevent a historically and geographically incorrect merger with the Dunkirk site. Its place in the River Road cluster is meaningful, but each neighboring cleanup remains independently documented.",
+      "The added verification extends through the November 2020 monitoring event reported in February 2021 and the December 2026 administrative map check. It does not establish current groundwater concentrations or identify the final destinations of all historical removed wastes.",
     ],
     researchNotes: [
       "Establish the company's operating dates, products, ownership succession, and exact parcel boundary.",
       "Review the newest DEC site classification and remedy documents for verified contaminant and control details.",
+      "Keep the 2.5-acre Envirotek subsite, its three remedy units and the larger steel property distinct. The existing broad Roblin marker is retained; it is not represented as an exact Envirotek unit boundary. Obtain newer monitoring and the underlying disposal manifests before updating trends, remedy termination or waste destinations.",
     ],
   },
   "batavia-landfill": {
@@ -1492,13 +1504,14 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     ],
   },
   "tonawanda-coke": {
-    lastReviewed: "July 27, 2026",
+    lastReviewed: "December 23, 2026",
     background: [
       "Coke manufacturing began on this River Road property in 1917. Coal was heated without air in batteries of ovens to produce coke, while gas and chemical by-products moved through a large network of process equipment. Tonawanda Coke took over the operation in 1978 and continued producing coke until October 2018.",
       "For neighboring residents, the defining issue became the air beyond the plant fence. Community members pressed regulators over odors, soot, and pollution concerns, while government monitoring and modeling identified Tonawanda Coke as a major historical benzene source. Their organizing helped turn a long-running industrial complaint into a sustained enforcement story.",
       "An EPA inspection in April 2009 uncovered an unreported coke-oven-gas emission source and hazardous coal-tar-sludge practices. In 2013 a federal jury convicted the company on 11 Clean Air Act counts and three hazardous-waste counts; its environmental manager was also convicted. The 2014 sentence imposed a $12.5 million penalty and $12.2 million in community-service payments directed toward health and environmental research.",
       "When the company's 60 ovens permanently shut down in October 2018, the environmental work changed rather than ended. Federal and state teams monitored the shutdown, secured abandoned process systems, managed hazardous material, treated and disposed of more than one million gallons of waste ammonia liquor, and prepared the property for longer-term cleanup.",
       "The 129-acre record is not one uniform cleanup area. The former main plant east of River Road entered New York's Brownfield Cleanup Program, while the Niagara River parcel known as Site 108 remained under a separate federal and state cleanup framework. Present-day claims about remedy completion or redevelopment must continue to distinguish those parcels.",
+      "A separate oil-spill-prevention case preceded the later criminal and air-pollution proceedings. EPA’s January 21, 1999 announcement reported a $40,000 Clean Water Act penalty after inspectors found that protective measures described in the facility’s prevention plan were missing or ineffective.",
     ],
     timeline: [
       {
@@ -1506,6 +1519,8 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
         event:
           "Coke manufacturing began on the property; Tonawanda Coke operated the facility from 1978.",
       },
+      {"period": "April–September 1998", "event": "EPA issued a spill-prevention complaint in April; a September inspection confirmed implementation of an amended prevention plan."},
+      {"period": "January 21, 1999", "event": "EPA announced a $40,000 oil-spill-prevention penalty and stated that the cited prevention violations had been remedied."},
       {
         period: "2013–2015",
         event:
@@ -1536,6 +1551,7 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
       "EPA and DEC supervised gas purging and air monitoring during the 2018 shutdown; EPA reported that public-protective air thresholds were not exceeded during that operation.",
       "Emergency work removed or stabilized hazardous substances and secured facility systems after bankruptcy and closure.",
       "Longer-term investigation, cleanup, controls, and redevelopment review proceed under parcel-specific state brownfield and Superfund authorities.",
+      "EPA’s 1999 announcement concerned spill-prevention planning and implemented safeguards at 3875 River Road. It does not report a measured spill volume reaching the river, certify a sitewide environmental cleanup or establish an independently verified payment receipt. The $40,000 action remains separate from the later criminal fine, community-service payments and air settlement.",
     ],
     presentDay: [
       "Coke production has ended. The property is a cleanup and redevelopment landscape whose status must be described separately for the former main plant and Site 108; redevelopment plans do not substitute for completion of applicable remedies.",
@@ -1543,6 +1559,7 @@ export const siteStories: Partial<Record<string, AtlasStory>> = {
     researchNotes: [
       "Update the record with the latest DEC certificates, site-management plans, and construction status for the main-plant brownfield parcels.",
       "Keep verified emissions and enforcement findings separate from unsupported claims about individual medical causation.",
+      "The 1999 Clean Water Act prevention action has its own financial/accountability entry. Preserve the distinction between an EPA-announced penalty, implementation of a prevention plan, actual discharge evidence and subsequent prosecutions.",
     ],
   },
   "woodlawn-beach": {

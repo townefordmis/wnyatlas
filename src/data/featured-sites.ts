@@ -1269,6 +1269,7 @@ const featuredSiteRecords: AtlasSite[] = [
     evidenceStatus: "well-documented",
     coordinates: [-78.92593, 42.98318],
     newsEvents: [
+      {"date": "January 21, 1999", "headline": "EPA announces a separate $40,000 spill-prevention penalty", "summary": "EPA found missing or ineffective measures in the oil-spill-prevention plan. It confirmed implementation of the amended plan; the action is separate from later criminal and air cases.", "publisher": "U.S. EPA", "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/253a787d558d46c085257244006e9088.html", "reach": "Local"},
       {
         date: "March 28, 2013",
         headline: "Federal jury convicts Tonawanda Coke and its environmental manager",
@@ -1297,6 +1298,7 @@ const featuredSiteRecords: AtlasSite[] = [
         publisher: "New York State Department of Environmental Conservation",
         url: "https://dec.ny.gov/environmental-protection/site-cleanup/regional-remediation-project-information/region-9",
       },
+      {"title": "January 21, 1999 — $40,000 oil-spill-prevention penalty and corrected safeguards", "publisher": "U.S. EPA", "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/253a787d558d46c085257244006e9088.html"},
     ],
   },
   {

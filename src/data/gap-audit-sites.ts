@@ -239,4 +239,268 @@ export const gapAuditSites: AtlasSite[] = [
       ],
     },
   },
+  {
+    "id": "ashland-tank-75",
+    "name": "Ashland Tank 75 — 4625 River Road",
+    "aliases": [
+      "Ashland Tank 75",
+      "Tank 75",
+      "4625 River Road",
+      "Ashland petroleum impoundment"
+    ],
+    "decSiteNumbers": [
+      "915008B"
+    ],
+    "municipality": "Town of Tonawanda",
+    "county": "Erie",
+    "category": "cleanup",
+    "evidenceStatus": "well-documented",
+    "coordinates": [
+      -78.92146955429627,
+      42.993263648285975
+    ],
+    "summary": "A wartime concrete-lined oil basin remains inside a larger petroleum property at 4625 River Road. DEC’s February 2026 notice reports contaminated tank sludge, gaps in investigating liner holes and a recommendation to evaluate cleanup options; it does not certify a completed cleanup.",
+    "updateNote": "Added the separate tank site, verified DEC location and 2026 investigation findings without extending them to the river or neighboring radiological sites.",
+    "sources": [
+      {
+        "title": "February 2026 investigation results — Tank 75 findings, limits and site map, PDF pp. 1–4",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915008B/Fact%20Sheet.HW.915008B.2026-02-02.RIR%20Accepted.pdf"
+      },
+      {
+        "title": "DEC site record 915008B — representative location checked December 23, 2026",
+        "publisher": "NYSDEC",
+        "url": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915008B"
+      },
+      {
+        "title": "Ashland Tank 75 project documents — 915008B",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915008B/"
+      }
+    ],
+    "story": {
+      "lastReviewed": "December 23, 2026",
+      "background": [
+        "During World War II, steel shortages shaped an unusual oil-storage structure in Tonawanda. DEC describes Tank 75 as an approximately 200-by-300-foot impoundment, built with a concrete or gunite lining to roughly 28 feet below grade to store crude oil.",
+        "The defined cleanup site covers about 1.25 acres within a larger property accessed through United Refining at 4625 River Road. DEC places the Niagara River approximately 3,300 feet north of the tank. The street address locates access to the larger property, not the tank itself."
+      ],
+      "timeline": [
+        {
+          "period": "World War II",
+          "event": "A concrete-lined impoundment was constructed for crude-oil storage during wartime steel shortages."
+        },
+        {
+          "period": "2025 investigation report",
+          "event": "DEC’s project directory identifies a final remedial investigation report dated October 28, 2025."
+        },
+        {
+          "period": "February 2026",
+          "event": "DEC announced approval of the investigation report and recommended a feasibility study to evaluate cleanup and removal of the structure and its contents."
+        }
+      ],
+      "documentedImpacts": [
+        "DEC’s February 2026 notice describes petroleum sheen and odor on water inside the tank. Sediment/sludge samples exceeded one or more applicable standards, criteria or guidance values for VOCs, SVOCs, PCBs, metals and PFAS. The notice does not identify individual PFAS compounds or establish an off-site exposure pathway.",
+        "Surrounding subsurface soil and groundwater appeared largely unimpacted by the structure in that investigation. Multiple holes in the liner could not be fully investigated because of access limitations. These findings do not establish that the liner was intact or that every surrounding location was unaffected.",
+        "TENORM screening identified no radiological issues during the investigation. This finding is specific to the investigated tank site; nearby Ashland and Seaway radioactive-material histories remain separate records."
+      ],
+      "cleanupAndControls": [
+        "The February 2026 notice recommends a feasibility study to compare cleanup options, including removal of Tank 75 and its contents. A later proposed cleanup plan and public review were described as future steps.",
+        "The documents reviewed for this entry do not establish completed tank removal, a final waste quantity or a receiving disposal facility. No waste-transfer route or river-contamination boundary is inferred."
+      ],
+      "presentDay": [
+        "The verified milestone is the investigation described in the February 2026 notice. This is not a claim that a new December 2026 inspection found the same conditions, or that cleanup has since been completed."
+      ],
+      "researchNotes": [
+        "The marker uses DEC’s 915008B representative point, retrieved December 23, 2026, checked inside DEC’s site polygon and against the fact-sheet site figure. It lies in the Town of Tonawanda, outside the separate City. Only a point is shown; the surrounding terminal and nearby disposal properties are not one shared cleanup footprint.",
+        "Review subsequent feasibility-study and decision documents, the full analytical tables and liner-access follow-up before updating remedy status. Verify classification, quantities and shipping records before identifying a disposal destination. The fact sheet says February 2026; its filename alone is not used as a precise approval date."
+      ]
+    }
+  },
+  {
+    "id": "riverview-industrial-center-5335",
+    "name": "Riverview Industrial Center — 5335 River Road",
+    "aliases": [
+      "5335 River Road",
+      "Riverview Industrial Center",
+      "Riverview Industrial Complex",
+      "5335 River Rd"
+    ],
+    "decSiteNumbers": [
+      "915225"
+    ],
+    "municipality": "Town of Tonawanda",
+    "county": "Erie",
+    "category": "cleanup",
+    "evidenceStatus": "research-in-progress",
+    "coordinates": [
+      -78.91420987176956,
+      43.005228387958155
+    ],
+    "summary": "A former bulk-oil property at 5335 River Road held more buried tanks than investigators initially knew. DEC’s 2009–2010 response removed fourteen underground tanks and addressed petroleum in soil, sewers and piping. Its 2010 report also identified remaining cleanup needs; present-day conditions require newer records.",
+    "updateNote": "Added the former oil terminal, 1989 license-revocation history, fourteen-tank removal and carefully dated residual-cleanup recommendations.",
+    "sources": [
+      {
+        "title": "October 2010 site investigation and remedial-action report — executive summary, §§1, 4–7 and site figures",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/Report.HW.915225.2010-10-06.Site_Investigation_and_Remedial_Action_Report.pdf"
+      },
+      {
+        "title": "2008 boundary GIS maps — historical parcel 52.06-3-10",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/Work%20Plan.HW.915225.2008-01-03.Boundary_GIS_maps.pdf"
+      },
+      {
+        "title": "DEC site record 915225 — representative location checked December 23, 2026",
+        "publisher": "NYSDEC",
+        "url": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=915225"
+      },
+      {
+        "title": "Riverview Industrial Center project documents — 915225",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/"
+      }
+    ],
+    "story": {
+      "lastReviewed": "December 23, 2026",
+      "background": [
+        "DEC’s October 2010 report describes a 25.2-acre former oil-storage property at 5335 River Road. A large aboveground tank, truck racks, building and extensive underground infrastructure remained after the terminal stopped operating. The site’s former petroleum-storage license was revoked by DEC in November 1989.",
+        "The Town demolished the building, loading racks and a five-million-gallon aboveground tank in 2009. That is the capacity of one historical tank, not a quantity of oil released. The report’s combined historical tank-capacity figure is malformed and is not repeated as a corrected total here."
+      ],
+      "timeline": [
+        {
+          "period": "November 1989",
+          "event": "DEC’s later report records revocation of the major petroleum-storage facility license."
+        },
+        {
+          "period": "May–August 2009",
+          "event": "A state investigation found significant petroleum contamination, including free product, prompting immediate remedial work."
+        },
+        {
+          "period": "September–December 2009",
+          "event": "The main response expanded as crews uncovered additional tanks, affected soil and petroleum-containing infrastructure."
+        },
+        {
+          "period": "March–April 2010",
+          "event": "Follow-up work assessed a product-delivery pipe on an adjoining property."
+        },
+        {
+          "period": "October 2010",
+          "event": "DEC documented completed response work, residual concerns and recommendations for further cleanup and property management."
+        }
+      ],
+      "documentedImpacts": [
+        "Fourteen underground storage tanks were found and removed; only four had been known before the response. The report also describes petroleum in a site sewer made from asbestos-containing cement, requiring additional inspection and abatement procedures.",
+        "An abandoned product-delivery pipe contained approximately 500 gallons of gasoline. That number describes product found inside the pipe, not a measured discharge to the Niagara River. At the adjoining-property openings tested in 2010, DEC reported no remaining gasoline in the pipe and no grossly contaminated surrounding soil; that off-site pipe segment remained in place.",
+        "Confirmation samples from worked areas generally met commercial-use soil objectives. The report nevertheless identified contaminated dike sediment, a fill/disposal area and the possibility of other buried infrastructure or affected soil."
+      ],
+      "cleanupAndControls": [
+        "The 2009–2010 response removed tanks, products, affected soil and sewer infrastructure. The 2010 report recommended additional removal of dike sediments and disposal-area material.",
+        "DEC recommended an environmental easement limiting redevelopment to commercial/light-industrial uses and a site management plan. A recommendation is not proof that an easement was subsequently recorded or that every recommended action was completed.",
+        "The reviewed report does not establish a reconciled waste-destination inventory for this entry. The disposal history of another River Road property is not assigned to this site."
+      ],
+      "presentDay": [
+        "This entry reports a documented historical cleanup and the limits identified in 2010. It does not describe the property as vacant, actively contaminated or fully remediated today without newer property and regulatory records. License revocation is a regulatory action, not evidence of a criminal conviction."
+      ],
+      "researchNotes": [
+        "The map uses DEC’s 915225 representative point, retrieved December 23, 2026, and checks it against the 5335 River Road boundary maps and Figure 2 of the 2010 report, which identifies historical parcel 52.06-3-10. The marker is in the Town, not the separate City of Tonawanda. It is not a boundary of all contamination or a river sampling point.",
+        "Retrieve the actual spill 0902367 file, subsequent completion/management records, recorded easements and waste manifests before assigning present restrictions, receiving facilities or current remedy performance."
+      ]
+    }
+  },
+  {
+    "id": "4630-river-road",
+    "name": "4630 River Road — Former Refinery Retention Ponds",
+    "aliases": [
+      "4630 River Road",
+      "Ashland retention ponds",
+      "United Refining retention ponds",
+      "Giuseppe Holdings 4630 River Road"
+    ],
+    "decSiteNumbers": [
+      "C915258"
+    ],
+    "municipality": "Town of Tonawanda",
+    "county": "Erie",
+    "category": "cleanup",
+    "evidenceStatus": "well-documented",
+    "coordinates": [
+      -78.92765565520338,
+      43.00115157891366
+    ],
+    "summary": "A former refinery-pond property beside the Niagara River underwent a 2016 soil cleanup. The final report records 8,487 tons sent to the Town of Tonawanda Landfill, and state data lists a completion certificate for 2.15 acres with unrestricted future use. That certification does not cover neighboring properties.",
+    "updateNote": "Added the certified 2.15-acre cleanup, verified location, documented landfill destination and separate boundary/off-site findings.",
+    "sources": [
+      {
+        "title": "December 2016 certified final engineering report — §§1, 4.3–4.10, Figure 4 and Appendix A survey",
+        "publisher": "Panamerican Environmental / Brydges, DEC repository",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/C915258/Report.BCP.C915258.2016-12-10.Certified_Final_Engineering_Report.pdf"
+      },
+      {
+        "title": "State Certificate of Completion data — C915258, 2016, 2.150 acres, unrestricted category",
+        "publisher": "New York State Open Data / NYSDEC",
+        "url": "https://data.ny.gov/resource/ir93-7qzi.json?%24q=C915258"
+      },
+      {
+        "title": "October 2013 remedial investigation — earlier property history and investigation scope",
+        "publisher": "Panamerican Environmental, DEC repository",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/C915258/Report.BCP.C915258.2013-10-23.FinalRI-TextTablesFigures.pdf"
+      },
+      {
+        "title": "DEC site record C915258 — representative location checked December 23, 2026",
+        "publisher": "NYSDEC",
+        "url": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915258"
+      },
+      {
+        "title": "4630 River Road project documents — C915258",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/C915258/"
+      }
+    ],
+    "story": {
+      "lastReviewed": "December 23, 2026",
+      "background": [
+        "Two former stormwater retention ponds connected this Niagara River property to the neighboring petroleum-refining history. The 2013 investigation describes a roughly 3.5-acre study property and former pond use that ended in 1982. Earlier spill-response work and the later Brownfield Cleanup Program remedy are separate phases.",
+        "The December 2016 final engineering report describes the remediated Brownfield property as 2.15 acres and includes its boundary survey in Appendix A. The earlier investigation acreage is not substituted for the certified footprint."
+      ],
+      "timeline": [
+        {
+          "period": "By 1982",
+          "event": "The former refinery-related retention-pond use had ended, according to the investigation history."
+        },
+        {
+          "period": "December 2011",
+          "event": "The final report dates entry into a Brownfield Cleanup Agreement to December 2011."
+        },
+        {
+          "period": "2013–2015",
+          "event": "Investigation and remedy planning evaluated affected soil/fill and prepared the unrestricted-use removal program."
+        },
+        {
+          "period": "September–November 2016",
+          "event": "Excavation, off-site disposal, confirmation sampling and backfilling were performed."
+        },
+        {
+          "period": "2016 certification record",
+          "event": "The state COC dataset lists C915258 as a 2016 completion covering 2.150 acres, with unrestricted future use. The year is not presented as an exact certificate issuance date."
+        }
+      ],
+      "documentedImpacts": [
+        "The engineering report describes petroleum-related soil layers, including xylene and ethylbenzene impacts, and areas with PAHs and metals. Excavation exposed a larger or deeper impacted layer than originally anticipated in parts of the site.",
+        "Confirmation sampling at some property edges indicated impacts extending beyond the cleaned property to the west, south and east. The report warned that off-site impacts could recontaminate clean backfill where no barrier was installed. Those are dated boundary findings, not a mapped corridor-wide plume or a new assessment of all adjoining land."
+      ],
+      "cleanupAndControls": [
+        "The final report records 8,487 tons of impacted soil transported to the DEC-approved Town of Tonawanda Landfill, facility 15S29, between September 19 and November 15, 2016. It identifies Artmeier Trucking as the hauler and describes the characterized material as nonhazardous. Waste classification did not mean the soil met unrestricted-use cleanup objectives before removal.",
+        "The report states that unrestricted-use soil objectives were achieved on the site and that no specific cap system or remedial environmental easement/deed restriction was required. This finding applies to the remediated footprint and does not certify adjacent properties.",
+        "A roughly 180-foot steel-plate barrier, extending about eight feet below grade along the western and part of the southern boundary, partially separated the property from adjoining impacts. Its limited depth and extent are important: it is not described as complete containment of every off-site condition.",
+        "The state’s COC data independently lists a 2016 certificate, 2.150 acres and unrestricted future use for C915258. The final engineering report, its survey and the certificate’s legal scope must be read together; redevelopment proposals do not establish what was later built."
+      ],
+      "presentDay": [
+        "This is a documented completed cleanup within a defined footprint. The current state dataset corroborates the 2016 certificate category; it does not establish a December 2026 inspection, present ownership/use or present-day conditions outside that footprint."
+      ],
+      "researchNotes": [
+        "The marker follows DEC’s C915258 point, retrieved December 23, 2026, checked inside DEC’s site polygon and against the engineering report’s survey/as-built figures. The state COC dataset supplies a separate point approximately one metre away. Both identify the Town of Tonawanda, not the City. No investigation-area or plume polygon is inferred.",
+        "The landfill destination and tonnage above come from the engineering report’s disposal summary, not an independent re-audit of every scale ticket. The report references its manifests and bills of lading in Appendix I. Keep these 2016 shipments separate from earlier pond remediation and from waste generated at other River Road properties."
+      ]
+    }
+  },
 ];

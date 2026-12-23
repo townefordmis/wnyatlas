@@ -211,6 +211,7 @@ export const deepHistoryFeatures: Record<string, DeepHistoryFeature> = {
     accent: "#f0b93f",
     stat: { value: "$24.7M", label: "criminal penalty and community service ordered in 2014" },
     chapters: [
+      {"period": "1998–1999", "title": "An earlier case challenged oil-spill safeguards", "body": "EPA’s January 1999 announcement reported a $40,000 Clean Water Act penalty after finding that spill-prevention measures were absent or ineffective. A September 1998 inspection verified an amended plan was implemented. This was a separate case from the later criminal prosecution and does not establish a measured spill reaching the river."},
       {
         period: "2009-2013",
         title: "Community concern met federal inspection and trial",
@@ -235,6 +236,7 @@ export const deepHistoryFeatures: Record<string, DeepHistoryFeature> = {
       { label: "U.S. Department of Justice: 2014 sentencing", url: "https://www.justice.gov/archives/opa/pr/tonawanda-coke-and-manager-sentenced-violating-clean-air-act-and-resource-conservation-and" },
       { label: "EPA: 2018 shutdown assessment", url: "https://www.epa.gov/archive/epa/newsreleases/epa-begins-assessment-tonawanda-coke-facility-shutdown-operations-wrap.html" },
       { label: "DOJ environmental-crime case summary", url: "https://www.justice.gov/enrd/environmental-crime-victim-assistance/prosecution-federal-pollution-crimes" },
+      {"label": "EPA: January 21, 1999 spill-prevention penalty and corrected plan", "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/253a787d558d46c085257244006e9088.html"},
     ],
   },
   "republic-steel": {

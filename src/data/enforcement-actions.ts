@@ -16,6 +16,24 @@ export type EnforcementAction = {
 
 const financialRecords: EnforcementAction[] = [
   {
+    "rank": 0,
+    "name": "Tonawanda Coke oil-spill prevention settlement",
+    "place": "Town of Tonawanda · Erie County",
+    "year": 1999,
+    "amount": "$40,000",
+    "numericAmount": 40000,
+    "type": "Civil penalty — spill-prevention settlement",
+    "note": "EPA announced a $40,000 Clean Water Act penalty for inadequate oil-spill-prevention safeguards at 3875 River Road, separate from later criminal and air-pollution cases.",
+    "proceeding": "EPA issued an April 1998 complaint after finding protective measures described in the spill-prevention plan were not implemented or did not function properly, and other required safeguards were absent.",
+    "result": "EPA’s January 21, 1999 announcement says the company amended its plan and a September 1998 inspection confirmed implementation. This is not a finding of a quantified spill reaching the river or an independently audited penalty-payment receipt.",
+    "source": {
+      "title": "Tonawanda Coke Settles with EPA; New Oil Spill Prevention Plan Now in Place, Company Fined — January 21, 1999",
+      "publisher": "U.S. EPA",
+      "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/253a787d558d46c085257244006e9088.html"
+    },
+    "relatedSiteId": "tonawanda-coke"
+  },
+  {
     rank: 0, name: "21st Street asbestos response costs", place: "Niagara Falls · Niagara County", year: 2021,
     amount: "$38,971", numericAmount: 38_971, type: "Response-cost settlement",
     note: "National Fuel reports an agreement to reimburse EPA response costs, not a penalty. Its cost schedule repeats the same amount; it is counted once.",
