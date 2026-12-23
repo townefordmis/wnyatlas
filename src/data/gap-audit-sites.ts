@@ -428,12 +428,12 @@ export const gapAuditSites: AtlasSite[] = [
           "event": "The main response expanded as crews uncovered additional tanks, affected soil and petroleum-containing infrastructure."
         },
         {
-          "period": "March–April 2010",
-          "event": "Follow-up work assessed a product-delivery pipe on an adjoining property."
-        },
-        {
           "period": "December 17, 2009",
           "event": "County Resolution 329 recorded a $30,000 National Grid grant award and authorized contracts up to that amount. It did not report a final project cost or full grant drawdown."
+        },
+        {
+          "period": "March–April 2010",
+          "event": "Follow-up work assessed a product-delivery pipe on an adjoining property."
         },
         {
           "period": "October 2010",

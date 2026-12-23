@@ -15,6 +15,7 @@ assert.deepEqual(after.aerials,before.aerials);assert.deepEqual(after.failures,[
 for(const old of before.controlled)if(!['src/data/gap-audit-sites.ts','src/data/research-updates.ts'].includes(old.file))assert.equal(after.controlled.find(f=>f.file===old.file)?.sha256,old.sha256,old.file);
 const old=before.records.find(r=>r.key==='place:riverview-industrial-center-5335').value,now=current.get('place:riverview-industrial-center-5335');
 assert.deepEqual(now.coordinates,old.coordinates);assert.deepEqual(now.decSiteNumbers,['915225']);assert.equal(new Set(now.aliases).size,now.aliases.length);assert.equal(now.sources.length,old.sources.length+6);
+assert(now.story.timeline.findIndex(e=>e.period==='December 17, 2009')<now.story.timeline.findIndex(e=>e.period==='March–April 2010'),'Grant must precede 2010 follow-up');
 const originalRows=JSON.parse(fs.readFileSync(dir+'/official-narratives.json','utf8'));
 for(const n of ['1109400','0902367','8907712']){assert.equal(originalRows[n].Address1.trim().toLowerCase(),'5335 river road');assert.equal(originalRows[n].County.trim(),'Erie');}
 assert.equal(originalRows['1109400'].CloseDate.slice(0,10),'2013-02-22');
