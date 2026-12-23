@@ -82,5 +82,17 @@
       "title": "Envirotek’s separate consent-order cleanup",
       "description": "Explore another River Road property’s waste removals and groundwater remedy without merging the cases."
     }
+  ],
+  "/sites/ins-scrapyard-4111-river-road": [
+    {
+      "href": "/sites/cherry-farm",
+      "title": "The separate 4100 River Road landfill",
+      "description": "Keep the former landfill’s disposal and remedy history distinct from the scrapyard at 4111."
+    },
+    {
+      "href": "/sites/riverview-industrial-center-5335",
+      "title": "Another River Road property, another cleanup",
+      "description": "Follow the separately documented buried-tank and waste-removal history at 5335."
+    }
   ]
 }

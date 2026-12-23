@@ -503,4 +503,101 @@ export const gapAuditSites: AtlasSite[] = [
       ]
     }
   },
+{
+  "id": "ins-scrapyard-4111-river-road",
+  "name": "4111 River Road — Former INS Scrapyard",
+  "aliases": [
+    "4111 River Road",
+    "4111 River Rd",
+    "Former INS Scrapyard",
+    "I.N.S. Scrapyard",
+    "INX Scrapyard"
+  ],
+  "decSiteNumbers": [],
+  "municipality": "Town of Tonawanda",
+  "county": "Erie",
+  "category": "cleanup",
+  "evidenceStatus": "research-in-progress",
+  "coordinates": [
+    -78.935442184534,
+    42.986449325917
+  ],
+  "summary": "A former scrapyard became a publicly backed cleanup project after Erie County foreclosed in 2016. County records document a $20,000 cleanup grant award and additional work still needed in 2020. This is 4111 River Road, a separate property from the former landfill at 4100; cleanup completion and waste destinations remain unverified.",
+  "updateNote": "Added the verified former scrapyard location, foreclosure and cleanup-funding history, Town ownership and the limits of a radiological background sample. Kept separate from 4100 River Road.",
+  "sources": [
+    {
+      "title": "February 9, 2017 Legislature minutes — Resolution 21, Comm. 2E-5, PDF pages 11–12: foreclosure and $20,000 grant",
+      "publisher": "Erie County Legislature",
+      "url": "https://www4.erie.gov/legislature/sites/www4.erie.gov.legislature/files/2022-11/meeting_3_from_2017_minutes.pdf#page=11"
+    },
+    {
+      "title": "October 15, 2020 Economic Development Committee Report 14 — Comm. 18E-12, PDF page 3: additional cleanup and proposed transfer",
+      "publisher": "Erie County Legislature",
+      "url": "https://www4.erie.gov/legislature/sites/www4.erie.gov.legislature/files/2022-04/Economic%20Development%20Committee%20Report%20No.%2014%2C%202020.pdf#page=3"
+    },
+    {
+      "title": "Tonawanda Opportunity Area Nomination Plan — Table 6, site profile 78 and March 2017 boundary survey (PDF pages 89, 295 and 401–403)",
+      "publisher": "Town of Tonawanda / New York State Department of State",
+      "url": "https://docs.dos.ny.gov/opd/boa/TonawandaBOA.pdf#page=295"
+    },
+    {
+      "title": "January 28, 2025 radiological work plan for the separate 3821 River Road property — §§1.1–1.3, PDF pages 3–6: 4111 ownership and background sample",
+      "publisher": "MJW Corporation, NYSDEC repository",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C915003/Work%20Plan.BCP.C915003.2025-01-28.RadiologicalWorkPlan_Final.pdf#page=3"
+    },
+    {
+      "title": "March 10, 2026 Site 108 radiological work plan — §1.1, PDF page 4: separate 4111 property and scoping surveys",
+      "publisher": "MJW Corporation, NYSDEC repository",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/915055/Work%20Plan.HW.915055.2026-03-11.Site108_Radiological_WorkPlan-Final.pdf#page=4"
+    },
+    {
+      "title": "County parcel GIS — 4111 River Road, SBL 64.08-1-5; Town ownership and mapped parcel checked December 23, 2026",
+      "publisher": "Erie County Office of GIS",
+      "url": "https://gis.erie.gov/server/rest/services/OGIS/Parcels/MapServer/0/query?where=SWIS%3D%27146489%27+AND+%28ADDNUM%3D4111+OR+ADDNUM%3D4100+OR+SBL%3D%2764.08-1-5%27%29&outFields=SWIS%2CPIN%2CSBL%2CADDRESS%2COWNER1%2COWNER2%2CASSESSACRE%2CCALCACRES%2CDEEDATE%2CBOOK%2CPAGE%2CACTIVE&returnGeometry=true&outSR=4326&f=geojson"
+    }
+  ],
+  "story": {
+    "lastReviewed": "December 23, 2026",
+    "background": [
+      "The former INS Scrapyard at 4111 River Road passed into Erie County ownership through foreclosure. Its later history connects delinquent taxes, a cleanup grant and a proposal for public reuse. The 2017 county minutes call it INS; the 2020 committee report uses INX for the same address.",
+      "The Town’s opportunity-area plan identifies 4111 as parcel 64.08-1-5, about 29.23 mapped acres, east of River Road. Its table lists the 4100 River Road landfill separately. The March 2017 boundary survey and current county parcel geometry corroborate this distinction: records about 4100 are not evidence of waste or conditions at 4111."
+    ],
+    "timeline": [
+      {
+        "period": "November 16, 2016",
+        "event": "Erie County completed foreclosure of the former INS Scrapyard, according to its February 2017 minutes."
+      },
+      {
+        "period": "February 9, 2017",
+        "event": "The Legislature authorized agreements for a $20,000 National Grid Brownfield Program grant awarded for remediation, demolition and cleanup, with the Industrial Land Development Corporation as the intended property recipient. This authorization does not establish how much was ultimately spent."
+      },
+      {
+        "period": "October 15, 2020",
+        "event": "A county committee report said cleanup had begun with the Town, DEC and National Grid, but more was needed. It authorized agreements to transfer the property to the Town at zero cost for a proposed composting facility."
+      },
+      {
+        "period": "January 2025–March 2026",
+        "event": "Radiological work plans for neighboring properties describe 4111 as Town-owned and separately identify work conducted there for ECIDA. The current county parcel GIS also lists the Town of Tonawanda as owner."
+      }
+    ],
+    "documentedImpacts": [
+      "The opportunity-area site profile reports two inactive/closed DEC spill records associated with poor housekeeping and abandoned drums. This is the plan’s historical summary; the underlying spill files and incident numbers were not independently verified for this addition. It does not establish current contamination or completion of a whole-property cleanup.",
+      "The January 2025 MJW work plan for the separate Plastics property says an initial background soil sample came from 4111. The authors describe its radium-226, radium-228 and thorium-232 results as background-comparable. Its uranium-238 result was unusable because alpha spectroscopy was not requested; additional background samples were collected elsewhere. This limited sample is neither a site-wide clearance nor evidence of radioactive-waste disposal at 4111."
+    ],
+    "cleanupAndControls": [
+      "The 2017 $20,000 figure is an awarded cleanup grant, not an environmental fine or a verified total cleanup cost. The 2020 report’s approximately $1.4 million concerns unpaid property taxes accumulated over multiple years, not a pollution penalty.",
+      "The October 2020 report explicitly said additional environmental cleanup was needed, with the Town agreeing to continue work with DEC. Its SEQR negative declaration concerns the proposed real-estate transfer; it is not a cleanup certificate.",
+      "No verified completion report, full contaminant inventory, removal quantities, disposal destinations or final reuse/operating record was established in this review. The dated 2020 need for more work is not presented as a fresh inspection of current conditions."
+    ],
+    "presentDay": [
+      "County parcel data checked December 23, 2026 lists the Town of Tonawanda as owner of 4111 River Road, SBL 64.08-1-5. The March 2026 consultant plan independently describes Town ownership. The assessor listing is not a title abstract, and the 2020 authorization alone does not supply the completed deed date.",
+      "A Town composting facility was a proposed reuse in the 2020 record. The reviewed documents do not establish that it opened. This atlas entry documents the former yard and its cleanup history without certifying present-day conditions or public access."
+    ],
+    "researchNotes": [
+      "The address marker was checked inside the county’s 4111 parcel and against the March 2017 survey and opportunity-area map. It is a representative address point in the Town, not a sampling location, contaminated boundary or disposal cell. It is outside the separate historical 4100 parcel.",
+      "DEC 915031 belongs to the separate 4100/INS Equipment landfill record. The Site 108 (915055) and Plastics (C915003) plans are cited for their specific discussion of 4111; neither identifier is assigned to this scrapyard. A standalone DEC cleanup-site number for 4111 was not confirmed.",
+      "Further work should seek the 4111-specific scoping/sampling reports, grant closeout, cleanup completion documentation and disposal manifests. Neighboring-property findings must remain with their own properties."
+    ]
+  }
+},
 ];

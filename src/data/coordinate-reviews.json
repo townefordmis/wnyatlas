@@ -382,5 +382,15 @@
     "sourceUrl": "https://appfactory.dec.ny.gov/DERExternalSearch/ERDDetails?SiteCode=C915258",
     "reason": "DEC C915258 representative point falls within its official site polygon. Independently corroborated by the state COC dataset point approximately one metre away, and visually checked against the December 2016 final engineering report Figure 4 and Appendix A boundary survey (the report and COC dataset describe a 2.15-acre site). Checked in the Town, outside the City. The marker does not certify adjacent land or map off-site contamination. The independently corroborated shoreline location is approved for the Town guide despite being near the administrative outline.",
     "verifiedCommunityId": "3602975000"
+  },
+  "ins-scrapyard-4111-river-road": {
+    "kind": "address",
+    "reviewed": "2026-12-23",
+    "coordinates": [
+      -78.935442184534,
+      42.986449325917
+    ],
+    "sourceUrl": "https://gis.erie.gov/server/rest/services/OGIS/Parcels/MapServer/0/query?where=SWIS%3D%27146489%27+AND+%28ADDNUM%3D4111+OR+ADDNUM%3D4100+OR+SBL%3D%2764.08-1-5%27%29&outFields=SWIS%2CPIN%2CSBL%2CADDRESS%2COWNER1%2COWNER2%2CASSESSACRE%2CCALCACRES%2CDEEDATE%2CBOOK%2CPAGE%2CACTIVE&returnGeometry=true&outSR=4326&f=geojson",
+    "reason": "Representative 4111 address point from ArcGIS address matching, verified inside Erie County parcel 64.08-1-5 and outside the separate historical 4100 parcel 64.08-1-4. Cross-checked against the Town opportunity-area site profile and March 2017 boundary survey. Town of Tonawanda, not the City. No contaminated boundary or sampling point is inferred."
   }
 }

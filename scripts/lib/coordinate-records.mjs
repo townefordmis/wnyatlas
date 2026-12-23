@@ -7,13 +7,17 @@ export function extractCoordinateRecords(source, file = "sites.ts") {
   const records = [];
   function visit(node) {
     if (ts.isObjectLiteralExpression(node)) {
-      const property = (name) => node.properties.find((p) => p.name?.getText(ast) === name)?.initializer;
+      const property = (name) => node.properties.find((p) => p.name &&
+        (ts.isStringLiteral(p.name) ? p.name.text : p.name.getText(ast)) === name)?.initializer;
       const id = property("id"), name = property("name"), coordinates = property("coordinates");
       if (id && ts.isStringLiteral(id) && name && ts.isStringLiteral(name) && coordinates && ts.isArrayLiteralExpression(coordinates)) {
         const values = coordinates.elements.map((e) => Number(e.getText(ast)));
         if (values.length !== 2 || !values.every(Number.isFinite)) throw new Error(`Invalid coordinates: ${id.text}`);
         const block = node.getText(ast);
-        const codes = [
+        const declaredCodes = property("decSiteNumbers");
+        const codes = declaredCodes && ts.isArrayLiteralExpression(declaredCodes)
+          ? declaredCodes.elements.filter(ts.isStringLiteral).map((code) => code.text.toUpperCase())
+          : [
           ...block.matchAll(/DecDocs\/([A-Z]?\d{6}[A-Z]?)/gi),
           ...block.matchAll(/siteSources\("([A-Z]?\d{6}[A-Z]?)"/gi),
         ].map((m) => m[1].toUpperCase());
