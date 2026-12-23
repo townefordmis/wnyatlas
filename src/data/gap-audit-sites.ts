@@ -323,7 +323,14 @@ export const gapAuditSites: AtlasSite[] = [
       "5335 River Road",
       "Riverview Industrial Center",
       "Riverview Industrial Complex",
-      "5335 River Rd"
+      "5335 River Rd",
+      "Reaction Laboratories",
+      "Reaction Labs",
+      "Kinetic Laboratories",
+      "Kinetic Labs",
+      "Erie Petroleum Transfers",
+      "River Road Oil Company",
+      "NNRS 5335 River Road"
     ],
     "decSiteNumbers": [
       "915225"
@@ -336,8 +343,8 @@ export const gapAuditSites: AtlasSite[] = [
       -78.91420987176956,
       43.005228387958155
     ],
-    "summary": "A former bulk-oil property at 5335 River Road held more buried tanks than investigators initially knew. DEC’s 2009–2010 response removed fourteen underground tanks and addressed petroleum in soil, sewers and piping. Its 2010 report also identified remaining cleanup needs; present-day conditions require newer records.",
-    "updateNote": "Added the former oil terminal, 1989 license-revocation history, fourteen-tank removal and carefully dated residual-cleanup recommendations.",
+    "summary": "A former bulk-oil property at 5335 River Road held more buried tanks than investigators initially knew. DEC’s 2009–2010 response removed fourteen underground tanks and addressed petroleum in soil, sewers and piping. Its 2010 report also identified remaining cleanup needs; present-day conditions require newer records. Later records add public funding, laboratory directory listings and another tank discovered in 2011.",
+    "updateNote": "Added the former oil terminal, 1989 license-revocation history, fourteen-tank removal and carefully dated residual-cleanup recommendations. Expanded with verified funding records, laboratory directory listings, reported 1983 charges, a separate 1990 legal referral and the 2011–2013 tank response.",
     "sources": [
       {
         "title": "October 2010 site investigation and remedial-action report — executive summary, §§1, 4–7 and site figures",
@@ -358,15 +365,56 @@ export const gapAuditSites: AtlasSite[] = [
         "title": "Riverview Industrial Center project documents — 915225",
         "publisher": "NYSDEC",
         "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/"
+      },
+      {
+        "title": "September 2007 Phase I assessment — §4.20 directory listings; §4.80 and reproduced December 14, 1983 newspaper clipping",
+        "publisher": "GZA GeoEnvironmental, NYSDEC repository",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/Report.HW.915225.2007-09-01.Phase_I.pdf#page=9"
+      },
+      {
+        "title": "December 17, 2009 county minutes — Resolution 329, printed pages 1251–1252 / PDF pages 39–40: $30,000 grant award",
+        "publisher": "Erie County Legislature",
+        "url": "https://www4.erie.gov/legislature/sites/www4.erie.gov.legislature/files/2022-08/Meeting27-12.17.09.pdf#page=39"
+      },
+      {
+        "title": "August 4, 2009 demolition report — PDF page 2: estimated Town/County funding split and separate back taxes",
+        "publisher": "The Buffalo News, Jake May; NYSDEC repository",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/Published%20Article.HW.915225.2009-08-04.Buffalo_News%20Demolition%20Start.pdf#page=2"
+      },
+      {
+        "title": "2009 court order — temporary incidents of ownership and environmental investigation access, SBL 52.06-3-10",
+        "publisher": "Erie County Court, NYSDEC repository",
+        "url": "https://extapps.dec.ny.gov/data/DecDocs/915225/Consent%20Order.HW.915225.2009-01-12.TIO.pdf"
+      },
+      {
+        "title": "DEC spill 1109400 — 5335 River Road, reported October 26, 2011; closed February 22, 2013",
+        "publisher": "NYSDEC",
+        "url": "https://appfactory.dec.ny.gov/DERExternalSearch/SpillsDetails?CameFromList=false&SpillsID=1109400"
+      },
+      {
+        "title": "Official spill data download — allspills.txt narratives for 1109400, 0902367 and 8907712, retrieved December 23, 2026",
+        "publisher": "NYSDEC",
+        "url": "https://extapps.dec.ny.gov/fs/data/spills.zip"
       }
     ],
     "story": {
       "lastReviewed": "December 23, 2026",
       "background": [
         "DEC’s October 2010 report describes a 25.2-acre former oil-storage property at 5335 River Road. A large aboveground tank, truck racks, building and extensive underground infrastructure remained after the terminal stopped operating. The site’s former petroleum-storage license was revoked by DEC in November 1989.",
-        "The Town demolished the building, loading racks and a five-million-gallon aboveground tank in 2009. That is the capacity of one historical tank, not a quantity of oil released. The report’s combined historical tank-capacity figure is malformed and is not repeated as a corrected total here."
+        "The Town demolished the building, loading racks and a five-million-gallon aboveground tank in 2009. That is the capacity of one historical tank, not a quantity of oil released. The report’s combined historical tank-capacity figure is malformed and is not repeated as a corrected total here.",
+        "The 2007 assessment’s directory review lists Reaction Laboratories, Inc. at 5335 in 1989, Kinetic Laboratories in 1994, and Kinetic Labs in the 1990 and 1995 reverse-directory extracts. These establish historical listings, not continuous occupancy, the relationship between the names or what either business handled. Laboratory processes, waste shipments and disposal destinations remain unverified; the terminal’s petroleum spills are not assigned to the laboratory names.",
+        "A December 14, 1983 newspaper clipping reproduced in the assessment reported state charges over required operating permits and a November stop order at the oil facility. It also carried a company representative’s response that the firm had applied for the permits it knew were required. This establishes the reported allegations and response, not a conviction: a final court disposition or paid penalty was not verified. The separately documented November 1989 license revocation must not be treated as the outcome of that earlier case.",
+        "A 2009 County Court order granted Erie County temporary incidents of ownership and access for an environmental restoration investigation at this parcel, SBL 52.06-3-10, while staying the tax-foreclosure action pending the investigation or further court direction. That limited authority is not a completed deed transfer or a finding that the property was clean."
       ],
       "timeline": [
+        {
+          "period": "December 1983",
+          "event": "A contemporary clipping preserved in the 2007 assessment reported permit-related charges and a stop order. The company disputed knowing about one requirement; the reviewed records do not establish the court outcome."
+        },
+        {
+          "period": "1989–1995 directory years",
+          "event": "The assessment lists Reaction Laboratories and Kinetic Laboratories/Kinetic Labs at the address in specific directory years. Their activities and waste handling remain unresolved."
+        },
         {
           "period": "November 1989",
           "event": "DEC’s later report records revocation of the major petroleum-storage facility license."
@@ -384,26 +432,44 @@ export const gapAuditSites: AtlasSite[] = [
           "event": "Follow-up work assessed a product-delivery pipe on an adjoining property."
         },
         {
+          "period": "December 17, 2009",
+          "event": "County Resolution 329 recorded a $30,000 National Grid grant award and authorized contracts up to that amount. It did not report a final project cost or full grant drawdown."
+        },
+        {
           "period": "October 2010",
           "event": "DEC documented completed response work, residual concerns and recommendations for further cleanup and property management."
+        },
+        {
+          "period": "October–November 2011",
+          "event": "DEC spill 1109400 recorded another underground tank found October 26 and removed November 10. The inspector estimated its capacity at 10,000 gallons and anticipated about 100 tons of affected soil; neither figure is an amount of petroleum spilled."
+        },
+        {
+          "period": "February 22, 2013",
+          "event": "DEC closed incident 1109400. Its narrative said that project was complete and a final investigation report had been submitted in April 2012; this incident closure does not certify the entire property."
         }
       ],
       "documentedImpacts": [
         "Fourteen underground storage tanks were found and removed; only four had been known before the response. The report also describes petroleum in a site sewer made from asbestos-containing cement, requiring additional inspection and abatement procedures.",
         "An abandoned product-delivery pipe contained approximately 500 gallons of gasoline. That number describes product found inside the pipe, not a measured discharge to the Niagara River. At the adjoining-property openings tested in 2010, DEC reported no remaining gasoline in the pipe and no grossly contaminated surrounding soil; that off-site pipe segment remained in place.",
-        "Confirmation samples from worked areas generally met commercial-use soil objectives. The report nevertheless identified contaminated dike sediment, a fill/disposal area and the possibility of other buried infrastructure or affected soil."
+        "Confirmation samples from worked areas generally met commercial-use soil objectives. The report nevertheless identified contaminated dike sediment, a fill/disposal area and the possibility of other buried infrastructure or affected soil.",
+        "Another buried tank was discovered in October 2011, after the fourteen-tank response documented in 2010. DEC’s original 1109400 narrative records its November 10 removal, an estimated 10,000-gallon tank capacity and an estimate of about 100 tons of contaminated soil. The public incident detail identifies an unknown amount of petroleum affecting soil. Capacity and estimated soil tonnage are not a release volume or a final weighed disposal total."
       ],
       "cleanupAndControls": [
         "The 2009–2010 response removed tanks, products, affected soil and sewer infrastructure. The 2010 report recommended additional removal of dike sediments and disposal-area material.",
         "DEC recommended an environmental easement limiting redevelopment to commercial/light-industrial uses and a site management plan. A recommendation is not proof that an easement was subsequently recorded or that every recommended action was completed.",
-        "The reviewed report does not establish a reconciled waste-destination inventory for this entry. The disposal history of another River Road property is not assigned to this site."
+        "The reviewed report does not establish a reconciled waste-destination inventory for this entry. The disposal history of another River Road property is not assigned to this site.",
+        "Who funded the work? DEC’s 2010 report says the County’s earlier Environmental Restoration Program application was put on hold for insufficient program funding. EPA Targeted Site Assessment funding supported the 2009 investigation; state spill-response contracts supported the response. The original 0902367 narrative describes Spill Fund work and planned partial Federal LUST funding. Final state/federal shares and cost recovery were not established.",
+        "The Buffalo News reported an August 2009 demolition estimate of $130,000, split $80,000 Town and $50,000 County. December county minutes separately recorded a $30,000 National Grid award. These are an estimate and an award, not reconciled expenditures: overlap, actual grant drawdown and final public cost remain unverified. Reported back taxes are separate from cleanup spending and environmental fines.",
+        "DEC’s December 7, 1990 note for spill 8907712 said the owner completed that cleanup, disposal receipts were received and a legal referral for improper facility closure was in place. It does not identify a subsequent judgment, conviction or amount recovered. The referral is separate from the reported 1983 charges.",
+        "For the later tank, DEC directed confirmation sampling and recorded recycled-concrete backfill in November 2011. Its February 2013 note reported completion of that incident’s project. A contractor’s stated intention to use a Tonawanda disposal site does not establish actual delivery or a specific receiving facility. The final April 2012 report, analytical results and shipment/scale tickets were not obtained in this review."
       ],
       "presentDay": [
         "This entry reports a documented historical cleanup and the limits identified in 2010. It does not describe the property as vacant, actively contaminated or fully remediated today without newer property and regulatory records. License revocation is a regulatory action, not evidence of a criminal conviction."
       ],
       "researchNotes": [
         "The map uses DEC’s 915225 representative point, retrieved December 23, 2026, and checks it against the 5335 River Road boundary maps and Figure 2 of the 2010 report, which identifies historical parcel 52.06-3-10. The marker is in the Town, not the separate City of Tonawanda. It is not a boundary of all contamination or a river sampling point.",
-        "Retrieve the actual spill 0902367 file, subsequent completion/management records, recorded easements and waste manifests before assigning present restrictions, receiving facilities or current remedy performance."
+        "Retrieve the actual spill 0902367 file, subsequent completion/management records, recorded easements and waste manifests before assigning present restrictions, receiving facilities or current remedy performance.",
+        "Funding, laboratory and enforcement additions preserve their different evidence levels: original government funding/order/spill records, directory summaries in the 2007 assessment, and attributed newspaper allegations. The original DEC allspills.txt rows were checked directly, not accepted solely from third-party reproductions. The online detail and state dataset corroborate incident 1109400’s address, unknown quantity and closure dates. Obtain the 1983 court disposition, grant closeout, final cost-recovery ledger and 2012 completion report to resolve the remaining questions."
       ]
     }
   },
